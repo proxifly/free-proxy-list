@@ -8,16 +8,6 @@
   geolocation:
     country: LV
     city: Unknown
-- proxy: socks4://195.13.182.212:443
-  protocol: socks4
-  ip: 195.13.182.212
-  port: 443
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: LV
-    city: Riga
 - proxy: https://89.111.30.89:443
   protocol: https
   ip: 89.111.30.89
@@ -228,9 +218,19 @@
   geolocation:
     country: LV
     city: Unknown
-- proxy: socks5://195.13.182.211:443
+- proxy: socks5://195.13.182.211:8080
   protocol: socks5
   ip: 195.13.182.211
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: LV
+    city: Riga
+- proxy: socks4://195.13.182.212:443
+  protocol: socks4
+  ip: 195.13.182.212
   port: 443
   https: false
   anonymity: transparent
@@ -238,10 +238,10 @@
   geolocation:
     country: LV
     city: Riga
-- proxy: socks5://195.13.182.211:8080
+- proxy: socks5://195.13.182.211:443
   protocol: socks5
   ip: 195.13.182.211
-  port: 8080
+  port: 443
   https: false
   anonymity: transparent
   score: 1
