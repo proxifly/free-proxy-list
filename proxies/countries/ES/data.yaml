@@ -8,6 +8,26 @@
   geolocation:
     country: ES
     city: Madrid
+- proxy: socks4://84.236.185.247:61710
+  protocol: socks4
+  ip: 84.236.185.247
+  port: 61710
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ES
+    city: Solsona
+- proxy: socks4://194.31.107.138:1080
+  protocol: socks4
+  ip: 194.31.107.138
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ES
+    city: Unknown
 - proxy: https://82.194.68.10:443
   protocol: https
   ip: 82.194.68.10
@@ -38,9 +58,19 @@
   geolocation:
     country: ES
     city: Palma
-- proxy: https://150.241.139.16:9443
+- proxy: https://150.241.139.162:443
   protocol: https
-  ip: 150.241.139.16
+  ip: 150.241.139.162
+  port: 443
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ES
+    city: Bilbao
+- proxy: https://150.241.139.162:9443
+  protocol: https
+  ip: 150.241.139.162
   port: 9443
   https: true
   anonymity: transparent
@@ -48,9 +78,9 @@
   geolocation:
     country: ES
     city: Bilbao
-- proxy: https://150.241.139.24:9443
+- proxy: https://150.241.139.38:9443
   protocol: https
-  ip: 150.241.139.24
+  ip: 150.241.139.38
   port: 9443
   https: true
   anonymity: transparent
@@ -58,6 +88,26 @@
   geolocation:
     country: ES
     city: Bilbao
+- proxy: https://150.241.139.170:9443
+  protocol: https
+  ip: 150.241.139.170
+  port: 9443
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ES
+    city: Bilbao
+- proxy: https://185.121.13.55:443
+  protocol: https
+  ip: 185.121.13.55
+  port: 443
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ES
+    city: Unknown
 - proxy: https://188.77.69.184:443
   protocol: https
   ip: 188.77.69.184
@@ -88,16 +138,6 @@
   geolocation:
     country: ES
     city: Unknown
-- proxy: http://185.226.194.8:999
-  protocol: http
-  ip: 185.226.194.8
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ES
-    city: Granada
 - proxy: http://195.114.209.50:80
   protocol: http
   ip: 195.114.209.50
@@ -188,10 +228,30 @@
   geolocation:
     country: ES
     city: Unknown
-- proxy: socks4://194.31.107.138:1080
-  protocol: socks4
-  ip: 194.31.107.138
-  port: 1080
+- proxy: http://158.172.217.112:999
+  protocol: http
+  ip: 158.172.217.112
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ES
+    city: Unknown
+- proxy: http://5.22.217.168:8443
+  protocol: http
+  ip: 5.22.217.168
+  port: 8443
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ES
+    city: Madrid
+- proxy: http://185.196.41.167:3128
+  protocol: http
+  ip: 185.196.41.167
+  port: 3128
   https: false
   anonymity: transparent
   score: 1
@@ -218,26 +278,6 @@
   geolocation:
     country: ES
     city: Madrid
-- proxy: http://5.22.217.168:3128
-  protocol: http
-  ip: 5.22.217.168
-  port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ES
-    city: Madrid
-- proxy: http://5.22.217.168:8443
-  protocol: http
-  ip: 5.22.217.168
-  port: 8443
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ES
-    city: Madrid
 - proxy: http://5.22.219.245:8443
   protocol: http
   ip: 5.22.219.245
@@ -248,16 +288,36 @@
   geolocation:
     country: ES
     city: Madrid
-- proxy: http://81.34.115.5:3128
+- proxy: http://158.172.217.1:999
   protocol: http
-  ip: 81.34.115.5
+  ip: 158.172.217.1
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ES
+    city: Unknown
+- proxy: http://91.126.244.112:8080
+  protocol: http
+  ip: 91.126.244.112
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ES
+    city: Santona
+- proxy: http://5.22.218.227:3128
+  protocol: http
+  ip: 5.22.218.227
   port: 3128
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: ES
-    city: Brunete
+    city: Madrid
 - proxy: socks5://143.47.59.115:9050
   protocol: socks5
   ip: 143.47.59.115
@@ -558,86 +618,26 @@
   geolocation:
     country: ES
     city: Unknown
-- proxy: http://37.59.138.176:8080
+- proxy: http://90.161.220.67:3128
   protocol: http
-  ip: 37.59.138.176
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ES
-    city: Unknown
-- proxy: http://5.22.217.168:8080
-  protocol: http
-  ip: 5.22.217.168
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ES
-    city: Madrid
-- proxy: http://185.196.41.167:3128
-  protocol: http
-  ip: 185.196.41.167
+  ip: 90.161.220.67
   port: 3128
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: ES
-    city: Unknown
-- proxy: http://82.86.112.48:999
+    city: Camas
+- proxy: http://5.22.217.168:3128
   protocol: http
-  ip: 82.86.112.48
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ES
-    city: Unknown
-- proxy: http://38.50.38.213:999
-  protocol: http
-  ip: 38.50.38.213
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ES
-    city: Alcobendas
-- proxy: http://217.76.245.80:999
-  protocol: http
-  ip: 217.76.245.80
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ES
-    city: Unknown
-- proxy: http://193.38.224.169:8081
-  protocol: http
-  ip: 193.38.224.169
-  port: 8081
+  ip: 5.22.217.168
+  port: 3128
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: ES
     city: Madrid
-- proxy: http://89.42.71.98:8097
-  protocol: http
-  ip: 89.42.71.98
-  port: 8097
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ES
-    city: Albox
 - proxy: http://2.139.41.14:3128
   protocol: http
   ip: 2.139.41.14
@@ -648,10 +648,70 @@
   geolocation:
     country: ES
     city: Madrid
-- proxy: http://194.31.107.138:1080
+- proxy: http://185.174.80.7:3128
   protocol: http
-  ip: 194.31.107.138
-  port: 1080
+  ip: 185.174.80.7
+  port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ES
+    city: Zahara de los Atunes
+- proxy: http://89.42.71.98:8097
+  protocol: http
+  ip: 89.42.71.98
+  port: 8097
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ES
+    city: Albox
+- proxy: http://89.45.209.141:8080
+  protocol: http
+  ip: 89.45.209.141
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ES
+    city: Albox
+- proxy: http://185.226.194.24:999
+  protocol: http
+  ip: 185.226.194.24
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ES
+    city: Granada
+- proxy: http://82.86.112.52:999
+  protocol: http
+  ip: 82.86.112.52
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ES
+    city: Unknown
+- proxy: http://185.226.194.0:999
+  protocol: http
+  ip: 185.226.194.0
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ES
+    city: Granada
+- proxy: http://79.116.43.39:80
+  protocol: http
+  ip: 79.116.43.39
+  port: 80
   https: false
   anonymity: transparent
   score: 1
@@ -668,63 +728,43 @@
   geolocation:
     country: ES
     city: Unknown
-- proxy: http://79.116.43.39:80
+- proxy: http://2.139.41.14:3129
   protocol: http
-  ip: 79.116.43.39
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ES
-    city: Unknown
-- proxy: http://85.117.248.36:1080
-  protocol: http
-  ip: 85.117.248.36
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ES
-    city: Unknown
-- proxy: http://83.56.15.57:5678
-  protocol: http
-  ip: 83.56.15.57
-  port: 5678
+  ip: 2.139.41.14
+  port: 3129
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: ES
     city: Madrid
-- proxy: http://82.86.112.52:999
+- proxy: http://185.196.41.167:3129
   protocol: http
-  ip: 82.86.112.52
-  port: 999
+  ip: 185.196.41.167
+  port: 3129
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: ES
     city: Unknown
-- proxy: http://185.44.232.30:53281
+- proxy: http://38.50.38.213:999
   protocol: http
-  ip: 185.44.232.30
-  port: 53281
+  ip: 38.50.38.213
+  port: 999
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: ES
-    city: Marbella
-- proxy: http://185.202.165.1:53281
+    city: Alcobendas
+- proxy: http://37.59.138.176:8080
   protocol: http
-  ip: 185.202.165.1
-  port: 53281
+  ip: 37.59.138.176
+  port: 8080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: ES
-    city: Monda
+    city: Unknown
