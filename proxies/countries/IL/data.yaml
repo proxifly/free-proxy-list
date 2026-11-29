@@ -1,5 +1,35 @@
+- proxy: https://62.90.77.30:443
+  protocol: https
+  ip: 62.90.77.30
+  port: 443
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: IL
+    city: Ramat Gan
+- proxy: https://51.17.99.116:9846
+  protocol: https
+  ip: 51.17.99.116
+  port: 9846
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: IL
+    city: Tel Aviv
 - proxy: socks5://80.65.211.149:8888
   protocol: socks5
+  ip: 80.65.211.149
+  port: 8888
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: IL
+    city: Unknown
+- proxy: http://80.65.211.149:8888
+  protocol: http
   ip: 80.65.211.149
   port: 8888
   https: false
@@ -118,40 +148,20 @@
   geolocation:
     country: IL
     city: Jerusalem
-- proxy: http://147.236.181.86:50009
+- proxy: http://185.28.155.163:1433
   protocol: http
-  ip: 147.236.181.86
-  port: 50009
+  ip: 185.28.155.163
+  port: 1433
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: IL
-    city: '''Ezer'
-- proxy: http://80.65.211.149:8888
+    city: Petah Tikva
+- proxy: http://51.17.99.135:10801
   protocol: http
-  ip: 80.65.211.149
-  port: 8888
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: IL
-    city: Unknown
-- proxy: http://51.16.4.39:4097
-  protocol: http
-  ip: 51.16.4.39
-  port: 4097
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: IL
-    city: Tel Aviv
-- proxy: http://51.17.99.116:12375
-  protocol: http
-  ip: 51.17.99.116
-  port: 12375
+  ip: 51.17.99.135
+  port: 10801
   https: false
   anonymity: transparent
   score: 1
@@ -168,3 +178,13 @@
   geolocation:
     country: IL
     city: Unknown
+- proxy: http://51.16.4.39:4097
+  protocol: http
+  ip: 51.16.4.39
+  port: 4097
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: IL
+    city: Tel Aviv
