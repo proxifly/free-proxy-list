@@ -1,3 +1,23 @@
+- proxy: socks5://47.245.165.201:1080
+  protocol: socks5
+  ip: 47.245.165.201
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Frankfurt am Main
+- proxy: socks5://5.75.133.113:10808
+  protocol: socks5
+  ip: 5.75.133.113
+  port: 10808
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Unknown
 - proxy: socks5://49.13.22.249:10808
   protocol: socks5
   ip: 49.13.22.249
@@ -8,9 +28,9 @@
   geolocation:
     country: DE
     city: Unknown
-- proxy: socks5://91.107.179.68:10809
+- proxy: socks5://49.13.22.249:10809
   protocol: socks5
-  ip: 91.107.179.68
+  ip: 49.13.22.249
   port: 10809
   https: false
   anonymity: transparent
@@ -18,30 +38,20 @@
   geolocation:
     country: DE
     city: Unknown
-- proxy: socks5://49.13.22.249:10813
+- proxy: socks5://49.13.22.249:10802
   protocol: socks5
   ip: 49.13.22.249
-  port: 10813
+  port: 10802
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: DE
     city: Unknown
-- proxy: socks5://5.75.133.113:10813
+- proxy: socks5://5.75.133.113:10802
   protocol: socks5
   ip: 5.75.133.113
-  port: 10813
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Unknown
-- proxy: socks5://5.75.133.113:10806
-  protocol: socks5
-  ip: 5.75.133.113
-  port: 10806
+  port: 10802
   https: false
   anonymity: transparent
   score: 1
@@ -58,26 +68,16 @@
   geolocation:
     country: DE
     city: Unknown
-- proxy: socks5://49.13.22.249:10805
+- proxy: socks5://195.201.246.53:1081
   protocol: socks5
-  ip: 49.13.22.249
-  port: 10805
+  ip: 195.201.246.53
+  port: 1081
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: DE
-    city: Unknown
-- proxy: socks5://88.198.69.51:1095
-  protocol: socks5
-  ip: 88.198.69.51
-  port: 1095
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Unknown
+    city: Gunzenhausen
 - proxy: socks4://193.158.12.141:4153
   protocol: socks4
   ip: 193.158.12.141
@@ -101,6 +101,16 @@
 - proxy: https://45.9.61.18:443
   protocol: https
   ip: 45.9.61.18
+  port: 443
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Unknown
+- proxy: https://198.40.90.50:443
+  protocol: https
+  ip: 198.40.90.50
   port: 443
   https: true
   anonymity: transparent
@@ -178,16 +188,16 @@
   geolocation:
     country: DE
     city: Springe
-- proxy: https://149.88.98.161:9443
+- proxy: https://193.203.16.6:443
   protocol: https
-  ip: 149.88.98.161
-  port: 9443
+  ip: 193.203.16.6
+  port: 443
   https: true
   anonymity: transparent
   score: 1
   geolocation:
     country: DE
-    city: Frankfurt am Main
+    city: Unknown
 - proxy: https://176.94.74.21:443
   protocol: https
   ip: 176.94.74.21
@@ -268,16 +278,16 @@
   geolocation:
     country: DE
     city: Unknown
-- proxy: https://157.180.98.232:443
+- proxy: https://207.180.228.55:443
   protocol: https
-  ip: 157.180.98.232
+  ip: 207.180.228.55
   port: 443
   https: true
   anonymity: transparent
   score: 1
   geolocation:
     country: DE
-    city: Unknown
+    city: Nuremberg
 - proxy: https://213.109.163.119:443
   protocol: https
   ip: 213.109.163.119
@@ -302,16 +312,6 @@
   protocol: https
   ip: 43.131.41.96
   port: 8081
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Frankfurt am Main
-- proxy: https://149.88.98.161:443
-  protocol: https
-  ip: 149.88.98.161
-  port: 443
   https: true
   anonymity: transparent
   score: 1
@@ -368,9 +368,9 @@
   geolocation:
     country: DE
     city: Unknown
-- proxy: https://157.180.98.225:443
+- proxy: https://144.76.100.48:443
   protocol: https
-  ip: 157.180.98.225
+  ip: 144.76.100.48
   port: 443
   https: true
   anonymity: transparent
@@ -538,16 +538,6 @@
   geolocation:
     country: DE
     city: Unknown
-- proxy: https://91.107.179.43:2053
-  protocol: https
-  ip: 91.107.179.43
-  port: 2053
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Unknown
 - proxy: https://91.107.171.91:2053
   protocol: https
   ip: 91.107.171.91
@@ -588,31 +578,21 @@
   geolocation:
     country: DE
     city: Frankfurt am Main
-- proxy: http://46.232.249.209:40001
-  protocol: http
-  ip: 46.232.249.209
-  port: 40001
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Unknown
-- proxy: http://194.58.33.49:3128
-  protocol: http
-  ip: 194.58.33.49
-  port: 3128
-  https: false
+- proxy: https://18.159.41.232:443
+  protocol: https
+  ip: 18.159.41.232
+  port: 443
+  https: true
   anonymity: transparent
   score: 1
   geolocation:
     country: DE
     city: Frankfurt am Main
-- proxy: http://164.90.182.187:3128
-  protocol: http
-  ip: 164.90.182.187
-  port: 3128
-  https: false
+- proxy: https://18.159.146.125:443
+  protocol: https
+  ip: 18.159.146.125
+  port: 443
+  https: true
   anonymity: transparent
   score: 1
   geolocation:
@@ -628,6 +608,16 @@
   geolocation:
     country: DE
     city: Nuremberg
+- proxy: http://43.157.59.157:3128
+  protocol: http
+  ip: 43.157.59.157
+  port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Frankfurt am Main
 - proxy: http://188.40.57.101:80
   protocol: http
   ip: 188.40.57.101
@@ -698,46 +688,36 @@
   geolocation:
     country: DE
     city: Nuremberg
-- proxy: socks5://144.24.171.189:555
-  protocol: socks5
-  ip: 144.24.171.189
-  port: 555
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Frankfurt am Main
-- proxy: socks4://46.62.212.153:1080
+- proxy: socks4://46.232.249.209:40001
   protocol: socks4
-  ip: 46.62.212.153
-  port: 1080
+  ip: 46.232.249.209
+  port: 40001
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: DE
     city: Unknown
-- proxy: socks5://157.90.113.23:9052
+- proxy: http://207.180.254.198:8080
+  protocol: http
+  ip: 207.180.254.198
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Nuremberg
+- proxy: socks5://46.232.249.209:40001
   protocol: socks5
-  ip: 157.90.113.23
-  port: 9052
+  ip: 46.232.249.209
+  port: 40001
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: DE
     city: Unknown
-- proxy: socks5://149.40.242.118:1080
-  protocol: socks5
-  ip: 149.40.242.118
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Frankfurt am Main
 - proxy: http://31.220.78.244:80
   protocol: http
   ip: 31.220.78.244
@@ -748,10 +728,190 @@
   geolocation:
     country: DE
     city: Düsseldorf
-- proxy: socks5://88.198.69.51:1087
+- proxy: socks5://157.90.113.23:9052
   protocol: socks5
-  ip: 88.198.69.51
-  port: 1087
+  ip: 157.90.113.23
+  port: 9052
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Unknown
+- proxy: socks5://45.92.217.106:1080
+  protocol: socks5
+  ip: 45.92.217.106
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Frankfurt am Main
+- proxy: http://80.74.54.148:3128
+  protocol: http
+  ip: 80.74.54.148
+  port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Bockenem
+- proxy: socks5://91.107.179.68:10809
+  protocol: socks5
+  ip: 91.107.179.68
+  port: 10809
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Unknown
+- proxy: http://8.211.49.86:8443
+  protocol: http
+  ip: 8.211.49.86
+  port: 8443
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Frankfurt am Main
+- proxy: socks5://178.18.147.109:9050
+  protocol: socks5
+  ip: 178.18.147.109
+  port: 9050
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Unknown
+- proxy: http://8.211.49.86:10000
+  protocol: http
+  ip: 8.211.49.86
+  port: 10000
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Frankfurt am Main
+- proxy: socks5://149.40.242.118:1080
+  protocol: socks5
+  ip: 149.40.242.118
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Frankfurt am Main
+- proxy: socks4://89.168.67.102:1080
+  protocol: socks4
+  ip: 89.168.67.102
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Frankfurt am Main
+- proxy: http://79.137.202.109:3128
+  protocol: http
+  ip: 79.137.202.109
+  port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Frankfurt am Main
+- proxy: socks4://194.163.174.78:9050
+  protocol: socks4
+  ip: 194.163.174.78
+  port: 9050
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Düsseldorf
+- proxy: http://194.58.33.49:3128
+  protocol: http
+  ip: 194.58.33.49
+  port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Frankfurt am Main
+- proxy: http://91.107.248.7:80
+  protocol: http
+  ip: 91.107.248.7
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Unknown
+- proxy: socks5://77.90.187.129:1080
+  protocol: socks5
+  ip: 77.90.187.129
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Unknown
+- proxy: socks5://8.209.96.245:8090
+  protocol: socks5
+  ip: 8.209.96.245
+  port: 8090
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Frankfurt am Main
+- proxy: socks5://8.209.96.245:8081
+  protocol: socks5
+  ip: 8.209.96.245
+  port: 8081
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Frankfurt am Main
+- proxy: socks5://8.209.96.245:89
+  protocol: socks5
+  ip: 8.209.96.245
+  port: 89
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Frankfurt am Main
+- proxy: socks5://77.90.187.125:1080
+  protocol: socks5
+  ip: 77.90.187.125
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Unknown
+- proxy: http://77.42.95.221:8889
+  protocol: http
+  ip: 77.42.95.221
+  port: 8889
   https: false
   anonymity: transparent
   score: 1
@@ -768,6 +928,76 @@
   geolocation:
     country: DE
     city: Frankfurt am Main
+- proxy: http://87.106.70.153:8118
+  protocol: http
+  ip: 87.106.70.153
+  port: 8118
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Unknown
+- proxy: http://91.107.186.23:8081
+  protocol: http
+  ip: 91.107.186.23
+  port: 8081
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Unknown
+- proxy: http://85.114.138.93:8080
+  protocol: http
+  ip: 85.114.138.93
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Loerrach
+- proxy: http://8.211.51.115:3129
+  protocol: http
+  ip: 8.211.51.115
+  port: 3129
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Frankfurt am Main
+- proxy: socks5://88.198.69.51:1095
+  protocol: socks5
+  ip: 88.198.69.51
+  port: 1095
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Unknown
+- proxy: socks5://144.24.171.189:555
+  protocol: socks5
+  ip: 144.24.171.189
+  port: 555
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Frankfurt am Main
+- proxy: socks5://88.198.69.51:1087
+  protocol: socks5
+  ip: 88.198.69.51
+  port: 1087
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Unknown
 - proxy: socks5://88.198.69.51:1083
   protocol: socks5
   ip: 88.198.69.51
@@ -798,56 +1028,6 @@
   geolocation:
     country: DE
     city: Frankfurt am Main
-- proxy: http://46.62.212.153:1080
-  protocol: http
-  ip: 46.62.212.153
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Unknown
-- proxy: http://80.74.54.148:3128
-  protocol: http
-  ip: 80.74.54.148
-  port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Bockenem
-- proxy: socks5://46.232.249.209:40001
-  protocol: socks5
-  ip: 46.232.249.209
-  port: 40001
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Unknown
-- proxy: http://161.97.131.23:8899
-  protocol: http
-  ip: 161.97.131.23
-  port: 8899
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Düsseldorf
-- proxy: http://207.180.254.198:8080
-  protocol: http
-  ip: 207.180.254.198
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Nuremberg
 - proxy: socks5://144.91.83.56:9050
   protocol: socks5
   ip: 144.91.83.56
@@ -858,96 +1038,6 @@
   geolocation:
     country: DE
     city: Nuremberg
-- proxy: http://134.122.73.184:3128
-  protocol: http
-  ip: 134.122.73.184
-  port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Frankfurt am Main
-- proxy: socks5://45.92.217.106:1080
-  protocol: socks5
-  ip: 45.92.217.106
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Frankfurt am Main
-- proxy: http://91.107.248.7:80
-  protocol: http
-  ip: 91.107.248.7
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Unknown
-- proxy: http://161.97.138.117:3128
-  protocol: http
-  ip: 161.97.138.117
-  port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Düsseldorf
-- proxy: http://91.107.186.23:8081
-  protocol: http
-  ip: 91.107.186.23
-  port: 8081
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Unknown
-- proxy: http://165.232.67.22:3128
-  protocol: http
-  ip: 165.232.67.22
-  port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Frankfurt am Main
-- proxy: http://8.211.42.167:9080
-  protocol: http
-  ip: 8.211.42.167
-  port: 9080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Frankfurt am Main
-- proxy: http://79.137.202.109:3128
-  protocol: http
-  ip: 79.137.202.109
-  port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Frankfurt am Main
-- proxy: socks5://47.245.165.201:1080
-  protocol: socks5
-  ip: 47.245.165.201
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Frankfurt am Main
 - proxy: socks5://176.9.107.170:1081
   protocol: socks5
   ip: 176.9.107.170
@@ -958,16 +1048,6 @@
   geolocation:
     country: DE
     city: Frankfurt am Main
-- proxy: socks5://77.90.187.129:1080
-  protocol: socks5
-  ip: 77.90.187.129
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Unknown
 - proxy: socks5://77.90.187.128:1080
   protocol: socks5
   ip: 77.90.187.128
@@ -1008,16 +1088,6 @@
   geolocation:
     country: DE
     city: Gunzenhausen
-- proxy: socks5://77.90.187.125:1080
-  protocol: socks5
-  ip: 77.90.187.125
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Unknown
 - proxy: socks5://161.97.106.223:9050
   protocol: socks5
   ip: 161.97.106.223
@@ -1028,16 +1098,6 @@
   geolocation:
     country: DE
     city: Nuremberg
-- proxy: socks5://195.201.246.53:1080
-  protocol: socks5
-  ip: 195.201.246.53
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Gunzenhausen
 - proxy: socks5://116.202.32.250:1084
   protocol: socks5
   ip: 116.202.32.250
@@ -1062,16 +1122,6 @@
   protocol: socks5
   ip: 116.202.32.250
   port: 1086
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Unknown
-- proxy: socks5://178.18.147.109:9050
-  protocol: socks5
-  ip: 178.18.147.109
-  port: 9050
   https: false
   anonymity: transparent
   score: 1
@@ -1142,26 +1192,6 @@
   protocol: socks5
   ip: 8.211.49.86
   port: 161
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Frankfurt am Main
-- proxy: socks5://8.211.49.86:10000
-  protocol: socks5
-  ip: 8.211.49.86
-  port: 10000
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Frankfurt am Main
-- proxy: socks5://8.211.49.86:10801
-  protocol: socks5
-  ip: 8.211.49.86
-  port: 10801
   https: false
   anonymity: transparent
   score: 1
@@ -3768,16 +3798,16 @@
   geolocation:
     country: DE
     city: Unknown
-- proxy: http://173.212.234.174:3128
+- proxy: http://161.97.131.23:8899
   protocol: http
-  ip: 173.212.234.174
-  port: 3128
+  ip: 161.97.131.23
+  port: 8899
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: DE
-    city: Nuremberg
+    city: Düsseldorf
 - proxy: http://128.140.113.110:5678
   protocol: http
   ip: 128.140.113.110
@@ -3788,10 +3818,10 @@
   geolocation:
     country: DE
     city: Unknown
-- proxy: http://128.140.113.110:3128
+- proxy: http://128.140.113.110:5153
   protocol: http
   ip: 128.140.113.110
-  port: 3128
+  port: 5153
   https: false
   anonymity: transparent
   score: 1
@@ -3808,109 +3838,29 @@
   geolocation:
     country: DE
     city: Unknown
-- proxy: http://27.123.245.70:3128
+- proxy: http://89.106.84.72:1081
   protocol: http
-  ip: 27.123.245.70
-  port: 3128
+  ip: 89.106.84.72
+  port: 1081
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: DE
     city: Unknown
-- proxy: http://161.97.88.191:3128
+- proxy: http://134.122.73.184:3128
   protocol: http
-  ip: 161.97.88.191
+  ip: 134.122.73.184
   port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Nuremberg
-- proxy: http://5.7.135.228:80
-  protocol: http
-  ip: 5.7.135.228
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Bergkamen
-- proxy: http://167.235.231.57:80
-  protocol: http
-  ip: 167.235.231.57
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Munich
-- proxy: http://91.107.173.25:3128
-  protocol: http
-  ip: 91.107.173.25
-  port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Unknown
-- proxy: http://185.213.240.125:40001
-  protocol: http
-  ip: 185.213.240.125
-  port: 40001
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Frankfurt (Oder)
-- proxy: http://8.211.51.115:144
-  protocol: http
-  ip: 8.211.51.115
-  port: 144
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: DE
     city: Frankfurt am Main
-- proxy: http://2.59.132.39:3128
+- proxy: http://144.91.82.219:9050
   protocol: http
-  ip: 2.59.132.39
-  port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Unknown
-- proxy: http://139.162.141.208:8080
-  protocol: http
-  ip: 139.162.141.208
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Frankfurt am Main
-- proxy: http://194.87.104.62:3128
-  protocol: http
-  ip: 194.87.104.62
-  port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Unknown
-- proxy: http://144.91.83.39:9050
-  protocol: http
-  ip: 144.91.83.39
+  ip: 144.91.82.219
   port: 9050
   https: false
   anonymity: transparent
@@ -3918,56 +3868,16 @@
   geolocation:
     country: DE
     city: Nuremberg
-- proxy: http://167.235.35.185:3128
+- proxy: http://94.198.40.18:80
   protocol: http
-  ip: 167.235.35.185
-  port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Unknown
-- proxy: http://77.90.187.132:1080
-  protocol: http
-  ip: 77.90.187.132
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Unknown
-- proxy: http://8.209.96.245:4002
-  protocol: http
-  ip: 8.209.96.245
-  port: 4002
+  ip: 94.198.40.18
+  port: 80
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: DE
     city: Frankfurt am Main
-- proxy: http://84.119.91.162:9998
-  protocol: http
-  ip: 84.119.91.162
-  port: 9998
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Meerbusch
-- proxy: http://157.90.217.209:3128
-  protocol: http
-  ip: 157.90.217.209
-  port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Unknown
 - proxy: http://46.4.75.218:20000
   protocol: http
   ip: 46.4.75.218
@@ -3978,46 +3888,26 @@
   geolocation:
     country: DE
     city: Unknown
-- proxy: http://178.18.244.8:8888
+- proxy: http://8.211.42.167:8005
   protocol: http
-  ip: 178.18.244.8
-  port: 8888
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Munich
-- proxy: http://149.40.242.118:8080
-  protocol: http
-  ip: 149.40.242.118
-  port: 8080
+  ip: 8.211.42.167
+  port: 8005
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: DE
     city: Frankfurt am Main
-- proxy: http://38.242.204.27:3128
+- proxy: http://82.165.184.53:80
   protocol: http
-  ip: 38.242.204.27
-  port: 3128
+  ip: 82.165.184.53
+  port: 80
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: DE
-    city: Düsseldorf
-- proxy: http://8.211.51.115:8889
-  protocol: http
-  ip: 8.211.51.115
-  port: 8889
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Frankfurt am Main
+    city: Unknown
 - proxy: http://88.99.148.60:8111
   protocol: http
   ip: 88.99.148.60
@@ -4028,69 +3918,109 @@
   geolocation:
     country: DE
     city: Unknown
-- proxy: http://8.209.96.245:8080
+- proxy: http://46.101.102.134:3128
   protocol: http
-  ip: 8.209.96.245
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Frankfurt am Main
-- proxy: http://91.26.188.170:8080
-  protocol: http
-  ip: 91.26.188.170
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Moers
-- proxy: http://5.75.255.202:8080
-  protocol: http
-  ip: 5.75.255.202
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Frankfurt am Main
-- proxy: http://188.34.156.119:8080
-  protocol: http
-  ip: 188.34.156.119
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Frankfurt am Main
-- proxy: http://173.212.209.233:3128
-  protocol: http
-  ip: 173.212.209.233
+  ip: 46.101.102.134
   port: 3128
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: DE
-    city: Nuremberg
-- proxy: http://94.249.150.70:1080
+    city: Frankfurt am Main
+- proxy: http://23.26.247.126:3128
   protocol: http
-  ip: 94.249.150.70
-  port: 1080
+  ip: 23.26.247.126
+  port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Frankfurt am Main
+- proxy: http://164.92.200.113:80
+  protocol: http
+  ip: 164.92.200.113
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Frankfurt am Main
+- proxy: http://78.47.244.211:8080
+  protocol: http
+  ip: 78.47.244.211
+  port: 8080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: DE
     city: Unknown
-- proxy: http://139.177.183.22:8080
+- proxy: http://46.232.249.209:40001
   protocol: http
-  ip: 139.177.183.22
+  ip: 46.232.249.209
+  port: 40001
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Unknown
+- proxy: http://8.211.51.115:5060
+  protocol: http
+  ip: 8.211.51.115
+  port: 5060
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Frankfurt am Main
+- proxy: http://185.218.125.70:80
+  protocol: http
+  ip: 185.218.125.70
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Düsseldorf
+- proxy: http://85.214.107.177:80
+  protocol: http
+  ip: 85.214.107.177
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Berlin
+- proxy: http://167.235.231.57:80
+  protocol: http
+  ip: 167.235.231.57
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Munich
+- proxy: http://172.105.75.108:3128
+  protocol: http
+  ip: 172.105.75.108
+  port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Frankfurt am Main
+- proxy: http://5.75.255.202:8080
+  protocol: http
+  ip: 5.75.255.202
   port: 8080
   https: false
   anonymity: transparent
@@ -4108,56 +4038,6 @@
   geolocation:
     country: DE
     city: Frankfurt am Main
-- proxy: http://138.201.111.171:8080
-  protocol: http
-  ip: 138.201.111.171
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Unknown
-- proxy: http://8.209.96.245:193
-  protocol: http
-  ip: 8.209.96.245
-  port: 193
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Frankfurt am Main
-- proxy: http://46.101.102.134:3128
-  protocol: http
-  ip: 46.101.102.134
-  port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Frankfurt am Main
-- proxy: http://172.105.75.108:3128
-  protocol: http
-  ip: 172.105.75.108
-  port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Frankfurt am Main
-- proxy: http://57.129.24.167:3128
-  protocol: http
-  ip: 57.129.24.167
-  port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Frankfurt am Main
 - proxy: http://130.61.57.112:6969
   protocol: http
   ip: 130.61.57.112
@@ -4168,60 +4048,150 @@
   geolocation:
     country: DE
     city: Frankfurt am Main
-- proxy: http://85.214.107.177:80
+- proxy: http://27.123.245.70:3128
   protocol: http
-  ip: 85.214.107.177
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Berlin
-- proxy: http://157.90.183.51:5555
-  protocol: http
-  ip: 157.90.183.51
-  port: 5555
+  ip: 27.123.245.70
+  port: 3128
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: DE
     city: Unknown
-- proxy: http://91.107.228.234:1052
+- proxy: http://138.201.111.171:8080
   protocol: http
-  ip: 91.107.228.234
-  port: 1052
+  ip: 138.201.111.171
+  port: 8080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: DE
     city: Unknown
-- proxy: http://116.203.139.209:1080
+- proxy: http://165.232.76.189:3128
   protocol: http
-  ip: 116.203.139.209
-  port: 1080
+  ip: 165.232.76.189
+  port: 3128
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: DE
     city: Frankfurt am Main
-- proxy: http://193.203.190.156:1080
+- proxy: http://188.34.156.119:8080
   protocol: http
-  ip: 193.203.190.156
-  port: 1080
+  ip: 188.34.156.119
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Frankfurt am Main
+- proxy: http://157.90.217.209:3128
+  protocol: http
+  ip: 157.90.217.209
+  port: 3128
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: DE
     city: Unknown
-- proxy: http://161.97.94.168:6001
+- proxy: http://164.90.182.187:8080
   protocol: http
-  ip: 161.97.94.168
-  port: 6001
+  ip: 164.90.182.187
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Frankfurt am Main
+- proxy: http://35.234.87.239:80
+  protocol: http
+  ip: 35.234.87.239
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Frankfurt am Main
+- proxy: http://161.35.70.249:80
+  protocol: http
+  ip: 161.35.70.249
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Frankfurt am Main
+- proxy: http://167.235.35.185:3128
+  protocol: http
+  ip: 167.235.35.185
+  port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Unknown
+- proxy: http://5.7.135.228:80
+  protocol: http
+  ip: 5.7.135.228
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Bergkamen
+- proxy: http://116.203.27.109:80
+  protocol: http
+  ip: 116.203.27.109
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Unknown
+- proxy: http://52.58.90.91:80
+  protocol: http
+  ip: 52.58.90.91
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Frankfurt am Main
+- proxy: http://139.162.141.208:8080
+  protocol: http
+  ip: 139.162.141.208
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Frankfurt am Main
+- proxy: http://161.97.104.161:9050
+  protocol: http
+  ip: 161.97.104.161
+  port: 9050
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Nuremberg
+- proxy: http://161.97.115.10:3128
+  protocol: http
+  ip: 161.97.115.10
+  port: 3128
   https: false
   anonymity: transparent
   score: 1
@@ -4238,136 +4208,6 @@
   geolocation:
     country: DE
     city: Unknown
-- proxy: http://35.234.87.239:80
-  protocol: http
-  ip: 35.234.87.239
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Frankfurt am Main
-- proxy: http://89.106.84.72:1081
-  protocol: http
-  ip: 89.106.84.72
-  port: 1081
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Unknown
-- proxy: http://156.67.25.173:1080
-  protocol: http
-  ip: 156.67.25.173
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Unknown
-- proxy: http://193.135.9.6:3128
-  protocol: http
-  ip: 193.135.9.6
-  port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Unknown
-- proxy: http://168.119.211.243:9050
-  protocol: http
-  ip: 168.119.211.243
-  port: 9050
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Unknown
-- proxy: http://176.9.107.170:1083
-  protocol: http
-  ip: 176.9.107.170
-  port: 1083
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Frankfurt am Main
-- proxy: http://164.92.200.113:80
-  protocol: http
-  ip: 164.92.200.113
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Frankfurt am Main
-- proxy: http://116.203.139.209:5678
-  protocol: http
-  ip: 116.203.139.209
-  port: 5678
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Frankfurt am Main
-- proxy: http://94.198.40.18:80
-  protocol: http
-  ip: 94.198.40.18
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Frankfurt am Main
-- proxy: http://172.105.90.122:8080
-  protocol: http
-  ip: 172.105.90.122
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Frankfurt am Main
-- proxy: http://78.47.244.211:8080
-  protocol: http
-  ip: 78.47.244.211
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Unknown
-- proxy: http://161.35.70.249:80
-  protocol: http
-  ip: 161.35.70.249
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Frankfurt am Main
-- proxy: http://185.218.125.70:80
-  protocol: http
-  ip: 185.218.125.70
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Düsseldorf
 - proxy: http://116.202.108.111:3128
   protocol: http
   ip: 116.202.108.111
@@ -4378,76 +4218,6 @@
   geolocation:
     country: DE
     city: Aachen
-- proxy: http://23.26.247.126:3128
-  protocol: http
-  ip: 23.26.247.126
-  port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Frankfurt am Main
-- proxy: http://116.203.139.209:4145
-  protocol: http
-  ip: 116.203.139.209
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Frankfurt am Main
-- proxy: http://92.249.62.120:8080
-  protocol: http
-  ip: 92.249.62.120
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Unknown
-- proxy: http://82.165.182.74:8080
-  protocol: http
-  ip: 82.165.182.74
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Unknown
-- proxy: http://144.91.82.219:9050
-  protocol: http
-  ip: 144.91.82.219
-  port: 9050
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Nuremberg
-- proxy: http://212.227.186.120:5678
-  protocol: http
-  ip: 212.227.186.120
-  port: 5678
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Unknown
-- proxy: http://161.97.79.227:9050
-  protocol: http
-  ip: 161.97.79.227
-  port: 9050
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Nuremberg
 - proxy: http://62.54.177.118:3128
   protocol: http
   ip: 62.54.177.118
@@ -4458,9 +4228,9 @@
   geolocation:
     country: DE
     city: Hamburg
-- proxy: http://46.101.249.131:8080
+- proxy: http://172.105.90.122:8080
   protocol: http
-  ip: 46.101.249.131
+  ip: 172.105.90.122
   port: 8080
   https: false
   anonymity: transparent
@@ -4468,9 +4238,9 @@
   geolocation:
     country: DE
     city: Frankfurt am Main
-- proxy: http://161.97.115.10:3128
+- proxy: http://173.212.209.233:3128
   protocol: http
-  ip: 161.97.115.10
+  ip: 173.212.209.233
   port: 3128
   https: false
   anonymity: transparent
@@ -4478,69 +4248,9 @@
   geolocation:
     country: DE
     city: Nuremberg
-- proxy: http://52.58.90.91:80
+- proxy: http://139.177.183.22:8080
   protocol: http
-  ip: 52.58.90.91
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Frankfurt am Main
-- proxy: http://5.75.161.45:443
-  protocol: http
-  ip: 5.75.161.45
-  port: 443
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Unknown
-- proxy: http://91.107.186.23:1080
-  protocol: http
-  ip: 91.107.186.23
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Unknown
-- proxy: http://116.203.27.109:80
-  protocol: http
-  ip: 116.203.27.109
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Unknown
-- proxy: http://213.135.6.13:8080
-  protocol: http
-  ip: 213.135.6.13
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Saarbrücken
-- proxy: http://82.165.184.53:80
-  protocol: http
-  ip: 82.165.184.53
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Unknown
-- proxy: http://139.162.150.46:8080
-  protocol: http
-  ip: 139.162.150.46
+  ip: 139.177.183.22
   port: 8080
   https: false
   anonymity: transparent
@@ -4558,26 +4268,6 @@
   geolocation:
     country: DE
     city: Frankfurt am Main
-- proxy: http://173.249.37.45:5005
-  protocol: http
-  ip: 173.249.37.45
-  port: 5005
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Nuremberg
-- proxy: http://47.91.65.23:3129
-  protocol: http
-  ip: 47.91.65.23
-  port: 3129
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Frankfurt am Main
 - proxy: http://80.74.54.148:3129
   protocol: http
   ip: 80.74.54.148
@@ -4588,29 +4278,19 @@
   geolocation:
     country: DE
     city: Bockenem
-- proxy: http://87.106.70.153:8118
+- proxy: http://47.91.65.23:3129
   protocol: http
-  ip: 87.106.70.153
-  port: 8118
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Unknown
-- proxy: http://164.90.182.187:8080
-  protocol: http
-  ip: 164.90.182.187
-  port: 8080
+  ip: 47.91.65.23
+  port: 3129
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: DE
     city: Frankfurt am Main
-- proxy: http://165.232.67.22:3129
+- proxy: http://43.157.59.157:3129
   protocol: http
-  ip: 165.232.67.22
+  ip: 43.157.59.157
   port: 3129
   https: false
   anonymity: transparent
