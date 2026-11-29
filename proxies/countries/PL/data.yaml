@@ -1,33 +1,13 @@
-- proxy: socks4://185.32.4.102:4153
+- proxy: socks4://31.42.2.113:5678
   protocol: socks4
-  ip: 185.32.4.102
-  port: 4153
+  ip: 31.42.2.113
+  port: 5678
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: PL
-    city: Unknown
-- proxy: socks4://185.14.149.33:4145
-  protocol: socks4
-  ip: 185.14.149.33
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: PL
-    city: Zielona Góra
-- proxy: socks4://77.65.50.118:34159
-  protocol: socks4
-  ip: 77.65.50.118
-  port: 34159
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: PL
-    city: Gmina Śrem
+    city: Radomsko
 - proxy: socks4://91.150.189.122:1080
   protocol: socks4
   ip: 91.150.189.122
@@ -38,19 +18,9 @@
   geolocation:
     country: PL
     city: Rzeszów
-- proxy: socks4://89.186.8.107:1080
+- proxy: socks4://37.131.164.103:59341
   protocol: socks4
-  ip: 89.186.8.107
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: PL
-    city: Lublin
-- proxy: socks4://37.131.164.102:59341
-  protocol: socks4
-  ip: 37.131.164.102
+  ip: 37.131.164.103
   port: 59341
   https: false
   anonymity: transparent
@@ -178,6 +148,16 @@
   geolocation:
     country: PL
     city: Nowy Targ
+- proxy: https://79.188.239.43:8443
+  protocol: https
+  ip: 79.188.239.43
+  port: 8443
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: PL
+    city: Warsaw
 - proxy: https://79.188.239.44:8443
   protocol: https
   ip: 79.188.239.44
@@ -258,6 +238,16 @@
   geolocation:
     country: PL
     city: Warsaw
+- proxy: http://185.32.4.210:8070
+  protocol: http
+  ip: 185.32.4.210
+  port: 8070
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: PL
+    city: Unknown
 - proxy: socks4://193.243.154.146:4145
   protocol: socks4
   ip: 193.243.154.146
@@ -298,36 +288,6 @@
   geolocation:
     country: PL
     city: Ustron
-- proxy: http://185.166.196.14:8443
-  protocol: http
-  ip: 185.166.196.14
-  port: 8443
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: PL
-    city: Warsaw
-- proxy: http://185.32.4.210:8070
-  protocol: http
-  ip: 185.32.4.210
-  port: 8070
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: PL
-    city: Unknown
-- proxy: http://185.32.4.210:8090
-  protocol: http
-  ip: 185.32.4.210
-  port: 8090
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: PL
-    city: Unknown
 - proxy: socks5://45.144.49.64:5443
   protocol: socks5
   ip: 45.144.49.64
@@ -688,19 +648,9 @@
   geolocation:
     country: PL
     city: Warsaw
-- proxy: http://91.202.5.45:3128
+- proxy: http://185.238.238.137:58080
   protocol: http
-  ip: 91.202.5.45
-  port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: PL
-    city: Unknown
-- proxy: http://185.238.238.165:58080
-  protocol: http
-  ip: 185.238.238.165
+  ip: 185.238.238.137
   port: 58080
   https: false
   anonymity: transparent
@@ -708,19 +658,9 @@
   geolocation:
     country: PL
     city: Gmina Strzelin
-- proxy: http://185.238.238.141:58080
+- proxy: http://185.238.238.169:58080
   protocol: http
-  ip: 185.238.238.141
-  port: 58080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: PL
-    city: Gmina Strzelin
-- proxy: http://185.238.238.49:58080
-  protocol: http
-  ip: 185.238.238.49
+  ip: 185.238.238.169
   port: 58080
   https: false
   anonymity: transparent
@@ -731,6 +671,16 @@
 - proxy: http://185.238.236.226:58080
   protocol: http
   ip: 185.238.236.226
+  port: 58080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: PL
+    city: Gmina Strzelin
+- proxy: http://185.238.238.165:58080
+  protocol: http
+  ip: 185.238.238.165
   port: 58080
   https: false
   anonymity: transparent
@@ -828,13 +778,3 @@
   geolocation:
     country: PL
     city: Drezdenko
-- proxy: http://185.166.196.14:3129
-  protocol: http
-  ip: 185.166.196.14
-  port: 3129
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: PL
-    city: Warsaw
