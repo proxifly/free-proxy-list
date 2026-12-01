@@ -1,6 +1,16 @@
-- proxy: socks5://89.213.208.34:1080
+- proxy: socks5://149.88.72.174:5555
   protocol: socks5
-  ip: 89.213.208.34
+  ip: 149.88.72.174
+  port: 5555
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: London
+- proxy: socks5://89.213.208.131:1080
+  protocol: socks5
+  ip: 89.213.208.131
   port: 1080
   https: false
   anonymity: transparent
@@ -8,6 +18,16 @@
   geolocation:
     country: GB
     city: Unknown
+- proxy: socks4://35.177.193.42:443
+  protocol: socks4
+  ip: 35.177.193.42
+  port: 443
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: London
 - proxy: https://23.106.56.52:15767
   protocol: https
   ip: 23.106.56.52
@@ -178,26 +198,6 @@
   geolocation:
     country: GB
     city: Unknown
-- proxy: https://185.164.138.162:443
-  protocol: https
-  ip: 185.164.138.162
-  port: 443
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: GB
-    city: Poplar
-- proxy: https://185.164.138.162:9443
-  protocol: https
-  ip: 185.164.138.162
-  port: 9443
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: GB
-    city: Poplar
 - proxy: https://94.229.79.82:443
   protocol: https
   ip: 94.229.79.82
@@ -278,16 +278,6 @@
   geolocation:
     country: GB
     city: London
-- proxy: https://18.170.45.5:46968
-  protocol: https
-  ip: 18.170.45.5
-  port: 46968
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: GB
-    city: London
 - proxy: https://31.77.174.111:443
   protocol: https
   ip: 31.77.174.111
@@ -298,6 +288,16 @@
   geolocation:
     country: GB
     city: Unknown
+- proxy: https://18.170.45.5:51742
+  protocol: https
+  ip: 18.170.45.5
+  port: 51742
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: London
 - proxy: https://31.77.157.210:443
   protocol: https
   ip: 31.77.157.210
@@ -308,16 +308,6 @@
   geolocation:
     country: GB
     city: Unknown
-- proxy: https://2.27.116.2:9443
-  protocol: https
-  ip: 2.27.116.2
-  port: 9443
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: GB
-    city: St Helens
 - proxy: https://35.178.153.137:443
   protocol: https
   ip: 35.178.153.137
@@ -338,16 +328,36 @@
   geolocation:
     country: GB
     city: Unknown
-- proxy: https://18.175.170.244:8443
+- proxy: https://18.170.45.5:6090
   protocol: https
-  ip: 18.175.170.244
-  port: 8443
+  ip: 18.170.45.5
+  port: 6090
   https: true
   anonymity: transparent
   score: 1
   geolocation:
     country: GB
     city: London
+- proxy: http://185.27.144.74:999
+  protocol: http
+  ip: 185.27.144.74
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: Unknown
+- proxy: http://2.26.234.87:8080
+  protocol: http
+  ip: 2.26.234.87
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: Middlesbrough
 - proxy: http://164.38.155.59:80
   protocol: http
   ip: 164.38.155.59
@@ -518,6 +528,296 @@
   geolocation:
     country: GB
     city: Unknown
+- proxy: socks5://85.121.50.25:1080
+  protocol: socks5
+  ip: 85.121.50.25
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: Manchester
+- proxy: socks5://82.21.200.222:1080
+  protocol: socks5
+  ip: 82.21.200.222
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: Rossendale
+- proxy: http://157.173.123.247:3128
+  protocol: http
+  ip: 157.173.123.247
+  port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: Unknown
+- proxy: socks5://31.77.18.217:10000
+  protocol: socks5
+  ip: 31.77.18.217
+  port: 10000
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: Unknown
+- proxy: http://82.22.54.135:5050
+  protocol: http
+  ip: 82.22.54.135
+  port: 5050
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: Glasgow
+- proxy: socks5://217.154.13.220:1080
+  protocol: socks5
+  ip: 217.154.13.220
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: Unknown
+- proxy: http://79.76.121.87:3128
+  protocol: http
+  ip: 79.76.121.87
+  port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: Ashford
+- proxy: http://37.230.57.113:999
+  protocol: http
+  ip: 37.230.57.113
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: Unknown
+- proxy: socks4://31.77.18.217:10000
+  protocol: socks4
+  ip: 31.77.18.217
+  port: 10000
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: Unknown
+- proxy: http://31.77.18.217:10000
+  protocol: http
+  ip: 31.77.18.217
+  port: 10000
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: Unknown
+- proxy: http://34.105.252.3:3128
+  protocol: http
+  ip: 34.105.252.3
+  port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: London
+- proxy: http://82.41.42.243:8080
+  protocol: http
+  ip: 82.41.42.243
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: Doncaster
+- proxy: socks4://92.5.160.32:1080
+  protocol: socks4
+  ip: 92.5.160.32
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: Leeds
+- proxy: http://198.105.127.210:8080
+  protocol: http
+  ip: 198.105.127.210
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: London
+- proxy: http://79.98.32.137:8080
+  protocol: http
+  ip: 79.98.32.137
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: Unknown
+- proxy: http://79.98.32.112:8080
+  protocol: http
+  ip: 79.98.32.112
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: Unknown
+- proxy: http://195.5.168.41:8080
+  protocol: http
+  ip: 195.5.168.41
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: Unknown
+- proxy: http://8.211.194.85:5060
+  protocol: http
+  ip: 8.211.194.85
+  port: 5060
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: London
+- proxy: http://8.211.194.85:9090
+  protocol: http
+  ip: 8.211.194.85
+  port: 9090
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: London
+- proxy: http://109.224.242.59:8080
+  protocol: http
+  ip: 109.224.242.59
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: Bristol
+- proxy: http://217.154.195.87:8888
+  protocol: http
+  ip: 217.154.195.87
+  port: 8888
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: Unknown
+- proxy: http://31.76.42.91:3128
+  protocol: http
+  ip: 31.76.42.91
+  port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: Unknown
+- proxy: http://8.211.195.173:992
+  protocol: http
+  ip: 8.211.195.173
+  port: 992
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: London
+- proxy: http://8.211.195.173:1080
+  protocol: http
+  ip: 8.211.195.173
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: London
+- proxy: http://109.224.242.171:8080
+  protocol: http
+  ip: 109.224.242.171
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: Bristol
+- proxy: http://79.98.32.85:8080
+  protocol: http
+  ip: 79.98.32.85
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: Unknown
+- proxy: http://37.230.57.239:999
+  protocol: http
+  ip: 37.230.57.239
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: Unknown
+- proxy: http://85.189.13.158:8080
+  protocol: http
+  ip: 85.189.13.158
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: Unknown
+- proxy: socks5://89.213.208.34:1080
+  protocol: socks5
+  ip: 89.213.208.34
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: Unknown
 - proxy: socks5://89.213.208.143:1080
   protocol: socks5
   ip: 89.213.208.143
@@ -538,16 +838,6 @@
   geolocation:
     country: GB
     city: Pulborough
-- proxy: socks5://89.213.208.131:1080
-  protocol: socks5
-  ip: 89.213.208.131
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: GB
-    city: Unknown
 - proxy: socks5://81.168.83.246:1080
   protocol: socks5
   ip: 81.168.83.246
@@ -568,26 +858,6 @@
   geolocation:
     country: GB
     city: Unknown
-- proxy: socks5://149.88.72.174:5555
-  protocol: socks5
-  ip: 149.88.72.174
-  port: 5555
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: GB
-    city: London
-- proxy: http://198.244.254.77:3128
-  protocol: http
-  ip: 198.244.254.77
-  port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: GB
-    city: London
 - proxy: socks5://141.147.109.224:1080
   protocol: socks5
   ip: 141.147.109.224
@@ -598,16 +868,6 @@
   geolocation:
     country: GB
     city: Slough
-- proxy: http://31.77.18.217:10001
-  protocol: http
-  ip: 31.77.18.217
-  port: 10001
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: GB
-    city: Unknown
 - proxy: socks5://82.21.200.56:1080
   protocol: socks5
   ip: 82.21.200.56
@@ -618,16 +878,6 @@
   geolocation:
     country: GB
     city: Rossendale
-- proxy: http://2.28.105.45:8888
-  protocol: http
-  ip: 2.28.105.45
-  port: 8888
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: GB
-    city: Glasgow
 - proxy: socks5://89.213.208.33:1080
   protocol: socks5
   ip: 89.213.208.33
@@ -648,16 +898,6 @@
   geolocation:
     country: GB
     city: Rossendale
-- proxy: http://48.214.22.79:8080
-  protocol: http
-  ip: 48.214.22.79
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: GB
-    city: Unknown
 - proxy: socks5://79.98.32.62:1080
   protocol: socks5
   ip: 79.98.32.62
@@ -678,46 +918,6 @@
   geolocation:
     country: GB
     city: Slough
-- proxy: http://5.63.158.21:3128
-  protocol: http
-  ip: 5.63.158.21
-  port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: GB
-    city: London
-- proxy: http://157.173.123.247:3128
-  protocol: http
-  ip: 157.173.123.247
-  port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: GB
-    city: Unknown
-- proxy: http://31.77.18.217:10000
-  protocol: http
-  ip: 31.77.18.217
-  port: 10000
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: GB
-    city: Unknown
-- proxy: http://109.224.242.59:8080
-  protocol: http
-  ip: 109.224.242.59
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: GB
-    city: Bristol
 - proxy: socks5://92.5.160.32:1080
   protocol: socks5
   ip: 92.5.160.32
@@ -728,26 +928,6 @@
   geolocation:
     country: GB
     city: Leeds
-- proxy: http://79.98.32.94:8080
-  protocol: http
-  ip: 79.98.32.94
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: GB
-    city: Unknown
-- proxy: http://198.105.127.210:8080
-  protocol: http
-  ip: 198.105.127.210
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: GB
-    city: London
 - proxy: socks5://8.211.195.173:9080
   protocol: socks5
   ip: 8.211.195.173
@@ -758,46 +938,6 @@
   geolocation:
     country: GB
     city: London
-- proxy: socks5://8.211.195.173:20002
-  protocol: socks5
-  ip: 8.211.195.173
-  port: 20002
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: GB
-    city: London
-- proxy: http://148.253.212.68:8080
-  protocol: http
-  ip: 148.253.212.68
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: GB
-    city: Faversham
-- proxy: socks5://8.211.195.173:9090
-  protocol: socks5
-  ip: 8.211.195.173
-  port: 9090
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: GB
-    city: London
-- proxy: socks5://31.77.18.217:10000
-  protocol: socks5
-  ip: 31.77.18.217
-  port: 10000
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: GB
-    city: Unknown
 - proxy: socks5://82.21.200.223:1080
   protocol: socks5
   ip: 82.21.200.223
@@ -918,16 +1058,6 @@
   geolocation:
     country: GB
     city: Rossendale
-- proxy: socks5://85.121.50.25:1080
-  protocol: socks5
-  ip: 85.121.50.25
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: GB
-    city: Manchester
 - proxy: socks5://109.169.5.92:1080
   protocol: socks5
   ip: 109.169.5.92
@@ -1038,26 +1168,6 @@
   geolocation:
     country: GB
     city: London
-- proxy: socks5://8.211.194.85:1080
-  protocol: socks5
-  ip: 8.211.194.85
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: GB
-    city: London
-- proxy: socks5://8.211.194.85:31433
-  protocol: socks5
-  ip: 8.211.194.85
-  port: 31433
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: GB
-    city: London
 - proxy: socks5://45.150.33.190:4085
   protocol: socks5
   ip: 45.150.33.190
@@ -1108,16 +1218,6 @@
   geolocation:
     country: GB
     city: Glasgow
-- proxy: socks5://82.21.200.222:1080
-  protocol: socks5
-  ip: 82.21.200.222
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: GB
-    city: Rossendale
 - proxy: socks5://45.150.33.190:7675
   protocol: socks5
   ip: 45.150.33.190
@@ -2778,36 +2878,86 @@
   geolocation:
     country: GB
     city: Unknown
-- proxy: http://34.105.252.3:3128
+- proxy: http://46.101.74.81:8080
   protocol: http
-  ip: 34.105.252.3
-  port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: GB
-    city: London
-- proxy: http://109.224.242.133:8585
-  protocol: http
-  ip: 109.224.242.133
-  port: 8585
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: GB
-    city: Bristol
-- proxy: http://82.41.42.243:8080
-  protocol: http
-  ip: 82.41.42.243
+  ip: 46.101.74.81
   port: 8080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: GB
-    city: Doncaster
+    city: Slough
+- proxy: http://79.98.32.97:8080
+  protocol: http
+  ip: 79.98.32.97
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: Unknown
+- proxy: http://2.28.105.45:8888
+  protocol: http
+  ip: 2.28.105.45
+  port: 8888
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: Glasgow
+- proxy: http://85.159.88.220:8111
+  protocol: http
+  ip: 85.159.88.220
+  port: 8111
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: Unknown
+- proxy: http://148.253.212.68:8080
+  protocol: http
+  ip: 148.253.212.68
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: Faversham
+- proxy: http://79.98.32.94:8080
+  protocol: http
+  ip: 79.98.32.94
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: Unknown
+- proxy: http://79.98.32.87:8080
+  protocol: http
+  ip: 79.98.32.87
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: Unknown
+- proxy: http://213.171.212.110:8080
+  protocol: http
+  ip: 213.171.212.110
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: Unknown
 - proxy: http://79.98.32.68:8080
   protocol: http
   ip: 79.98.32.68
@@ -2818,49 +2968,39 @@
   geolocation:
     country: GB
     city: Unknown
-- proxy: http://51.89.24.168:10002
+- proxy: http://82.22.54.132:5050
   protocol: http
-  ip: 51.89.24.168
-  port: 10002
+  ip: 82.22.54.132
+  port: 5050
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: GB
-    city: London
-- proxy: http://109.224.242.171:8080
+    city: Glasgow
+- proxy: http://82.41.42.130:8181
   protocol: http
-  ip: 109.224.242.171
+  ip: 82.41.42.130
+  port: 8181
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: Doncaster
+- proxy: http://82.39.174.98:8080
+  protocol: http
+  ip: 82.39.174.98
   port: 8080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: GB
-    city: Bristol
-- proxy: http://109.224.242.151:8080
+    city: Southend-on-Sea
+- proxy: http://37.230.58.20:999
   protocol: http
-  ip: 109.224.242.151
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: GB
-    city: Bristol
-- proxy: http://109.224.242.201:8080
-  protocol: http
-  ip: 109.224.242.201
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: GB
-    city: Bristol
-- proxy: http://89.213.106.98:999
-  protocol: http
-  ip: 89.213.106.98
+  ip: 37.230.58.20
   port: 999
   https: false
   anonymity: transparent
@@ -2868,16 +3008,26 @@
   geolocation:
     country: GB
     city: Unknown
-- proxy: http://2.26.234.4:8080
+- proxy: http://82.41.42.229:1080
   protocol: http
-  ip: 2.26.234.4
-  port: 8080
+  ip: 82.41.42.229
+  port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: GB
-    city: Middlesbrough
+    city: Doncaster
+- proxy: http://148.253.213.83:8888
+  protocol: http
+  ip: 148.253.213.83
+  port: 8888
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: Hornchurch
 - proxy: http://81.168.83.208:1080
   protocol: http
   ip: 81.168.83.208
@@ -2888,16 +3038,6 @@
   geolocation:
     country: GB
     city: Manchester
-- proxy: http://79.98.32.137:8080
-  protocol: http
-  ip: 79.98.32.137
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: GB
-    city: Unknown
 - proxy: http://79.98.32.73:8080
   protocol: http
   ip: 79.98.32.73
@@ -2998,16 +3138,6 @@
   geolocation:
     country: GB
     city: Coventry
-- proxy: http://79.98.32.97:8080
-  protocol: http
-  ip: 79.98.32.97
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: GB
-    city: Unknown
 - proxy: http://149.88.76.247:808
   protocol: http
   ip: 149.88.76.247
@@ -3108,16 +3238,6 @@
   geolocation:
     country: GB
     city: Bricket Wood
-- proxy: http://85.189.13.158:8080
-  protocol: http
-  ip: 85.189.13.158
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: GB
-    city: Unknown
 - proxy: http://8.211.194.78:81
   protocol: http
   ip: 8.211.194.78
@@ -3128,16 +3248,6 @@
   geolocation:
     country: GB
     city: London
-- proxy: http://79.98.32.85:8080
-  protocol: http
-  ip: 79.98.32.85
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: GB
-    city: Unknown
 - proxy: http://195.5.168.195:8080
   protocol: http
   ip: 195.5.168.195
@@ -3208,16 +3318,6 @@
   geolocation:
     country: GB
     city: Slough
-- proxy: http://85.159.88.220:8111
-  protocol: http
-  ip: 85.159.88.220
-  port: 8111
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: GB
-    city: Unknown
 - proxy: http://185.27.144.53:999
   protocol: http
   ip: 185.27.144.53
@@ -3258,16 +3358,6 @@
   geolocation:
     country: GB
     city: Unknown
-- proxy: http://79.98.32.112:8080
-  protocol: http
-  ip: 79.98.32.112
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: GB
-    city: Unknown
 - proxy: http://178.62.73.16:8080
   protocol: http
   ip: 178.62.73.16
@@ -3282,16 +3372,6 @@
   protocol: http
   ip: 79.98.32.107
   port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: GB
-    city: Unknown
-- proxy: http://213.171.212.110:8080
-  protocol: http
-  ip: 213.171.212.110
-  port: 8080
   https: false
   anonymity: transparent
   score: 1
@@ -3348,16 +3428,6 @@
   geolocation:
     country: GB
     city: Loughborough
-- proxy: http://195.5.168.41:8080
-  protocol: http
-  ip: 195.5.168.41
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: GB
-    city: Unknown
 - proxy: http://46.101.75.74:3128
   protocol: http
   ip: 46.101.75.74
@@ -3448,6 +3518,16 @@
   geolocation:
     country: GB
     city: Slough
+- proxy: http://198.244.254.77:3128
+  protocol: http
+  ip: 198.244.254.77
+  port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: London
 - proxy: http://85.234.158.253:5002
   protocol: http
   ip: 85.234.158.253
@@ -3538,6 +3618,16 @@
   geolocation:
     country: GB
     city: Stoke-on-Trent
+- proxy: http://109.224.242.133:8585
+  protocol: http
+  ip: 109.224.242.133
+  port: 8585
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: Bristol
 - proxy: http://79.98.32.110:1080
   protocol: http
   ip: 79.98.32.110
@@ -3548,13 +3638,3 @@
   geolocation:
     country: GB
     city: Unknown
-- proxy: http://198.244.254.77:3129
-  protocol: http
-  ip: 198.244.254.77
-  port: 3129
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: GB
-    city: London
