@@ -1,3 +1,13 @@
+- proxy: socks5://168.138.9.147:1080
+  protocol: socks5
+  ip: 168.138.9.147
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: AU
+    city: Melbourne
 - proxy: https://4.198.140.211:443
   protocol: https
   ip: 4.198.140.211
@@ -18,6 +28,16 @@
   geolocation:
     country: AU
     city: Bungarribee
+- proxy: https://203.12.28.18:443
+  protocol: https
+  ip: 203.12.28.18
+  port: 443
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: AU
+    city: Unknown
 - proxy: https://51.161.152.170:443
   protocol: https
   ip: 51.161.152.170
@@ -28,16 +48,36 @@
   geolocation:
     country: AU
     city: Sydney
-- proxy: https://140.238.205.29:443
+- proxy: https://203.12.28.18:9443
   protocol: https
-  ip: 140.238.205.29
-  port: 443
+  ip: 203.12.28.18
+  port: 9443
   https: true
   anonymity: transparent
   score: 1
   geolocation:
     country: AU
-    city: Bungarribee
+    city: Unknown
+- proxy: https://16.51.53.116:58226
+  protocol: https
+  ip: 16.51.53.116
+  port: 58226
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: AU
+    city: Melbourne
+- proxy: https://16.51.53.116:32753
+  protocol: https
+  ip: 16.51.53.116
+  port: 32753
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: AU
+    city: Melbourne
 - proxy: https://140.238.207.23:443
   protocol: https
   ip: 140.238.207.23
@@ -48,40 +88,20 @@
   geolocation:
     country: AU
     city: Bungarribee
-- proxy: https://13.239.253.213:20000
-  protocol: https
-  ip: 13.239.253.213
-  port: 20000
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: AU
-    city: Sydney
-- proxy: https://16.51.53.116:37101
-  protocol: https
-  ip: 16.51.53.116
-  port: 37101
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: AU
-    city: Melbourne
-- proxy: https://3.26.199.107:38423
+- proxy: https://3.26.199.107:11594
   protocol: https
   ip: 3.26.199.107
-  port: 38423
+  port: 11594
   https: true
   anonymity: transparent
   score: 1
   geolocation:
     country: AU
     city: Sydney
-- proxy: https://16.51.5.77:9002
+- proxy: https://16.51.53.116:21920
   protocol: https
-  ip: 16.51.5.77
-  port: 9002
+  ip: 16.51.53.116
+  port: 21920
   https: true
   anonymity: transparent
   score: 1
@@ -138,6 +158,16 @@
   geolocation:
     country: AU
     city: Sydney
+- proxy: http://180.181.215.232:3128
+  protocol: http
+  ip: 180.181.215.232
+  port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: AU
+    city: Melbourne
 - proxy: socks5://82.97.246.229:1080
   protocol: socks5
   ip: 82.97.246.229
@@ -148,50 +178,20 @@
   geolocation:
     country: AU
     city: Melbourne
-- proxy: http://202.174.103.98:3128
+- proxy: http://159.196.182.72:8080
   protocol: http
-  ip: 202.174.103.98
-  port: 3128
+  ip: 159.196.182.72
+  port: 8080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: AU
-    city: Brisbane
-- proxy: http://61.29.96.146:80
-  protocol: http
-  ip: 61.29.96.146
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: AU
-    city: Melbourne
+    city: Unknown
 - proxy: http://114.111.151.41:80
   protocol: http
   ip: 114.111.151.41
   port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: AU
-    city: Melbourne
-- proxy: socks5://168.138.9.147:1080
-  protocol: socks5
-  ip: 168.138.9.147
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: AU
-    city: Melbourne
-- proxy: http://61.29.96.146:8000
-  protocol: http
-  ip: 61.29.96.146
-  port: 8000
   https: false
   anonymity: transparent
   score: 1
@@ -448,20 +448,40 @@
   geolocation:
     country: AU
     city: Unknown
-- proxy: http://103.199.83.239:8080
+- proxy: http://61.29.96.146:80
   protocol: http
-  ip: 103.199.83.239
-  port: 8080
+  ip: 61.29.96.146
+  port: 80
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: AU
-    city: Sale
-- proxy: http://210.8.69.103:808
+    city: Melbourne
+- proxy: http://202.174.103.98:3128
   protocol: http
-  ip: 210.8.69.103
-  port: 808
+  ip: 202.174.103.98
+  port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: AU
+    city: Brisbane
+- proxy: http://168.138.9.147:1080
+  protocol: http
+  ip: 168.138.9.147
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: AU
+    city: Melbourne
+- proxy: http://172.105.166.114:31282
+  protocol: http
+  ip: 172.105.166.114
+  port: 31282
   https: false
   anonymity: transparent
   score: 1
@@ -478,10 +498,20 @@
   geolocation:
     country: AU
     city: Bungarribee
-- proxy: http://172.105.166.114:31282
+- proxy: http://103.18.205.162:8080
   protocol: http
-  ip: 172.105.166.114
-  port: 31282
+  ip: 103.18.205.162
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: AU
+    city: Melbourne
+- proxy: http://103.248.47.230:1080
+  protocol: http
+  ip: 103.248.47.230
+  port: 1080
   https: false
   anonymity: transparent
   score: 1
@@ -498,16 +528,6 @@
   geolocation:
     country: AU
     city: Sydney
-- proxy: http://202.174.103.98:3129
-  protocol: http
-  ip: 202.174.103.98
-  port: 3129
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: AU
-    city: Brisbane
 - proxy: http://178.173.249.134:3129
   protocol: http
   ip: 178.173.249.134
@@ -518,10 +538,20 @@
   geolocation:
     country: AU
     city: Unknown
-- proxy: http://103.18.205.162:8080
+- proxy: http://202.174.103.98:3129
   protocol: http
-  ip: 103.18.205.162
-  port: 8080
+  ip: 202.174.103.98
+  port: 3129
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: AU
+    city: Brisbane
+- proxy: http://61.29.96.146:8000
+  protocol: http
+  ip: 61.29.96.146
+  port: 8000
   https: false
   anonymity: transparent
   score: 1

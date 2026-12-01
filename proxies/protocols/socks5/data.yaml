@@ -28,6 +28,16 @@
   geolocation:
     country: US
     city: Dearborn
+- proxy: socks5://174.64.199.82:4145
+  protocol: socks5
+  ip: 174.64.199.82
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Unknown
 - proxy: socks5://72.195.34.42:4145
   protocol: socks5
   ip: 72.195.34.42
@@ -38,60 +48,10 @@
   geolocation:
     country: US
     city: Unknown
-- proxy: socks5://192.111.137.37:18762
+- proxy: socks5://192.111.130.5:17002
   protocol: socks5
-  ip: 192.111.137.37
-  port: 18762
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Brampton
-- proxy: socks5://192.252.208.67:14287
-  protocol: socks5
-  ip: 192.252.208.67
-  port: 14287
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Portland
-- proxy: socks5://192.252.208.70:14282
-  protocol: socks5
-  ip: 192.252.208.70
-  port: 14282
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Portland
-- proxy: socks5://192.111.129.145:16894
-  protocol: socks5
-  ip: 192.111.129.145
-  port: 16894
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Brampton
-- proxy: socks5://192.252.214.20:15864
-  protocol: socks5
-  ip: 192.252.214.20
-  port: 15864
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Portland
-- proxy: socks5://192.111.139.163:19404
-  protocol: socks5
-  ip: 192.111.139.163
-  port: 19404
+  ip: 192.111.130.5
+  port: 17002
   https: false
   anonymity: transparent
   score: 1
@@ -102,16 +62,6 @@
   protocol: socks5
   ip: 72.195.34.35
   port: 27360
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Unknown
-- proxy: socks5://98.178.72.21:10919
-  protocol: socks5
-  ip: 98.178.72.21
-  port: 10919
   https: false
   anonymity: transparent
   score: 1
@@ -158,56 +108,6 @@
   geolocation:
     country: US
     city: Roanoke
-- proxy: socks5://70.166.167.38:57728
-  protocol: socks5
-  ip: 70.166.167.38
-  port: 57728
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Mesa
-- proxy: socks5://198.8.94.174:39078
-  protocol: socks5
-  ip: 198.8.94.174
-  port: 39078
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Toronto
-- proxy: socks5://192.111.129.150:4145
-  protocol: socks5
-  ip: 192.111.129.150
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Brampton
-- proxy: socks5://174.75.211.193:4145
-  protocol: socks5
-  ip: 174.75.211.193
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Unknown
-- proxy: socks5://67.201.33.10:25283
-  protocol: socks5
-  ip: 67.201.33.10
-  port: 25283
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: West Covina
 - proxy: socks5://128.199.37.92:1080
   protocol: socks5
   ip: 128.199.37.92
@@ -218,16 +118,6 @@
   geolocation:
     country: NL
     city: Amsterdam
-- proxy: socks5://67.210.146.50:11080
-  protocol: socks5
-  ip: 67.210.146.50
-  port: 11080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Princeton
 - proxy: socks5://70.166.65.160:4145
   protocol: socks5
   ip: 70.166.65.160
@@ -238,55 +128,45 @@
   geolocation:
     country: US
     city: Lafayette
-- proxy: socks5://202.62.55.95:1080
+- proxy: socks5://5.255.117.127:1080
   protocol: socks5
-  ip: 202.62.55.95
+  ip: 5.255.117.127
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: NL
+    city: Unknown
+- proxy: socks5://43.230.193.154:1080
+  protocol: socks5
+  ip: 43.230.193.154
   port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: KH
-    city: Phnom Penh
-- proxy: socks5://119.148.7.10:22122
+    city: Unknown
+- proxy: socks5://202.40.190.74:1080
   protocol: socks5
-  ip: 119.148.7.10
-  port: 22122
+  ip: 202.40.190.74
+  port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: BD
-    city: Dhaka
-- proxy: socks5://103.119.60.219:1080
+    city: Unknown
+- proxy: socks5://103.197.241.209:1080
   protocol: socks5
-  ip: 103.119.60.219
+  ip: 103.197.241.209
   port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
-    country: ID
-    city: Jakarta
-- proxy: socks5://113.176.118.150:1080
-  protocol: socks5
-  ip: 113.176.118.150
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VN
-    city: Hanoi
-- proxy: socks5://85.117.248.36:1080
-  protocol: socks5
-  ip: 85.117.248.36
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ES
+    country: MN
     city: Unknown
 - proxy: socks5://45.194.33.12:30001
   protocol: socks5
@@ -298,16 +178,16 @@
   geolocation:
     country: US
     city: Ashburn
-- proxy: socks5://220.158.232.118:1080
+- proxy: socks5://202.74.203.17:1080
   protocol: socks5
-  ip: 220.158.232.118
+  ip: 202.74.203.17
   port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
-    country: KH
-    city: Unknown
+    country: NZ
+    city: Auckland
 - proxy: socks5://15.204.235.27:1080
   protocol: socks5
   ip: 15.204.235.27
@@ -318,26 +198,6 @@
   geolocation:
     country: US
     city: Reston
-- proxy: socks5://124.248.177.44:1080
-  protocol: socks5
-  ip: 124.248.177.44
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: KH
-    city: Unknown
-- proxy: socks5://47.85.37.60:1080
-  protocol: socks5
-  ip: 47.85.37.60
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Unknown
 - proxy: socks5://101.36.104.239:10808
   protocol: socks5
   ip: 101.36.104.239
@@ -368,46 +228,36 @@
   geolocation:
     country: JP
     city: Tokyo
-- proxy: socks5://78.109.137.53:1080
+- proxy: socks5://103.39.49.101:1082
   protocol: socks5
-  ip: 78.109.137.53
+  ip: 103.39.49.101
+  port: 1082
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ID
+    city: Bandung
+- proxy: socks5://141.148.65.110:1081
+  protocol: socks5
+  ip: 141.148.65.110
+  port: 1081
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Ashburn
+- proxy: socks5://151.145.63.243:1080
+  protocol: socks5
+  ip: 151.145.63.243
   port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
-    country: RU
-    city: Unknown
-- proxy: socks5://47.245.165.201:1080
-  protocol: socks5
-  ip: 47.245.165.201
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Frankfurt am Main
-- proxy: socks5://103.216.49.147:1080
-  protocol: socks5
-  ip: 103.216.49.147
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: KH
-    city: Phnom Penh
-- proxy: socks5://203.189.135.73:1080
-  protocol: socks5
-  ip: 203.189.135.73
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: KH
-    city: Phnom Penh
+    country: CA
+    city: Montreal
 - proxy: socks5://102.69.146.59:7080
   protocol: socks5
   ip: 102.69.146.59
@@ -418,36 +268,6 @@
   geolocation:
     country: NG
     city: Lagos
-- proxy: socks5://103.239.201.50:58765
-  protocol: socks5
-  ip: 103.239.201.50
-  port: 58765
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: PH
-    city: Unknown
-- proxy: socks5://168.253.92.93:10808
-  protocol: socks5
-  ip: 168.253.92.93
-  port: 10808
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ZA
-    city: Middelburg
-- proxy: socks5://65.21.252.66:10811
-  protocol: socks5
-  ip: 65.21.252.66
-  port: 10811
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: FI
-    city: Helsinki
 - proxy: socks5://65.21.252.66:10808
   protocol: socks5
   ip: 65.21.252.66
@@ -458,29 +278,19 @@
   geolocation:
     country: FI
     city: Helsinki
-- proxy: socks5://123.0.24.154:9090
+- proxy: socks5://124.248.177.43:1080
   protocol: socks5
-  ip: 123.0.24.154
-  port: 9090
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: BD
-    city: Mīrpur
-- proxy: socks5://5.255.99.75:1080
-  protocol: socks5
-  ip: 5.255.99.75
+  ip: 124.248.177.43
   port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
-    country: NL
+    country: KH
     city: Unknown
-- proxy: socks5://5.255.103.55:1080
+- proxy: socks5://5.255.99.75:1080
   protocol: socks5
-  ip: 5.255.103.55
+  ip: 5.255.99.75
   port: 1080
   https: false
   anonymity: transparent
@@ -498,16 +308,16 @@
   geolocation:
     country: NL
     city: Unknown
-- proxy: socks5://103.180.123.111:1080
+- proxy: socks5://168.138.9.147:1080
   protocol: socks5
-  ip: 103.180.123.111
+  ip: 168.138.9.147
   port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
-    country: ID
-    city: Bekasi
+    country: AU
+    city: Melbourne
 - proxy: socks5://5.255.117.250:1080
   protocol: socks5
   ip: 5.255.117.250
@@ -518,36 +328,6 @@
   geolocation:
     country: NL
     city: Unknown
-- proxy: socks5://5.255.113.177:1080
-  protocol: socks5
-  ip: 5.255.113.177
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: NL
-    city: Unknown
-- proxy: socks5://103.176.187.228:9090
-  protocol: socks5
-  ip: 103.176.187.228
-  port: 9090
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: IN
-    city: Pune
-- proxy: socks5://203.189.135.140:1080
-  protocol: socks5
-  ip: 203.189.135.140
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: KH
-    city: Phnom Penh
 - proxy: socks5://45.194.33.12:30002
   protocol: socks5
   ip: 45.194.33.12
@@ -558,16 +338,6 @@
   geolocation:
     country: US
     city: Ashburn
-- proxy: socks5://5.75.133.113:10808
-  protocol: socks5
-  ip: 5.75.133.113
-  port: 10808
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Unknown
 - proxy: socks5://45.61.188.134:44499
   protocol: socks5
   ip: 45.61.188.134
@@ -588,16 +358,26 @@
   geolocation:
     country: VN
     city: Tra Vinh
-- proxy: socks5://130.255.94.32:5080
+- proxy: socks5://119.148.20.109:22122
   protocol: socks5
-  ip: 130.255.94.32
-  port: 5080
+  ip: 119.148.20.109
+  port: 22122
   https: false
   anonymity: transparent
   score: 1
   geolocation:
-    country: IQ
+    country: BD
     city: Unknown
+- proxy: socks5://27.131.14.9:1088
+  protocol: socks5
+  ip: 27.131.14.9
+  port: 1088
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: BD
+    city: Dhaka
 - proxy: socks5://103.174.122.197:8199
   protocol: socks5
   ip: 103.174.122.197
@@ -608,25 +388,15 @@
   geolocation:
     country: ID
     city: Sumedang
-- proxy: socks5://118.70.151.55:1080
+- proxy: socks5://103.189.63.149:53053
   protocol: socks5
-  ip: 118.70.151.55
-  port: 1080
+  ip: 103.189.63.149
+  port: 53053
   https: false
   anonymity: transparent
   score: 1
   geolocation:
-    country: VN
-    city: Ho Chi Minh City
-- proxy: socks5://80.72.180.122:1080
-  protocol: socks5
-  ip: 80.72.180.122
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: KG
+    country: ID
     city: Unknown
 - proxy: socks5://203.76.123.6:1080
   protocol: socks5
@@ -638,30 +408,50 @@
   geolocation:
     country: BD
     city: Dhaka
-- proxy: socks5://46.241.57.29:1080
+- proxy: socks5://188.113.182.218:1080
   protocol: socks5
-  ip: 46.241.57.29
+  ip: 188.113.182.218
   port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: RU
-    city: Barnaul
-- proxy: socks5://91.107.179.68:10809
+    city: Yuzhno-Sakhalinsk
+- proxy: socks5://113.160.188.21:1080
   protocol: socks5
-  ip: 91.107.179.68
-  port: 10809
+  ip: 113.160.188.21
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: VN
+    city: Thanh Hóa
+- proxy: socks5://49.13.22.249:10802
+  protocol: socks5
+  ip: 49.13.22.249
+  port: 10802
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: DE
     city: Unknown
-- proxy: socks5://49.13.22.249:10802
+- proxy: socks5://49.13.22.249:10813
   protocol: socks5
   ip: 49.13.22.249
-  port: 10802
+  port: 10813
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Unknown
+- proxy: socks5://49.13.22.249:10806
+  protocol: socks5
+  ip: 49.13.22.249
+  port: 10806
   https: false
   anonymity: transparent
   score: 1
@@ -688,6 +478,16 @@
   geolocation:
     country: FI
     city: Helsinki
+- proxy: socks5://65.21.252.66:10802
+  protocol: socks5
+  ip: 65.21.252.66
+  port: 10802
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: FI
+    city: Helsinki
 - proxy: socks5://5.75.133.113:10802
   protocol: socks5
   ip: 5.75.133.113
@@ -698,6 +498,26 @@
   geolocation:
     country: DE
     city: Unknown
+- proxy: socks5://5.75.133.113:10806
+  protocol: socks5
+  ip: 5.75.133.113
+  port: 10806
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Unknown
+- proxy: socks5://103.36.11.18:8199
+  protocol: socks5
+  ip: 103.36.11.18
+  port: 8199
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ID
+    city: Pandeglang
 - proxy: socks5://171.25.158.95:1080
   protocol: socks5
   ip: 171.25.158.95
@@ -708,16 +528,6 @@
   geolocation:
     country: SE
     city: Vaxjo
-- proxy: socks5://49.13.22.249:10807
-  protocol: socks5
-  ip: 49.13.22.249
-  port: 10807
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Unknown
 - proxy: socks5://27.54.121.90:1080
   protocol: socks5
   ip: 27.54.121.90
@@ -728,56 +538,6 @@
   geolocation:
     country: PK
     city: Unknown
-- proxy: socks5://103.138.145.150:1999
-  protocol: socks5
-  ip: 103.138.145.150
-  port: 1999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: BD
-    city: Kishorganj
-- proxy: socks5://203.99.54.238:1080
-  protocol: socks5
-  ip: 203.99.54.238
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: PK
-    city: Faisalabad
-- proxy: socks5://203.99.63.97:1080
-  protocol: socks5
-  ip: 203.99.63.97
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: PK
-    city: Islamabad
-- proxy: socks5://182.184.30.96:1080
-  protocol: socks5
-  ip: 182.184.30.96
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: PK
-    city: Unknown
-- proxy: socks5://103.18.78.157:1080
-  protocol: socks5
-  ip: 103.18.78.157
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ID
-    city: Bogor
 - proxy: socks5://95.3.92.2:1080
   protocol: socks5
   ip: 95.3.92.2
@@ -788,16 +548,6 @@
   geolocation:
     country: TR
     city: Unknown
-- proxy: socks5://118.179.155.202:9090
-  protocol: socks5
-  ip: 118.179.155.202
-  port: 9090
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: BD
-    city: Dhaka
 - proxy: socks5://107.174.30.92:1080
   protocol: socks5
   ip: 107.174.30.92
@@ -808,36 +558,26 @@
   geolocation:
     country: US
     city: Dallas
-- proxy: socks5://95.163.85.73:1080
+- proxy: socks5://202.142.153.220:1080
   protocol: socks5
-  ip: 95.163.85.73
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Unknown
-- proxy: socks5://119.73.109.210:1080
-  protocol: socks5
-  ip: 119.73.109.210
+  ip: 202.142.153.220
   port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: PK
-    city: Unknown
-- proxy: socks5://109.194.174.104:1080
+    city: Lahore
+- proxy: socks5://194.44.255.112:8090
   protocol: socks5
-  ip: 109.194.174.104
-  port: 1080
+  ip: 194.44.255.112
+  port: 8090
   https: false
   anonymity: transparent
   score: 1
   geolocation:
-    country: RU
-    city: Tyumen
+    country: UA
+    city: Lviv
 - proxy: socks5://183.106.215.208:1080
   protocol: socks5
   ip: 183.106.215.208
@@ -848,46 +588,46 @@
   geolocation:
     country: KR
     city: Pohang
-- proxy: socks5://110.76.144.112:1080
+- proxy: socks5://163.47.37.190:1080
   protocol: socks5
-  ip: 110.76.144.112
+  ip: 163.47.37.190
   port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
-    country: ID
-    city: Sukoharjo
-- proxy: socks5://58.27.213.133:1080
+    country: BD
+    city: Kushtia
+- proxy: socks5://103.155.185.26:1088
   protocol: socks5
-  ip: 58.27.213.133
+  ip: 103.155.185.26
+  port: 1088
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: BD
+    city: Bangshal
+- proxy: socks5://110.38.233.122:1080
+  protocol: socks5
+  ip: 110.38.233.122
   port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: PK
-    city: Lahore
-- proxy: socks5://195.13.182.211:8080
+    city: Unknown
+- proxy: socks5://103.178.121.234:1080
   protocol: socks5
-  ip: 195.13.182.211
-  port: 8080
+  ip: 103.178.121.234
+  port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
-    country: LV
-    city: Riga
-- proxy: socks5://45.74.31.41:4084
-  protocol: socks5
-  ip: 45.74.31.41
-  port: 4084
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: LU
-    city: Luxembourg
+    country: PK
+    city: Jhang
 - proxy: socks5://110.39.13.162:1080
   protocol: socks5
   ip: 110.39.13.162
@@ -898,16 +638,6 @@
   geolocation:
     country: PK
     city: Lahore
-- proxy: socks5://45.74.31.42:6369
-  protocol: socks5
-  ip: 45.74.31.42
-  port: 6369
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: LU
-    city: Luxembourg
 - proxy: socks5://110.93.218.62:1080
   protocol: socks5
   ip: 110.93.218.62
@@ -928,76 +658,56 @@
   geolocation:
     country: BD
     city: Qasba
-- proxy: socks5://110.39.151.50:1080
+- proxy: socks5://149.40.242.118:1080
   protocol: socks5
-  ip: 110.39.151.50
+  ip: 149.40.242.118
   port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
-    country: PK
-    city: Lahore
-- proxy: socks5://175.107.30.126:1080
+    country: DE
+    city: Frankfurt am Main
+- proxy: socks5://170.233.72.43:1080
   protocol: socks5
-  ip: 175.107.30.126
+  ip: 170.233.72.43
   port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
-    country: PK
-    city: Lahore
-- proxy: socks5://45.74.31.47:4048
+    country: GP
+    city: Sainte-Anne
+- proxy: socks5://45.74.31.41:10245
   protocol: socks5
-  ip: 45.74.31.47
-  port: 4048
+  ip: 45.74.31.41
+  port: 10245
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: LU
     city: Luxembourg
-- proxy: socks5://81.211.12.53:1080
+- proxy: socks5://103.4.95.90:1080
   protocol: socks5
-  ip: 81.211.12.53
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Unknown
-- proxy: socks5://101.53.238.37:1080
-  protocol: socks5
-  ip: 101.53.238.37
+  ip: 103.4.95.90
   port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: PK
-    city: Karachi
-- proxy: socks5://69.55.49.177:38182
+    city: Lahore
+- proxy: socks5://202.44.106.141:1080
   protocol: socks5
-  ip: 69.55.49.177
-  port: 38182
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: North Bergen
-- proxy: socks5://152.69.202.88:1080
-  protocol: socks5
-  ip: 152.69.202.88
+  ip: 202.44.106.141
   port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
-    country: JP
-    city: Osaka
+    country: BD
+    city: Dhaka
 - proxy: socks5://208.92.216.54:1080
   protocol: socks5
   ip: 208.92.216.54
@@ -1008,16 +718,16 @@
   geolocation:
     country: US
     city: Beverly Hills
-- proxy: socks5://103.240.68.154:1080
+- proxy: socks5://38.172.125.42:1080
   protocol: socks5
-  ip: 103.240.68.154
+  ip: 38.172.125.42
   port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
-    country: ID
-    city: Unknown
+    country: US
+    city: Lubbock
 - proxy: socks5://82.180.146.251:10800
   protocol: socks5
   ip: 82.180.146.251
@@ -1038,16 +748,16 @@
   geolocation:
     country: BD
     city: Unknown
-- proxy: socks5://45.198.20.28:1080
+- proxy: socks5://200.4.107.137:1080
   protocol: socks5
-  ip: 45.198.20.28
+  ip: 200.4.107.137
   port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
-    country: ID
-    city: Jakarta
+    country: BR
+    city: Feira de Santana
 - proxy: socks5://188.226.27.24:1080
   protocol: socks5
   ip: 188.226.27.24
@@ -1058,6 +768,16 @@
   geolocation:
     country: RU
     city: Yekaterinburg
+- proxy: socks5://204.8.189.118:1080
+  protocol: socks5
+  ip: 204.8.189.118
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Poplar Bluff
 - proxy: socks5://24.121.176.155:1080
   protocol: socks5
   ip: 24.121.176.155
@@ -1068,46 +788,6 @@
   geolocation:
     country: US
     city: Lake Havasu City
-- proxy: socks5://195.13.182.212:443
-  protocol: socks5
-  ip: 195.13.182.212
-  port: 443
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: LV
-    city: Riga
-- proxy: socks5://176.62.237.51:1080
-  protocol: socks5
-  ip: 176.62.237.51
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CZ
-    city: Prachatice
-- proxy: socks5://203.189.153.170:1080
-  protocol: socks5
-  ip: 203.189.153.170
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: KH
-    city: Unknown
-- proxy: socks5://129.222.104.186:1080
-  protocol: socks5
-  ip: 129.222.104.186
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Winnipeg
 - proxy: socks5://107.174.30.93:1080
   protocol: socks5
   ip: 107.174.30.93
@@ -1148,10 +828,10 @@
   geolocation:
     country: BR
     city: Recife
-- proxy: socks5://95.216.8.124:1083
+- proxy: socks5://95.216.8.124:1080
   protocol: socks5
   ip: 95.216.8.124
-  port: 1083
+  port: 1080
   https: false
   anonymity: transparent
   score: 1
@@ -1168,9 +848,29 @@
   geolocation:
     country: KR
     city: Suwon
-- proxy: socks5://103.25.208.172:2021
+- proxy: socks5://78.80.149.106:1080
   protocol: socks5
-  ip: 103.25.208.172
+  ip: 78.80.149.106
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CZ
+    city: Prague
+- proxy: socks5://95.216.8.124:1086
+  protocol: socks5
+  ip: 95.216.8.124
+  port: 1086
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: FI
+    city: Helsinki
+- proxy: socks5://103.25.209.202:2021
+  protocol: socks5
+  ip: 103.25.209.202
   port: 2021
   https: false
   anonymity: transparent
@@ -1178,16 +878,26 @@
   geolocation:
     country: ID
     city: Purwokerto Wetan
-- proxy: socks5://45.74.31.40:36949
+- proxy: socks5://71.44.207.66:1080
   protocol: socks5
-  ip: 45.74.31.40
-  port: 36949
+  ip: 71.44.207.66
+  port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
-    country: LU
-    city: Luxembourg
+    country: US
+    city: Tampa
+- proxy: socks5://113.163.189.162:1080
+  protocol: socks5
+  ip: 113.163.189.162
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: VN
+    city: Ho Chi Minh City
 - proxy: socks5://8.218.48.35:8099
   protocol: socks5
   ip: 8.218.48.35
@@ -1198,26 +908,16 @@
   geolocation:
     country: HK
     city: Hong Kong
-- proxy: socks5://103.82.246.255:1080
+- proxy: socks5://79.98.32.17:1080
   protocol: socks5
-  ip: 103.82.246.255
+  ip: 79.98.32.17
   port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
-    country: ID
-    city: Banyuwangi
-- proxy: socks5://74.112.62.118:1080
-  protocol: socks5
-  ip: 74.112.62.118
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Naples
+    country: GB
+    city: Unknown
 - proxy: socks5://8.218.41.24:8099
   protocol: socks5
   ip: 8.218.41.24
@@ -1238,36 +938,26 @@
   geolocation:
     country: US
     city: Unknown
-- proxy: socks5://45.74.31.46:41251
+- proxy: socks5://68.104.184.104:1080
   protocol: socks5
-  ip: 45.74.31.46
-  port: 41251
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: LU
-    city: Luxembourg
-- proxy: socks5://115.127.69.169:12332
-  protocol: socks5
-  ip: 115.127.69.169
-  port: 12332
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: BD
-    city: Dhaka
-- proxy: socks5://43.155.143.227:1080
-  protocol: socks5
-  ip: 43.155.143.227
+  ip: 68.104.184.104
   port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
-    country: KR
-    city: Seoul
+    country: US
+    city: Phoenix
+- proxy: socks5://165.101.43.171:1080
+  protocol: socks5
+  ip: 165.101.43.171
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ZZ
+    city: Unknown
 - proxy: socks5://176.9.107.170:1083
   protocol: socks5
   ip: 176.9.107.170
@@ -1278,36 +968,26 @@
   geolocation:
     country: DE
     city: Frankfurt am Main
-- proxy: socks5://194.180.158.62:1080
+- proxy: socks5://45.74.31.41:15282
   protocol: socks5
-  ip: 194.180.158.62
-  port: 1080
+  ip: 45.74.31.41
+  port: 15282
   https: false
   anonymity: transparent
   score: 1
   geolocation:
-    country: RO
-    city: Iasi
-- proxy: socks5://43.252.237.169:1080
+    country: LU
+    city: Luxembourg
+- proxy: socks5://45.74.31.46:11729
   protocol: socks5
-  ip: 43.252.237.169
-  port: 1080
+  ip: 45.74.31.46
+  port: 11729
   https: false
   anonymity: transparent
   score: 1
   geolocation:
-    country: ID
-    city: Bogor
-- proxy: socks5://103.155.184.51:9898
-  protocol: socks5
-  ip: 103.155.184.51
-  port: 9898
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: BD
-    city: Bangshal
+    country: LU
+    city: Luxembourg
 - proxy: socks5://117.20.17.210:1080
   protocol: socks5
   ip: 117.20.17.210
@@ -1318,15 +998,15 @@
   geolocation:
     country: PK
     city: Unknown
-- proxy: socks5://160.191.49.84:1080
+- proxy: socks5://103.66.62.187:1080
   protocol: socks5
-  ip: 160.191.49.84
+  ip: 103.66.62.187
   port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
-    country: ZZ
+    country: ID
     city: Unknown
 - proxy: socks5://149.88.72.174:5555
   protocol: socks5
@@ -1338,6 +1018,66 @@
   geolocation:
     country: GB
     city: London
+- proxy: socks5://171.253.90.204:1089
+  protocol: socks5
+  ip: 171.253.90.204
+  port: 1089
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: VN
+    city: Hanoi
+- proxy: socks5://45.74.31.46:11527
+  protocol: socks5
+  ip: 45.74.31.46
+  port: 11527
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: LU
+    city: Luxembourg
+- proxy: socks5://45.74.31.47:4450
+  protocol: socks5
+  ip: 45.74.31.47
+  port: 4450
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: LU
+    city: Luxembourg
+- proxy: socks5://209.160.241.5:1080
+  protocol: socks5
+  ip: 209.160.241.5
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Los Angeles
+- proxy: socks5://149.248.18.106:1081
+  protocol: socks5
+  ip: 149.248.18.106
+  port: 1081
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Los Angeles
+- proxy: socks5://45.74.31.42:4014
+  protocol: socks5
+  ip: 45.74.31.42
+  port: 4014
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: LU
+    city: Luxembourg
 - proxy: socks5://43.108.84.178:1080
   protocol: socks5
   ip: 43.108.84.178
@@ -1348,66 +1088,26 @@
   geolocation:
     country: SG
     city: Unknown
-- proxy: socks5://115.186.138.170:1080
+- proxy: socks5://45.74.31.42:4138
   protocol: socks5
-  ip: 115.186.138.170
+  ip: 45.74.31.42
+  port: 4138
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: LU
+    city: Luxembourg
+- proxy: socks5://102.211.145.179:1080
+  protocol: socks5
+  ip: 102.211.145.179
   port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
-    country: PK
-    city: Islamabad
-- proxy: socks5://201.4.65.79:46266
-  protocol: socks5
-  ip: 201.4.65.79
-  port: 46266
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: BR
-    city: Sete Lagoas
-- proxy: socks5://116.104.52.59:1039
-  protocol: socks5
-  ip: 116.104.52.59
-  port: 1039
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VN
-    city: Hanoi
-- proxy: socks5://5.252.155.29:1080
-  protocol: socks5
-  ip: 5.252.155.29
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: PA
-    city: Unknown
-- proxy: socks5://58.187.97.254:1101
-  protocol: socks5
-  ip: 58.187.97.254
-  port: 1101
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VN
-    city: Hanoi
-- proxy: socks5://182.160.101.54:1080
-  protocol: socks5
-  ip: 182.160.101.54
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: BD
-    city: Dhaka
+    country: KE
+    city: Nairobi
 - proxy: socks5://103.17.215.9:20021
   protocol: socks5
   ip: 103.17.215.9
@@ -1428,66 +1128,16 @@
   geolocation:
     country: ID
     city: Unknown
-- proxy: socks5://45.13.234.179:10808
+- proxy: socks5://45.74.31.41:4471
   protocol: socks5
-  ip: 45.13.234.179
-  port: 10808
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Secaucus
-- proxy: socks5://45.74.31.42:46930
-  protocol: socks5
-  ip: 45.74.31.42
-  port: 46930
+  ip: 45.74.31.41
+  port: 4471
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: LU
     city: Luxembourg
-- proxy: socks5://109.248.213.98:1080
-  protocol: socks5
-  ip: 109.248.213.98
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: KZ
-    city: Karaganda
-- proxy: socks5://45.74.31.40:25257
-  protocol: socks5
-  ip: 45.74.31.40
-  port: 25257
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: LU
-    city: Luxembourg
-- proxy: socks5://5.255.97.22:1080
-  protocol: socks5
-  ip: 5.255.97.22
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: NL
-    city: Unknown
-- proxy: socks5://171.253.91.148:1068
-  protocol: socks5
-  ip: 171.253.91.148
-  port: 1068
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VN
-    city: Hanoi
 - proxy: socks5://45.77.27.98:10802
   protocol: socks5
   ip: 45.77.27.98
@@ -1498,16 +1148,6 @@
   geolocation:
     country: JP
     city: Heiwajima
-- proxy: socks5://45.74.31.46:6512
-  protocol: socks5
-  ip: 45.74.31.46
-  port: 6512
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: LU
-    city: Luxembourg
 - proxy: socks5://209.250.236.82:10802
   protocol: socks5
   ip: 209.250.236.82
@@ -1518,6 +1158,16 @@
   geolocation:
     country: DE
     city: Frankfurt am Main
+- proxy: socks5://58.187.97.254:1064
+  protocol: socks5
+  ip: 58.187.97.254
+  port: 1064
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: VN
+    city: Hanoi
 - proxy: socks5://104.222.245.104:20000
   protocol: socks5
   ip: 104.222.245.104
@@ -1538,6 +1188,16 @@
   geolocation:
     country: US
     city: Unknown
+- proxy: socks5://116.104.52.124:1069
+  protocol: socks5
+  ip: 116.104.52.124
+  port: 1069
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: VN
+    city: Hanoi
 - proxy: socks5://45.77.27.98:10805
   protocol: socks5
   ip: 45.77.27.98
@@ -1548,115 +1208,25 @@
   geolocation:
     country: JP
     city: Heiwajima
-- proxy: socks5://45.74.31.47:8001
-  protocol: socks5
-  ip: 45.74.31.47
-  port: 8001
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: LU
-    city: Luxembourg
-- proxy: socks5://45.74.31.47:9651
-  protocol: socks5
-  ip: 45.74.31.47
-  port: 9651
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: LU
-    city: Luxembourg
-- proxy: socks5://27.69.70.18:1044
-  protocol: socks5
-  ip: 27.69.70.18
-  port: 1044
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VN
-    city: Unknown
-- proxy: socks5://184.107.141.142:1080
-  protocol: socks5
-  ip: 184.107.141.142
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Unknown
-- proxy: socks5://88.198.69.51:1095
+- proxy: socks5://88.198.69.51:1090
   protocol: socks5
   ip: 88.198.69.51
-  port: 1095
+  port: 1090
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: DE
     city: Unknown
-- proxy: socks5://91.225.109.154:1080
+- proxy: socks5://163.5.85.149:1080
   protocol: socks5
-  ip: 91.225.109.154
+  ip: 163.5.85.149
   port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
-    country: UA
-    city: Kryvyi Rih
-- proxy: socks5://42.112.14.230:1115
-  protocol: socks5
-  ip: 42.112.14.230
-  port: 1115
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VN
-    city: Ho Chi Minh City
-- proxy: socks5://42.112.14.230:1057
-  protocol: socks5
-  ip: 42.112.14.230
-  port: 1057
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VN
-    city: Ho Chi Minh City
-- proxy: socks5://116.202.32.250:1086
-  protocol: socks5
-  ip: 116.202.32.250
-  port: 1086
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Unknown
-- proxy: socks5://116.202.32.250:1081
-  protocol: socks5
-  ip: 116.202.32.250
-  port: 1081
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Unknown
-- proxy: socks5://116.202.32.250:1083
-  protocol: socks5
-  ip: 116.202.32.250
-  port: 1083
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
+    country: FR
     city: Unknown
 - proxy: socks5://160.251.176.185:1080
   protocol: socks5
@@ -1668,36 +1238,6 @@
   geolocation:
     country: JP
     city: Unknown
-- proxy: socks5://89.213.208.131:1080
-  protocol: socks5
-  ip: 89.213.208.131
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: GB
-    city: Unknown
-- proxy: socks5://113.23.66.71:1080
-  protocol: socks5
-  ip: 113.23.66.71
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VN
-    city: Haiphong
-- proxy: socks5://45.74.31.41:4784
-  protocol: socks5
-  ip: 45.74.31.41
-  port: 4784
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: LU
-    city: Luxembourg
 - proxy: socks5://209.250.236.82:10805
   protocol: socks5
   ip: 209.250.236.82
@@ -1708,36 +1248,26 @@
   geolocation:
     country: DE
     city: Frankfurt am Main
-- proxy: socks5://45.74.31.42:4598
+- proxy: socks5://147.45.60.252:1082
   protocol: socks5
-  ip: 45.74.31.42
-  port: 4598
+  ip: 147.45.60.252
+  port: 1082
   https: false
   anonymity: transparent
   score: 1
   geolocation:
-    country: LU
-    city: Luxembourg
-- proxy: socks5://45.74.31.41:4764
+    country: RU
+    city: Unknown
+- proxy: socks5://188.75.3.66:1080
   protocol: socks5
-  ip: 45.74.31.41
-  port: 4764
+  ip: 188.75.3.66
+  port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
-    country: LU
-    city: Luxembourg
-- proxy: socks5://58.187.97.254:1118
-  protocol: socks5
-  ip: 58.187.97.254
-  port: 1118
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VN
-    city: Hanoi
+    country: RU
+    city: Unknown
 - proxy: socks5://209.250.236.82:10801
   protocol: socks5
   ip: 209.250.236.82
@@ -1748,26 +1278,16 @@
   geolocation:
     country: DE
     city: Frankfurt am Main
-- proxy: socks5://103.171.122.216:10808
+- proxy: socks5://103.88.234.239:40002
   protocol: socks5
-  ip: 103.171.122.216
-  port: 10808
+  ip: 103.88.234.239
+  port: 40002
   https: false
   anonymity: transparent
   score: 1
   geolocation:
-    country: PK
-    city: Unknown
-- proxy: socks5://90.168.207.33:1080
-  protocol: socks5
-  ip: 90.168.207.33
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ES
-    city: Valdemoro
+    country: MX
+    city: Mexico City
 - proxy: socks5://104.222.242.132:20167
   protocol: socks5
   ip: 104.222.242.132
@@ -1778,16 +1298,6 @@
   geolocation:
     country: US
     city: Unknown
-- proxy: socks5://45.74.31.46:6371
-  protocol: socks5
-  ip: 45.74.31.46
-  port: 6371
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: LU
-    city: Luxembourg
 - proxy: socks5://45.77.27.98:10801
   protocol: socks5
   ip: 45.77.27.98
@@ -1798,26 +1308,16 @@
   geolocation:
     country: JP
     city: Heiwajima
-- proxy: socks5://88.198.69.51:1098
+- proxy: socks5://88.198.69.51:1091
   protocol: socks5
   ip: 88.198.69.51
-  port: 1098
+  port: 1091
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: DE
     city: Unknown
-- proxy: socks5://45.74.31.40:7549
-  protocol: socks5
-  ip: 45.74.31.40
-  port: 7549
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: LU
-    city: Luxembourg
 - proxy: socks5://183.60.148.6:20000
   protocol: socks5
   ip: 183.60.148.6
@@ -1828,26 +1328,26 @@
   geolocation:
     country: CN
     city: Unknown
-- proxy: socks5://172.245.21.34:40001
+- proxy: socks5://45.74.31.46:11955
   protocol: socks5
-  ip: 172.245.21.34
-  port: 40001
+  ip: 45.74.31.46
+  port: 11955
   https: false
   anonymity: transparent
   score: 1
   geolocation:
-    country: US
-    city: Unknown
-- proxy: socks5://43.153.182.11:7777
+    country: LU
+    city: Luxembourg
+- proxy: socks5://116.104.55.217:1115
   protocol: socks5
-  ip: 43.153.182.11
-  port: 7777
+  ip: 116.104.55.217
+  port: 1115
   https: false
   anonymity: transparent
   score: 1
   geolocation:
-    country: JP
-    city: Tokyo
+    country: VN
+    city: Hanoi
 - proxy: socks5://178.92.120.194:5000
   protocol: socks5
   ip: 178.92.120.194
@@ -1858,16 +1358,106 @@
   geolocation:
     country: UA
     city: Bolekhiv
-- proxy: socks5://154.23.242.244:1080
+- proxy: socks5://42.117.236.220:1080
   protocol: socks5
-  ip: 154.23.242.244
+  ip: 42.117.236.220
   port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
-    country: US
+    country: VN
+    city: Hanoi
+- proxy: socks5://45.74.31.47:8682
+  protocol: socks5
+  ip: 45.74.31.47
+  port: 8682
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: LU
+    city: Luxembourg
+- proxy: socks5://45.74.31.42:4989
+  protocol: socks5
+  ip: 45.74.31.42
+  port: 4989
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: LU
+    city: Luxembourg
+- proxy: socks5://45.74.31.40:7930
+  protocol: socks5
+  ip: 45.74.31.40
+  port: 7930
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: LU
+    city: Luxembourg
+- proxy: socks5://45.74.31.40:7831
+  protocol: socks5
+  ip: 45.74.31.40
+  port: 7831
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: LU
+    city: Luxembourg
+- proxy: socks5://45.74.31.47:8731
+  protocol: socks5
+  ip: 45.74.31.47
+  port: 8731
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: LU
+    city: Luxembourg
+- proxy: socks5://45.74.31.40:7824
+  protocol: socks5
+  ip: 45.74.31.40
+  port: 7824
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: LU
+    city: Luxembourg
+- proxy: socks5://185.217.108.19:1080
+  protocol: socks5
+  ip: 185.217.108.19
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Frankfurt am Main
+- proxy: socks5://91.107.162.214:1080
+  protocol: socks5
+  ip: 91.107.162.214
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
     city: Unknown
+- proxy: socks5://42.112.14.230:1072
+  protocol: socks5
+  ip: 42.112.14.230
+  port: 1072
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: VN
+    city: Ho Chi Minh City
 - proxy: socks5://107.219.228.250:7777
   protocol: socks5
   ip: 107.219.228.250
@@ -1948,19 +1538,19 @@
   geolocation:
     country: DE
     city: Düsseldorf
-- proxy: socks5://5.255.117.127:1080
+- proxy: socks5://124.248.191.117:1080
   protocol: socks5
-  ip: 5.255.117.127
+  ip: 124.248.191.117
   port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
-    country: NL
-    city: Unknown
-- proxy: socks5://124.248.191.117:1080
+    country: KH
+    city: Phnom Penh
+- proxy: socks5://202.62.55.95:1080
   protocol: socks5
-  ip: 124.248.191.117
+  ip: 202.62.55.95
   port: 1080
   https: false
   anonymity: transparent
@@ -2018,6 +1608,16 @@
   geolocation:
     country: KR
     city: Bucheon-si
+- proxy: socks5://5.255.113.177:1080
+  protocol: socks5
+  ip: 5.255.113.177
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: NL
+    city: Unknown
 - proxy: socks5://194.163.182.6:1080
   protocol: socks5
   ip: 194.163.182.6
@@ -2038,19 +1638,19 @@
   geolocation:
     country: CN
     city: Chengdu
-- proxy: socks5://184.185.2.12:4145
+- proxy: socks5://163.5.53.209:1080
   protocol: socks5
-  ip: 184.185.2.12
-  port: 4145
+  ip: 163.5.53.209
+  port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
-    country: US
-    city: Omaha
-- proxy: socks5://199.66.183.226:4145
+    country: FR
+    city: Unknown
+- proxy: socks5://199.66.183.251:4145
   protocol: socks5
-  ip: 199.66.183.226
+  ip: 199.66.183.251
   port: 4145
   https: false
   anonymity: transparent
@@ -2058,6 +1658,476 @@
   geolocation:
     country: US
     city: Douglasville
+- proxy: socks5://199.66.182.232:4145
+  protocol: socks5
+  ip: 199.66.182.232
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Douglasville
+- proxy: socks5://49.12.188.170:3001
+  protocol: socks5
+  ip: 49.12.188.170
+  port: 3001
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Unknown
+- proxy: socks5://78.142.217.197:1080
+  protocol: socks5
+  ip: 78.142.217.197
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Piscataway
+- proxy: socks5://184.182.240.12:4145
+  protocol: socks5
+  ip: 184.182.240.12
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Phoenix
+- proxy: socks5://192.252.209.158:4145
+  protocol: socks5
+  ip: 192.252.209.158
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Portland
+- proxy: socks5://184.178.172.11:4145
+  protocol: socks5
+  ip: 184.178.172.11
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Roanoke
+- proxy: socks5://104.200.135.46:4145
+  protocol: socks5
+  ip: 104.200.135.46
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Los Angeles
+- proxy: socks5://80.82.54.243:1080
+  protocol: socks5
+  ip: 80.82.54.243
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Voronezh
+- proxy: socks5://216.105.128.144:4145
+  protocol: socks5
+  ip: 216.105.128.144
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Simpsonville
+- proxy: socks5://174.77.111.196:4145
+  protocol: socks5
+  ip: 174.77.111.196
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Unknown
+- proxy: socks5://45.198.20.28:1080
+  protocol: socks5
+  ip: 45.198.20.28
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ID
+    city: Jakarta
+- proxy: socks5://116.104.52.59:1057
+  protocol: socks5
+  ip: 116.104.52.59
+  port: 1057
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: VN
+    city: Hanoi
+- proxy: socks5://174.75.211.193:4145
+  protocol: socks5
+  ip: 174.75.211.193
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Unknown
+- proxy: socks5://158.101.8.92:1080
+  protocol: socks5
+  ip: 158.101.8.92
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Phoenix
+- proxy: socks5://194.180.158.62:1080
+  protocol: socks5
+  ip: 194.180.158.62
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RO
+    city: Iasi
+- proxy: socks5://46.174.120.163:8090
+  protocol: socks5
+  ip: 46.174.120.163
+  port: 8090
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: UA
+    city: Lviv
+- proxy: socks5://90.151.107.14:1080
+  protocol: socks5
+  ip: 90.151.107.14
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Yekaterinburg
+- proxy: socks5://202.91.41.102:1080
+  protocol: socks5
+  ip: 202.91.41.102
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: BD
+    city: Gāzipur
+- proxy: socks5://142.54.231.38:4145
+  protocol: socks5
+  ip: 142.54.231.38
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Unknown
+- proxy: socks5://176.193.91.171:1080
+  protocol: socks5
+  ip: 176.193.91.171
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Cheboksary
+- proxy: socks5://192.252.209.155:14455
+  protocol: socks5
+  ip: 192.252.209.155
+  port: 14455
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Portland
+- proxy: socks5://171.253.91.148:1066
+  protocol: socks5
+  ip: 171.253.91.148
+  port: 1066
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: VN
+    city: Hanoi
+- proxy: socks5://81.168.119.85:443
+  protocol: socks5
+  ip: 81.168.119.85
+  port: 443
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: Crawley
+- proxy: socks5://91.186.211.105:1080
+  protocol: socks5
+  ip: 91.186.211.105
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Unknown
+- proxy: socks5://27.69.70.18:1057
+  protocol: socks5
+  ip: 27.69.70.18
+  port: 1057
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: VN
+    city: Unknown
+- proxy: socks5://91.238.123.208:1080
+  protocol: socks5
+  ip: 91.238.123.208
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Unknown
+- proxy: socks5://199.66.182.243:4145
+  protocol: socks5
+  ip: 199.66.182.243
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Douglasville
+- proxy: socks5://171.253.90.204:1118
+  protocol: socks5
+  ip: 171.253.90.204
+  port: 1118
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: VN
+    city: Hanoi
+- proxy: socks5://107.181.161.81:4145
+  protocol: socks5
+  ip: 107.181.161.81
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Unknown
+- proxy: socks5://84.42.102.18:1080
+  protocol: socks5
+  ip: 84.42.102.18
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Unknown
+- proxy: socks5://175.107.30.110:1080
+  protocol: socks5
+  ip: 175.107.30.110
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: PK
+    city: Lahore
+- proxy: socks5://95.64.183.46:1080
+  protocol: socks5
+  ip: 95.64.183.46
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Moscow
+- proxy: socks5://27.69.70.18:1091
+  protocol: socks5
+  ip: 27.69.70.18
+  port: 1091
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: VN
+    city: Unknown
+- proxy: socks5://188.132.150.240:1080
+  protocol: socks5
+  ip: 188.132.150.240
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TR
+    city: Unknown
+- proxy: socks5://103.118.85.146:1080
+  protocol: socks5
+  ip: 103.118.85.146
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: BD
+    city: Birampur
+- proxy: socks5://98.170.57.249:4145
+  protocol: socks5
+  ip: 98.170.57.249
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Unknown
+- proxy: socks5://157.228.131.152:1080
+  protocol: socks5
+  ip: 157.228.131.152
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: Unknown
+- proxy: socks5://58.187.97.254:1119
+  protocol: socks5
+  ip: 58.187.97.254
+  port: 1119
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: VN
+    city: Hanoi
+- proxy: socks5://152.70.104.79:1080
+  protocol: socks5
+  ip: 152.70.104.79
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: JP
+    city: Unknown
+- proxy: socks5://192.111.129.150:4145
+  protocol: socks5
+  ip: 192.111.129.150
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CA
+    city: Brampton
+- proxy: socks5://155.2.192.224:1080
+  protocol: socks5
+  ip: 155.2.192.224
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Unknown
+- proxy: socks5://91.107.179.68:10809
+  protocol: socks5
+  ip: 91.107.179.68
+  port: 10809
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Unknown
+- proxy: socks5://116.104.52.59:1042
+  protocol: socks5
+  ip: 116.104.52.59
+  port: 1042
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: VN
+    city: Hanoi
+- proxy: socks5://77.51.182.67:1080
+  protocol: socks5
+  ip: 77.51.182.67
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Podolsk
+- proxy: socks5://98.175.31.222:4145
+  protocol: socks5
+  ip: 98.175.31.222
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Norfolk
+- proxy: socks5://124.248.191.83:1080
+  protocol: socks5
+  ip: 124.248.191.83
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: KH
+    city: Phnom Penh
+- proxy: socks5://89.43.133.56:1080
+  protocol: socks5
+  ip: 89.43.133.56
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: HU
+    city: Unknown
 - proxy: socks5://184.181.217.210:4145
   protocol: socks5
   ip: 184.181.217.210
@@ -2068,6 +2138,2656 @@
   geolocation:
     country: US
     city: Unknown
+- proxy: socks5://149.104.24.86:40001
+  protocol: socks5
+  ip: 149.104.24.86
+  port: 40001
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: HK
+    city: Unknown
+- proxy: socks5://203.189.135.73:1080
+  protocol: socks5
+  ip: 203.189.135.73
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: KH
+    city: Phnom Penh
+- proxy: socks5://118.70.151.55:1080
+  protocol: socks5
+  ip: 118.70.151.55
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: VN
+    city: Ho Chi Minh City
+- proxy: socks5://107.152.98.5:4145
+  protocol: socks5
+  ip: 107.152.98.5
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Unknown
+- proxy: socks5://83.237.214.70:1080
+  protocol: socks5
+  ip: 83.237.214.70
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Moscow
+- proxy: socks5://212.115.59.74:1080
+  protocol: socks5
+  ip: 212.115.59.74
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Unknown
+- proxy: socks5://5.255.97.22:1080
+  protocol: socks5
+  ip: 5.255.97.22
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: NL
+    city: Unknown
+- proxy: socks5://85.92.153.24:1080
+  protocol: socks5
+  ip: 85.92.153.24
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Garden City
+- proxy: socks5://47.197.80.108:1080
+  protocol: socks5
+  ip: 47.197.80.108
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: St. Petersburg
+- proxy: socks5://72.49.49.11:31034
+  protocol: socks5
+  ip: 72.49.49.11
+  port: 31034
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Cincinnati
+- proxy: socks5://138.2.216.186:1080
+  protocol: socks5
+  ip: 138.2.216.186
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Ashburn
+- proxy: socks5://82.21.200.149:1080
+  protocol: socks5
+  ip: 82.21.200.149
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: Rossendale
+- proxy: socks5://27.69.71.254:1094
+  protocol: socks5
+  ip: 27.69.71.254
+  port: 1094
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: VN
+    city: Unknown
+- proxy: socks5://72.195.114.169:4145
+  protocol: socks5
+  ip: 72.195.114.169
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Unknown
+- proxy: socks5://160.187.1.225:9050
+  protocol: socks5
+  ip: 160.187.1.225
+  port: 9050
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ZZ
+    city: Unknown
+- proxy: socks5://95.216.8.124:1085
+  protocol: socks5
+  ip: 95.216.8.124
+  port: 1085
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: FI
+    city: Helsinki
+- proxy: socks5://199.66.183.226:4145
+  protocol: socks5
+  ip: 199.66.183.226
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Douglasville
+- proxy: socks5://203.99.54.238:1080
+  protocol: socks5
+  ip: 203.99.54.238
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: PK
+    city: Faisalabad
+- proxy: socks5://103.136.106.5:1081
+  protocol: socks5
+  ip: 103.136.106.5
+  port: 1081
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: BD
+    city: Unknown
+- proxy: socks5://154.23.242.244:1080
+  protocol: socks5
+  ip: 154.23.242.244
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Unknown
+- proxy: socks5://104.37.135.145:4145
+  protocol: socks5
+  ip: 104.37.135.145
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Unknown
+- proxy: socks5://168.253.92.93:10808
+  protocol: socks5
+  ip: 168.253.92.93
+  port: 10808
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ZA
+    city: Middelburg
+- proxy: socks5://78.40.198.4:8443
+  protocol: socks5
+  ip: 78.40.198.4
+  port: 8443
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: NL
+    city: Unknown
+- proxy: socks5://116.104.52.124:1065
+  protocol: socks5
+  ip: 116.104.52.124
+  port: 1065
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: VN
+    city: Hanoi
+- proxy: socks5://74.119.144.60:4145
+  protocol: socks5
+  ip: 74.119.144.60
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Unknown
+- proxy: socks5://216.51.177.106:1080
+  protocol: socks5
+  ip: 216.51.177.106
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Boone
+- proxy: socks5://158.101.152.7:7890
+  protocol: socks5
+  ip: 158.101.152.7
+  port: 7890
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: JP
+    city: Unknown
+- proxy: socks5://58.187.192.47:1080
+  protocol: socks5
+  ip: 58.187.192.47
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: VN
+    city: Hanoi
+- proxy: socks5://5.255.103.55:1080
+  protocol: socks5
+  ip: 5.255.103.55
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: NL
+    city: Unknown
+- proxy: socks5://1.53.40.240:1080
+  protocol: socks5
+  ip: 1.53.40.240
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: VN
+    city: Ho Chi Minh City
+- proxy: socks5://103.239.52.100:1080
+  protocol: socks5
+  ip: 103.239.52.100
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: KH
+    city: Unknown
+- proxy: socks5://84.42.63.113:1080
+  protocol: socks5
+  ip: 84.42.63.113
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Unknown
+- proxy: socks5://202.4.101.249:9090
+  protocol: socks5
+  ip: 202.4.101.249
+  port: 9090
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: BD
+    city: Unknown
+- proxy: socks5://185.247.141.86:1080
+  protocol: socks5
+  ip: 185.247.141.86
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: FI
+    city: Helsinki
+- proxy: socks5://209.97.150.167:1080
+  protocol: socks5
+  ip: 209.97.150.167
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Clifton
+- proxy: socks5://88.247.171.120:1080
+  protocol: socks5
+  ip: 88.247.171.120
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TR
+    city: Bayrakli
+- proxy: socks5://221.202.27.194:10806
+  protocol: socks5
+  ip: 221.202.27.194
+  port: 10806
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CN
+    city: Unknown
+- proxy: socks5://91.151.195.138:1080
+  protocol: socks5
+  ip: 91.151.195.138
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: St Petersburg
+- proxy: socks5://45.92.217.106:1080
+  protocol: socks5
+  ip: 45.92.217.106
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Frankfurt am Main
+- proxy: socks5://58.186.53.15:1080
+  protocol: socks5
+  ip: 58.186.53.15
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: VN
+    city: Hanoi
+- proxy: socks5://130.255.95.177:4080
+  protocol: socks5
+  ip: 130.255.95.177
+  port: 4080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: IQ
+    city: Unknown
+- proxy: socks5://68.71.247.130:4145
+  protocol: socks5
+  ip: 68.71.247.130
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CA
+    city: Toronto
+- proxy: socks5://82.21.200.223:1080
+  protocol: socks5
+  ip: 82.21.200.223
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: Rossendale
+- proxy: socks5://213.79.5.192:1080
+  protocol: socks5
+  ip: 213.79.5.192
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Unknown
+- proxy: socks5://98.178.72.21:10919
+  protocol: socks5
+  ip: 98.178.72.21
+  port: 10919
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Unknown
+- proxy: socks5://139.162.78.109:1080
+  protocol: socks5
+  ip: 139.162.78.109
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: JP
+    city: Tokyo
+- proxy: socks5://72.195.101.99:4145
+  protocol: socks5
+  ip: 72.195.101.99
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Unknown
+- proxy: socks5://184.181.217.206:4145
+  protocol: socks5
+  ip: 184.181.217.206
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Unknown
+- proxy: socks5://198.199.86.11:1080
+  protocol: socks5
+  ip: 198.199.86.11
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: North Bergen
+- proxy: socks5://82.65.237.58:9050
+  protocol: socks5
+  ip: 82.65.237.58
+  port: 9050
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: FR
+    city: Trets
+- proxy: socks5://109.194.174.104:1080
+  protocol: socks5
+  ip: 109.194.174.104
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Tyumen
+- proxy: socks5://141.147.109.224:1080
+  protocol: socks5
+  ip: 141.147.109.224
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: Slough
+- proxy: socks5://192.111.137.34:18765
+  protocol: socks5
+  ip: 192.111.137.34
+  port: 18765
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CA
+    city: Brampton
+- proxy: socks5://161.97.106.223:9050
+  protocol: socks5
+  ip: 161.97.106.223
+  port: 9050
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Nuremberg
+- proxy: socks5://103.151.74.5:2025
+  protocol: socks5
+  ip: 103.151.74.5
+  port: 2025
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: BD
+    city: Unknown
+- proxy: socks5://89.213.208.34:1080
+  protocol: socks5
+  ip: 89.213.208.34
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: Unknown
+- proxy: socks5://91.107.162.214:1081
+  protocol: socks5
+  ip: 91.107.162.214
+  port: 1081
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Unknown
+- proxy: socks5://171.96.87.98:1080
+  protocol: socks5
+  ip: 171.96.87.98
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bangkok
+- proxy: socks5://58.27.207.253:1080
+  protocol: socks5
+  ip: 58.27.207.253
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: PK
+    city: Faisalabad
+- proxy: socks5://23.134.76.173:1080
+  protocol: socks5
+  ip: 23.134.76.173
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ZZ
+    city: Unknown
+- proxy: socks5://185.20.47.94:1080
+  protocol: socks5
+  ip: 185.20.47.94
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Unknown
+- proxy: socks5://195.13.182.211:8080
+  protocol: socks5
+  ip: 195.13.182.211
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: LV
+    city: Riga
+- proxy: socks5://140.250.91.164:1081
+  protocol: socks5
+  ip: 140.250.91.164
+  port: 1081
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CN
+    city: Shanghai
+- proxy: socks5://184.185.2.12:4145
+  protocol: socks5
+  ip: 184.185.2.12
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Omaha
+- proxy: socks5://142.54.229.249:4145
+  protocol: socks5
+  ip: 142.54.229.249
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Unknown
+- proxy: socks5://72.207.33.64:4145
+  protocol: socks5
+  ip: 72.207.33.64
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: San Diego
+- proxy: socks5://216.68.128.121:4145
+  protocol: socks5
+  ip: 216.68.128.121
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Cincinnati
+- proxy: socks5://68.71.249.158:4145
+  protocol: socks5
+  ip: 68.71.249.158
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CA
+    city: Toronto
+- proxy: socks5://43.165.133.188:9050
+  protocol: socks5
+  ip: 43.165.133.188
+  port: 9050
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SG
+    city: Unknown
+- proxy: socks5://216.105.143.146:4145
+  protocol: socks5
+  ip: 216.105.143.146
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Simpsonville
+- proxy: socks5://24.249.199.12:4145
+  protocol: socks5
+  ip: 24.249.199.12
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Crestview
+- proxy: socks5://92.43.166.54:1080
+  protocol: socks5
+  ip: 92.43.166.54
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Krasnozavodsk
+- proxy: socks5://72.206.74.126:4145
+  protocol: socks5
+  ip: 72.206.74.126
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Fairfax
+- proxy: socks5://46.180.156.142:10800
+  protocol: socks5
+  ip: 46.180.156.142
+  port: 10800
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Myski
+- proxy: socks5://199.168.131.234:1080
+  protocol: socks5
+  ip: 199.168.131.234
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Atlanta
+- proxy: socks5://47.238.130.212:443
+  protocol: socks5
+  ip: 47.238.130.212
+  port: 443
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: HK
+    city: Hong Kong
+- proxy: socks5://184.178.172.28:15294
+  protocol: socks5
+  ip: 184.178.172.28
+  port: 15294
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Roanoke
+- proxy: socks5://49.13.150.79:9050
+  protocol: socks5
+  ip: 49.13.150.79
+  port: 9050
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Nuremberg
+- proxy: socks5://192.111.135.18:18301
+  protocol: socks5
+  ip: 192.111.135.18
+  port: 18301
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Atlanta
+- proxy: socks5://98.191.0.47:4145
+  protocol: socks5
+  ip: 98.191.0.47
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Gilbert
+- proxy: socks5://101.36.112.205:1081
+  protocol: socks5
+  ip: 101.36.112.205
+  port: 1081
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: HK
+    city: Hong Kong
+- proxy: socks5://47.238.130.212:312
+  protocol: socks5
+  ip: 47.238.130.212
+  port: 312
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: HK
+    city: Hong Kong
+- proxy: socks5://216.105.130.131:4145
+  protocol: socks5
+  ip: 216.105.130.131
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Fountain Inn
+- proxy: socks5://174.64.199.79:4145
+  protocol: socks5
+  ip: 174.64.199.79
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Unknown
+- proxy: socks5://178.253.38.101:10808
+  protocol: socks5
+  ip: 178.253.38.101
+  port: 10808
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: IR
+    city: Unknown
+- proxy: socks5://118.179.136.122:9090
+  protocol: socks5
+  ip: 118.179.136.122
+  port: 9090
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: BD
+    city: Dhaka
+- proxy: socks5://103.158.97.4:1080
+  protocol: socks5
+  ip: 103.158.97.4
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ID
+    city: Bandung
+- proxy: socks5://210.16.122.12:1080
+  protocol: socks5
+  ip: 210.16.122.12
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: HK
+    city: Unknown
+- proxy: socks5://47.238.130.212:28
+  protocol: socks5
+  ip: 47.238.130.212
+  port: 28
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: HK
+    city: Hong Kong
+- proxy: socks5://184.182.240.211:4145
+  protocol: socks5
+  ip: 184.182.240.211
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Phoenix
+- proxy: socks5://95.64.184.238:1080
+  protocol: socks5
+  ip: 95.64.184.238
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Moscow
+- proxy: socks5://116.104.53.115:1064
+  protocol: socks5
+  ip: 116.104.53.115
+  port: 1064
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: VN
+    city: Hanoi
+- proxy: socks5://199.116.114.11:4145
+  protocol: socks5
+  ip: 199.116.114.11
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Newark
+- proxy: socks5://72.194.42.131:4145
+  protocol: socks5
+  ip: 72.194.42.131
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Unknown
+- proxy: socks5://82.19.0.114:9150
+  protocol: socks5
+  ip: 82.19.0.114
+  port: 9150
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: Ayr
+- proxy: socks5://103.179.172.167:18888
+  protocol: socks5
+  ip: 103.179.172.167
+  port: 18888
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: VN
+    city: Ha Long
+- proxy: socks5://165.154.20.187:10808
+  protocol: socks5
+  ip: 165.154.20.187
+  port: 10808
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: HK
+    city: Hong Kong
+- proxy: socks5://202.142.167.194:1080
+  protocol: socks5
+  ip: 202.142.167.194
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: PK
+    city: Unknown
+- proxy: socks5://78.187.157.235:1080
+  protocol: socks5
+  ip: 78.187.157.235
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TR
+    city: Adana
+- proxy: socks5://82.21.200.141:1080
+  protocol: socks5
+  ip: 82.21.200.141
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: Rossendale
+- proxy: socks5://171.247.45.19:1080
+  protocol: socks5
+  ip: 171.247.45.19
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: VN
+    city: Ho Chi Minh City
+- proxy: socks5://82.97.246.229:1080
+  protocol: socks5
+  ip: 82.97.246.229
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: AU
+    city: Melbourne
+- proxy: socks5://123.203.138.220:1080
+  protocol: socks5
+  ip: 123.203.138.220
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: HK
+    city: Tuen Mun
+- proxy: socks5://77.221.152.59:1080
+  protocol: socks5
+  ip: 77.221.152.59
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Unknown
+- proxy: socks5://45.90.163.5:8080
+  protocol: socks5
+  ip: 45.90.163.5
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: FR
+    city: Paris
+- proxy: socks5://216.234.216.39:1080
+  protocol: socks5
+  ip: 216.234.216.39
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Albuquerque
+- proxy: socks5://89.188.124.8:1080
+  protocol: socks5
+  ip: 89.188.124.8
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Unknown
+- proxy: socks5://212.252.73.120:1080
+  protocol: socks5
+  ip: 212.252.73.120
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TR
+    city: Kilis
+- proxy: socks5://74.119.147.209:4145
+  protocol: socks5
+  ip: 74.119.147.209
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Unknown
+- proxy: socks5://98.175.31.195:4145
+  protocol: socks5
+  ip: 98.175.31.195
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Norfolk
+- proxy: socks5://199.102.107.145:4145
+  protocol: socks5
+  ip: 199.102.107.145
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Unknown
+- proxy: socks5://47.85.37.60:1080
+  protocol: socks5
+  ip: 47.85.37.60
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Unknown
+- proxy: socks5://113.23.66.71:1080
+  protocol: socks5
+  ip: 113.23.66.71
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: VN
+    city: Haiphong
+- proxy: socks5://160.22.197.58:1080
+  protocol: socks5
+  ip: 160.22.197.58
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ZZ
+    city: Unknown
+- proxy: socks5://171.253.93.127:1066
+  protocol: socks5
+  ip: 171.253.93.127
+  port: 1066
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: VN
+    city: Hanoi
+- proxy: socks5://98.191.0.37:4145
+  protocol: socks5
+  ip: 98.191.0.37
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Gilbert
+- proxy: socks5://103.135.226.234:1080
+  protocol: socks5
+  ip: 103.135.226.234
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ID
+    city: Bekasi
+- proxy: socks5://192.252.215.2:4145
+  protocol: socks5
+  ip: 192.252.215.2
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Portland
+- proxy: socks5://95.189.109.115:1080
+  protocol: socks5
+  ip: 95.189.109.115
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Chita
+- proxy: socks5://78.129.141.197:1080
+  protocol: socks5
+  ip: 78.129.141.197
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: Unknown
+- proxy: socks5://199.116.112.6:4145
+  protocol: socks5
+  ip: 199.116.112.6
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Newark
+- proxy: socks5://68.233.8.123:1080
+  protocol: socks5
+  ip: 68.233.8.123
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Springer
+- proxy: socks5://46.232.249.209:40001
+  protocol: socks5
+  ip: 46.232.249.209
+  port: 40001
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Unknown
+- proxy: socks5://103.131.215.221:10800
+  protocol: socks5
+  ip: 103.131.215.221
+  port: 10800
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: PK
+    city: Mian Channu
+- proxy: socks5://217.171.85.178:1080
+  protocol: socks5
+  ip: 217.171.85.178
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CD
+    city: Unknown
+- proxy: socks5://79.98.32.125:1080
+  protocol: socks5
+  ip: 79.98.32.125
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: Unknown
+- proxy: socks5://80.249.81.179:9050
+  protocol: socks5
+  ip: 80.249.81.179
+  port: 9050
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: BY
+    city: Unknown
+- proxy: socks5://83.221.222.194:1080
+  protocol: socks5
+  ip: 83.221.222.194
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Rostov-on-Don
+- proxy: socks5://8.211.194.78:51
+  protocol: socks5
+  ip: 8.211.194.78
+  port: 51
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: London
+- proxy: socks5://159.195.62.125:9050
+  protocol: socks5
+  ip: 159.195.62.125
+  port: 9050
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DK
+    city: Unknown
+- proxy: socks5://5.144.133.195:9050
+  protocol: socks5
+  ip: 5.144.133.195
+  port: 9050
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: IR
+    city: Unknown
+- proxy: socks5://162.254.178.133:1080
+  protocol: socks5
+  ip: 162.254.178.133
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CA
+    city: Dryden
+- proxy: socks5://8.211.194.78:5800
+  protocol: socks5
+  ip: 8.211.194.78
+  port: 5800
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: London
+- proxy: socks5://94.103.90.107:1080
+  protocol: socks5
+  ip: 94.103.90.107
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Moscow
+- proxy: socks5://87.76.138.36:1080
+  protocol: socks5
+  ip: 87.76.138.36
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: UA
+    city: Unknown
+- proxy: socks5://144.91.83.56:9050
+  protocol: socks5
+  ip: 144.91.83.56
+  port: 9050
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Nuremberg
+- proxy: socks5://103.163.244.106:1080
+  protocol: socks5
+  ip: 103.163.244.106
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: IN
+    city: Panipat
+- proxy: socks5://46.39.16.132:1080
+  protocol: socks5
+  ip: 46.39.16.132
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Kogalym
+- proxy: socks5://68.71.241.33:4145
+  protocol: socks5
+  ip: 68.71.241.33
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CA
+    city: Toronto
+- proxy: socks5://47.90.167.27:8443
+  protocol: socks5
+  ip: 47.90.167.27
+  port: 8443
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Unknown
+- proxy: socks5://91.107.186.23:1080
+  protocol: socks5
+  ip: 91.107.186.23
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Unknown
+- proxy: socks5://47.90.167.27:6379
+  protocol: socks5
+  ip: 47.90.167.27
+  port: 6379
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Unknown
+- proxy: socks5://103.118.85.144:1080
+  protocol: socks5
+  ip: 103.118.85.144
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: BD
+    city: Birampur
+- proxy: socks5://8.211.194.78:8008
+  protocol: socks5
+  ip: 8.211.194.78
+  port: 8008
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: London
+- proxy: socks5://98.178.72.30:4145
+  protocol: socks5
+  ip: 98.178.72.30
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Unknown
+- proxy: socks5://47.251.87.74:4002
+  protocol: socks5
+  ip: 47.251.87.74
+  port: 4002
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Unknown
+- proxy: socks5://103.118.85.75:1080
+  protocol: socks5
+  ip: 103.118.85.75
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: BD
+    city: Birampur
+- proxy: socks5://47.251.87.74:4145
+  protocol: socks5
+  ip: 47.251.87.74
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Unknown
+- proxy: socks5://8.216.40.169:7890
+  protocol: socks5
+  ip: 8.216.40.169
+  port: 7890
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: JP
+    city: Tokyo
+- proxy: socks5://47.90.167.27:9999
+  protocol: socks5
+  ip: 47.90.167.27
+  port: 9999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Unknown
+- proxy: socks5://47.251.87.74:8060
+  protocol: socks5
+  ip: 47.251.87.74
+  port: 8060
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Unknown
+- proxy: socks5://43.160.245.155:8080
+  protocol: socks5
+  ip: 43.160.245.155
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SG
+    city: Singapore
+- proxy: socks5://192.252.214.20:15864
+  protocol: socks5
+  ip: 192.252.214.20
+  port: 15864
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Portland
+- proxy: socks5://103.176.187.228:9090
+  protocol: socks5
+  ip: 103.176.187.228
+  port: 9090
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: IN
+    city: Pune
+- proxy: socks5://138.3.218.141:54261
+  protocol: socks5
+  ip: 138.3.218.141
+  port: 54261
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: JP
+    city: Unknown
+- proxy: socks5://24.249.199.4:4145
+  protocol: socks5
+  ip: 24.249.199.4
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Crestview
+- proxy: socks5://129.101.121.240:8080
+  protocol: socks5
+  ip: 129.101.121.240
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Pullman
+- proxy: socks5://184.178.172.14:4145
+  protocol: socks5
+  ip: 184.178.172.14
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Roanoke
+- proxy: socks5://45.202.240.161:10808
+  protocol: socks5
+  ip: 45.202.240.161
+  port: 10808
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Unknown
+- proxy: socks5://92.205.186.129:1080
+  protocol: socks5
+  ip: 92.205.186.129
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: FR
+    city: Strasbourg
+- proxy: socks5://37.49.224.243:1080
+  protocol: socks5
+  ip: 37.49.224.243
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: NL
+    city: Amsterdam
+- proxy: socks5://72.207.113.97:4145
+  protocol: socks5
+  ip: 72.207.113.97
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: El Cajon
+- proxy: socks5://184.178.172.26:4145
+  protocol: socks5
+  ip: 184.178.172.26
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Roanoke
+- proxy: socks5://129.222.104.186:1080
+  protocol: socks5
+  ip: 129.222.104.186
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CA
+    city: Winnipeg
+- proxy: socks5://87.76.138.49:1080
+  protocol: socks5
+  ip: 87.76.138.49
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: UA
+    city: Unknown
+- proxy: socks5://85.192.2.50:1080
+  protocol: socks5
+  ip: 85.192.2.50
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Unknown
+- proxy: socks5://85.92.153.14:1080
+  protocol: socks5
+  ip: 85.92.153.14
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Garden City
+- proxy: socks5://220.158.232.118:1080
+  protocol: socks5
+  ip: 220.158.232.118
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: KH
+    city: Unknown
+- proxy: socks5://37.18.73.60:5566
+  protocol: socks5
+  ip: 37.18.73.60
+  port: 5566
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Unknown
+- proxy: socks5://164.152.122.199:19100
+  protocol: socks5
+  ip: 164.152.122.199
+  port: 19100
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CA
+    city: Unknown
+- proxy: socks5://160.30.204.24:10001
+  protocol: socks5
+  ip: 160.30.204.24
+  port: 10001
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ZZ
+    city: Unknown
+- proxy: socks5://80.65.211.149:8888
+  protocol: socks5
+  ip: 80.65.211.149
+  port: 8888
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: IL
+    city: Unknown
+- proxy: socks5://85.92.153.134:1080
+  protocol: socks5
+  ip: 85.92.153.134
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Garden City
+- proxy: socks5://207.189.130.130:1080
+  protocol: socks5
+  ip: 207.189.130.130
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Unknown
+- proxy: socks5://43.108.34.208:1080
+  protocol: socks5
+  ip: 43.108.34.208
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SG
+    city: Unknown
+- proxy: socks5://72.195.34.60:27391
+  protocol: socks5
+  ip: 72.195.34.60
+  port: 27391
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Unknown
+- proxy: socks5://91.238.123.147:1080
+  protocol: socks5
+  ip: 91.238.123.147
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Unknown
+- proxy: socks5://95.217.167.252:11107
+  protocol: socks5
+  ip: 95.217.167.252
+  port: 11107
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: FI
+    city: Helsinki
+- proxy: socks5://90.188.20.181:1080
+  protocol: socks5
+  ip: 90.188.20.181
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Barnaul
+- proxy: socks5://47.254.36.213:3001
+  protocol: socks5
+  ip: 47.254.36.213
+  port: 3001
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Unknown
+- proxy: socks5://8.40.19.147:1080
+  protocol: socks5
+  ip: 8.40.19.147
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Martins Ferry
+- proxy: socks5://47.254.36.213:8443
+  protocol: socks5
+  ip: 47.254.36.213
+  port: 8443
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Unknown
+- proxy: socks5://47.254.36.213:80
+  protocol: socks5
+  ip: 47.254.36.213
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Unknown
+- proxy: socks5://178.18.147.109:9050
+  protocol: socks5
+  ip: 178.18.147.109
+  port: 9050
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Unknown
+- proxy: socks5://80.72.180.122:1080
+  protocol: socks5
+  ip: 80.72.180.122
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: KG
+    city: Unknown
+- proxy: socks5://95.104.243.66:1080
+  protocol: socks5
+  ip: 95.104.243.66
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Unknown
+- proxy: socks5://95.188.76.160:1080
+  protocol: socks5
+  ip: 95.188.76.160
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Krasnoyarsk
+- proxy: socks5://88.84.204.217:1080
+  protocol: socks5
+  ip: 88.84.204.217
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Noginsk
+- proxy: socks5://194.9.233.171:1080
+  protocol: socks5
+  ip: 194.9.233.171
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Moscow
+- proxy: socks5://154.126.213.152:1080
+  protocol: socks5
+  ip: 154.126.213.152
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ZA
+    city: Emalahleni
+- proxy: socks5://45.8.88.236:1080
+  protocol: socks5
+  ip: 45.8.88.236
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Orenburg
+- proxy: socks5://218.77.50.79:6666
+  protocol: socks5
+  ip: 218.77.50.79
+  port: 6666
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CN
+    city: Unknown
+- proxy: socks5://184.107.141.142:1080
+  protocol: socks5
+  ip: 184.107.141.142
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CA
+    city: Unknown
+- proxy: socks5://103.175.242.124:1088
+  protocol: socks5
+  ip: 103.175.242.124
+  port: 1088
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: BD
+    city: Unknown
+- proxy: socks5://93.153.222.83:1080
+  protocol: socks5
+  ip: 93.153.222.83
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Unknown
+- proxy: socks5://103.66.46.54:69
+  protocol: socks5
+  ip: 103.66.46.54
+  port: 69
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ID
+    city: Unknown
+- proxy: socks5://79.137.160.138:1080
+  protocol: socks5
+  ip: 79.137.160.138
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Unknown
+- proxy: socks5://83.237.213.34:1080
+  protocol: socks5
+  ip: 83.237.213.34
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Moscow
+- proxy: socks5://23.134.76.170:1080
+  protocol: socks5
+  ip: 23.134.76.170
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ZZ
+    city: Unknown
+- proxy: socks5://192.111.137.37:18762
+  protocol: socks5
+  ip: 192.111.137.37
+  port: 18762
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CA
+    city: Brampton
+- proxy: socks5://192.252.208.67:14287
+  protocol: socks5
+  ip: 192.252.208.67
+  port: 14287
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Portland
+- proxy: socks5://192.252.208.70:14282
+  protocol: socks5
+  ip: 192.252.208.70
+  port: 14282
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Portland
+- proxy: socks5://192.111.129.145:16894
+  protocol: socks5
+  ip: 192.111.129.145
+  port: 16894
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CA
+    city: Brampton
+- proxy: socks5://192.111.139.163:19404
+  protocol: socks5
+  ip: 192.111.139.163
+  port: 19404
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CA
+    city: Brampton
+- proxy: socks5://70.166.167.38:57728
+  protocol: socks5
+  ip: 70.166.167.38
+  port: 57728
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Mesa
+- proxy: socks5://198.8.94.174:39078
+  protocol: socks5
+  ip: 198.8.94.174
+  port: 39078
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CA
+    city: Toronto
+- proxy: socks5://67.201.33.10:25283
+  protocol: socks5
+  ip: 67.201.33.10
+  port: 25283
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: West Covina
+- proxy: socks5://67.210.146.50:11080
+  protocol: socks5
+  ip: 67.210.146.50
+  port: 11080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Princeton
+- proxy: socks5://119.148.7.10:22122
+  protocol: socks5
+  ip: 119.148.7.10
+  port: 22122
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: BD
+    city: Dhaka
+- proxy: socks5://103.119.60.219:1080
+  protocol: socks5
+  ip: 103.119.60.219
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ID
+    city: Jakarta
+- proxy: socks5://113.176.118.150:1080
+  protocol: socks5
+  ip: 113.176.118.150
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: VN
+    city: Hanoi
+- proxy: socks5://85.117.248.36:1080
+  protocol: socks5
+  ip: 85.117.248.36
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ES
+    city: Unknown
+- proxy: socks5://124.248.177.44:1080
+  protocol: socks5
+  ip: 124.248.177.44
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: KH
+    city: Unknown
+- proxy: socks5://78.109.137.53:1080
+  protocol: socks5
+  ip: 78.109.137.53
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Unknown
+- proxy: socks5://47.245.165.201:1080
+  protocol: socks5
+  ip: 47.245.165.201
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Frankfurt am Main
+- proxy: socks5://103.216.49.147:1080
+  protocol: socks5
+  ip: 103.216.49.147
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: KH
+    city: Phnom Penh
+- proxy: socks5://103.239.201.50:58765
+  protocol: socks5
+  ip: 103.239.201.50
+  port: 58765
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: PH
+    city: Unknown
+- proxy: socks5://123.0.24.154:9090
+  protocol: socks5
+  ip: 123.0.24.154
+  port: 9090
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: BD
+    city: Mīrpur
+- proxy: socks5://103.180.123.111:1080
+  protocol: socks5
+  ip: 103.180.123.111
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ID
+    city: Bekasi
+- proxy: socks5://203.189.135.140:1080
+  protocol: socks5
+  ip: 203.189.135.140
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: KH
+    city: Phnom Penh
+- proxy: socks5://130.255.94.32:5080
+  protocol: socks5
+  ip: 130.255.94.32
+  port: 5080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: IQ
+    city: Unknown
+- proxy: socks5://46.241.57.29:1080
+  protocol: socks5
+  ip: 46.241.57.29
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Barnaul
+- proxy: socks5://103.138.145.150:1999
+  protocol: socks5
+  ip: 103.138.145.150
+  port: 1999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: BD
+    city: Kishorganj
+- proxy: socks5://203.99.63.97:1080
+  protocol: socks5
+  ip: 203.99.63.97
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: PK
+    city: Islamabad
+- proxy: socks5://182.184.30.96:1080
+  protocol: socks5
+  ip: 182.184.30.96
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: PK
+    city: Unknown
+- proxy: socks5://103.18.78.157:1080
+  protocol: socks5
+  ip: 103.18.78.157
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ID
+    city: Bogor
+- proxy: socks5://118.179.155.202:9090
+  protocol: socks5
+  ip: 118.179.155.202
+  port: 9090
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: BD
+    city: Dhaka
+- proxy: socks5://95.163.85.73:1080
+  protocol: socks5
+  ip: 95.163.85.73
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Unknown
+- proxy: socks5://119.73.109.210:1080
+  protocol: socks5
+  ip: 119.73.109.210
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: PK
+    city: Unknown
+- proxy: socks5://110.76.144.112:1080
+  protocol: socks5
+  ip: 110.76.144.112
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ID
+    city: Sukoharjo
+- proxy: socks5://58.27.213.133:1080
+  protocol: socks5
+  ip: 58.27.213.133
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: PK
+    city: Lahore
+- proxy: socks5://110.39.151.50:1080
+  protocol: socks5
+  ip: 110.39.151.50
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: PK
+    city: Lahore
+- proxy: socks5://175.107.30.126:1080
+  protocol: socks5
+  ip: 175.107.30.126
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: PK
+    city: Lahore
+- proxy: socks5://81.211.12.53:1080
+  protocol: socks5
+  ip: 81.211.12.53
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Unknown
+- proxy: socks5://101.53.238.37:1080
+  protocol: socks5
+  ip: 101.53.238.37
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: PK
+    city: Karachi
+- proxy: socks5://69.55.49.177:38182
+  protocol: socks5
+  ip: 69.55.49.177
+  port: 38182
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: North Bergen
+- proxy: socks5://152.69.202.88:1080
+  protocol: socks5
+  ip: 152.69.202.88
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: JP
+    city: Osaka
+- proxy: socks5://103.240.68.154:1080
+  protocol: socks5
+  ip: 103.240.68.154
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ID
+    city: Unknown
+- proxy: socks5://195.13.182.212:443
+  protocol: socks5
+  ip: 195.13.182.212
+  port: 443
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: LV
+    city: Riga
+- proxy: socks5://176.62.237.51:1080
+  protocol: socks5
+  ip: 176.62.237.51
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CZ
+    city: Prachatice
+- proxy: socks5://203.189.153.170:1080
+  protocol: socks5
+  ip: 203.189.153.170
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: KH
+    city: Unknown
+- proxy: socks5://103.25.208.172:2021
+  protocol: socks5
+  ip: 103.25.208.172
+  port: 2021
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ID
+    city: Purwokerto Wetan
+- proxy: socks5://103.82.246.255:1080
+  protocol: socks5
+  ip: 103.82.246.255
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ID
+    city: Banyuwangi
+- proxy: socks5://74.112.62.118:1080
+  protocol: socks5
+  ip: 74.112.62.118
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Naples
+- proxy: socks5://115.127.69.169:12332
+  protocol: socks5
+  ip: 115.127.69.169
+  port: 12332
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: BD
+    city: Dhaka
+- proxy: socks5://43.155.143.227:1080
+  protocol: socks5
+  ip: 43.155.143.227
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: KR
+    city: Seoul
+- proxy: socks5://43.252.237.169:1080
+  protocol: socks5
+  ip: 43.252.237.169
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ID
+    city: Bogor
+- proxy: socks5://103.155.184.51:9898
+  protocol: socks5
+  ip: 103.155.184.51
+  port: 9898
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: BD
+    city: Bangshal
+- proxy: socks5://160.191.49.84:1080
+  protocol: socks5
+  ip: 160.191.49.84
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ZZ
+    city: Unknown
+- proxy: socks5://115.186.138.170:1080
+  protocol: socks5
+  ip: 115.186.138.170
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: PK
+    city: Islamabad
+- proxy: socks5://201.4.65.79:46266
+  protocol: socks5
+  ip: 201.4.65.79
+  port: 46266
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: BR
+    city: Sete Lagoas
+- proxy: socks5://5.252.155.29:1080
+  protocol: socks5
+  ip: 5.252.155.29
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: PA
+    city: Unknown
+- proxy: socks5://182.160.101.54:1080
+  protocol: socks5
+  ip: 182.160.101.54
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: BD
+    city: Dhaka
+- proxy: socks5://45.13.234.179:10808
+  protocol: socks5
+  ip: 45.13.234.179
+  port: 10808
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Secaucus
+- proxy: socks5://109.248.213.98:1080
+  protocol: socks5
+  ip: 109.248.213.98
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: KZ
+    city: Karaganda
+- proxy: socks5://88.198.69.51:1095
+  protocol: socks5
+  ip: 88.198.69.51
+  port: 1095
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Unknown
+- proxy: socks5://91.225.109.154:1080
+  protocol: socks5
+  ip: 91.225.109.154
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: UA
+    city: Kryvyi Rih
+- proxy: socks5://116.202.32.250:1086
+  protocol: socks5
+  ip: 116.202.32.250
+  port: 1086
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Unknown
+- proxy: socks5://116.202.32.250:1081
+  protocol: socks5
+  ip: 116.202.32.250
+  port: 1081
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Unknown
+- proxy: socks5://116.202.32.250:1083
+  protocol: socks5
+  ip: 116.202.32.250
+  port: 1083
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DE
+    city: Unknown
+- proxy: socks5://89.213.208.131:1080
+  protocol: socks5
+  ip: 89.213.208.131
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GB
+    city: Unknown
+- proxy: socks5://103.171.122.216:10808
+  protocol: socks5
+  ip: 103.171.122.216
+  port: 10808
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: PK
+    city: Unknown
+- proxy: socks5://90.168.207.33:1080
+  protocol: socks5
+  ip: 90.168.207.33
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ES
+    city: Valdemoro
+- proxy: socks5://172.245.21.34:40001
+  protocol: socks5
+  ip: 172.245.21.34
+  port: 40001
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: US
+    city: Unknown
+- proxy: socks5://43.153.182.11:7777
+  protocol: socks5
+  ip: 43.153.182.11
+  port: 7777
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: JP
+    city: Tokyo
 - proxy: socks5://174.75.211.222:4145
   protocol: socks5
   ip: 174.75.211.222
@@ -2088,16 +4808,6 @@
   geolocation:
     country: US
     city: Los Angeles
-- proxy: socks5://216.105.130.131:4145
-  protocol: socks5
-  ip: 216.105.130.131
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Fountain Inn
 - proxy: socks5://77.108.100.166:1080
   protocol: socks5
   ip: 77.108.100.166
@@ -2128,16 +4838,6 @@
   geolocation:
     country: RU
     city: Bryansk
-- proxy: socks5://95.64.184.238:1080
-  protocol: socks5
-  ip: 95.64.184.238
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Moscow
 - proxy: socks5://139.59.1.14:1080
   protocol: socks5
   ip: 139.59.1.14
@@ -2148,46 +4848,6 @@
   geolocation:
     country: IN
     city: Bengaluru
-- proxy: socks5://37.18.73.60:5566
-  protocol: socks5
-  ip: 37.18.73.60
-  port: 5566
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Unknown
-- proxy: socks5://90.151.107.14:1080
-  protocol: socks5
-  ip: 90.151.107.14
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Yekaterinburg
-- proxy: socks5://158.101.152.7:7890
-  protocol: socks5
-  ip: 158.101.152.7
-  port: 7890
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: JP
-    city: Unknown
-- proxy: socks5://72.49.49.11:31034
-  protocol: socks5
-  ip: 72.49.49.11
-  port: 31034
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Cincinnati
 - proxy: socks5://142.54.239.1:4145
   protocol: socks5
   ip: 142.54.239.1
@@ -2198,56 +4858,6 @@
   geolocation:
     country: US
     city: Unknown
-- proxy: socks5://199.66.182.232:4145
-  protocol: socks5
-  ip: 199.66.182.232
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Douglasville
-- proxy: socks5://72.195.101.99:4145
-  protocol: socks5
-  ip: 72.195.101.99
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Unknown
-- proxy: socks5://27.69.71.254:1085
-  protocol: socks5
-  ip: 27.69.71.254
-  port: 1085
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VN
-    city: Unknown
-- proxy: socks5://49.13.22.249:10808
-  protocol: socks5
-  ip: 49.13.22.249
-  port: 10808
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Unknown
-- proxy: socks5://171.253.90.204:1053
-  protocol: socks5
-  ip: 171.253.90.204
-  port: 1053
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VN
-    city: Hanoi
 - proxy: socks5://203.189.152.79:1080
   protocol: socks5
   ip: 203.189.152.79
@@ -2258,16 +4868,6 @@
   geolocation:
     country: KH
     city: Phnom Penh
-- proxy: socks5://199.66.182.243:4145
-  protocol: socks5
-  ip: 199.66.182.243
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Douglasville
 - proxy: socks5://83.174.229.42:1080
   protocol: socks5
   ip: 83.174.229.42
@@ -2288,26 +4888,6 @@
   geolocation:
     country: PL
     city: Lubawa
-- proxy: socks5://171.253.90.204:1027
-  protocol: socks5
-  ip: 171.253.90.204
-  port: 1027
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VN
-    city: Hanoi
-- proxy: socks5://116.104.52.124:1069
-  protocol: socks5
-  ip: 116.104.52.124
-  port: 1069
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VN
-    city: Hanoi
 - proxy: socks5://65.109.191.247:1081
   protocol: socks5
   ip: 65.109.191.247
@@ -2338,16 +4918,6 @@
   geolocation:
     country: GB
     city: Manchester
-- proxy: socks5://89.188.124.8:1080
-  protocol: socks5
-  ip: 89.188.124.8
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Unknown
 - proxy: socks5://188.132.249.148:2026
   protocol: socks5
   ip: 188.132.249.148
@@ -2378,26 +4948,6 @@
   geolocation:
     country: SY
     city: Unknown
-- proxy: socks5://174.64.199.82:4145
-  protocol: socks5
-  ip: 174.64.199.82
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Unknown
-- proxy: socks5://74.119.144.60:4145
-  protocol: socks5
-  ip: 74.119.144.60
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Unknown
 - proxy: socks5://180.93.102.159:40001
   protocol: socks5
   ip: 180.93.102.159
@@ -2408,36 +4958,6 @@
   geolocation:
     country: VN
     city: Ho Chi Minh City
-- proxy: socks5://216.68.128.121:4145
-  protocol: socks5
-  ip: 216.68.128.121
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Cincinnati
-- proxy: socks5://103.66.62.187:1080
-  protocol: socks5
-  ip: 103.66.62.187
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ID
-    city: Unknown
-- proxy: socks5://91.186.211.105:1080
-  protocol: socks5
-  ip: 91.186.211.105
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Unknown
 - proxy: socks5://203.89.25.35:1080
   protocol: socks5
   ip: 203.89.25.35
@@ -2488,16 +5008,6 @@
   geolocation:
     country: RU
     city: Unknown
-- proxy: socks5://149.248.18.106:1081
-  protocol: socks5
-  ip: 149.248.18.106
-  port: 1081
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Los Angeles
 - proxy: socks5://217.171.94.166:1081
   protocol: socks5
   ip: 217.171.94.166
@@ -2508,16 +5018,6 @@
   geolocation:
     country: CD
     city: Unknown
-- proxy: socks5://116.104.52.124:1072
-  protocol: socks5
-  ip: 116.104.52.124
-  port: 1072
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VN
-    city: Hanoi
 - proxy: socks5://47.238.204.144:1080
   protocol: socks5
   ip: 47.238.204.144
@@ -2528,16 +5028,6 @@
   geolocation:
     country: HK
     city: Hong Kong
-- proxy: socks5://43.165.133.188:9050
-  protocol: socks5
-  ip: 43.165.133.188
-  port: 9050
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: SG
-    city: Unknown
 - proxy: socks5://67.201.35.145:4145
   protocol: socks5
   ip: 67.201.35.145
@@ -2548,16 +5038,6 @@
   geolocation:
     country: US
     city: West Covina
-- proxy: socks5://91.238.123.208:1080
-  protocol: socks5
-  ip: 91.238.123.208
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Unknown
 - proxy: socks5://45.143.94.111:1080
   protocol: socks5
   ip: 45.143.94.111
@@ -2568,16 +5048,6 @@
   geolocation:
     country: AE
     city: Unknown
-- proxy: socks5://199.66.183.251:4145
-  protocol: socks5
-  ip: 199.66.183.251
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Douglasville
 - proxy: socks5://193.233.86.198:1080
   protocol: socks5
   ip: 193.233.86.198
@@ -2588,16 +5058,6 @@
   geolocation:
     country: RU
     city: Unknown
-- proxy: socks5://88.247.171.120:1080
-  protocol: socks5
-  ip: 88.247.171.120
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TR
-    city: Bayrakli
 - proxy: socks5://184.181.217.213:4145
   protocol: socks5
   ip: 184.181.217.213
@@ -2607,26 +5067,6 @@
   score: 1
   geolocation:
     country: US
-    city: Unknown
-- proxy: socks5://188.113.182.218:1080
-  protocol: socks5
-  ip: 188.113.182.218
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Yuzhno-Sakhalinsk
-- proxy: socks5://221.202.27.194:10806
-  protocol: socks5
-  ip: 221.202.27.194
-  port: 10806
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CN
     city: Unknown
 - proxy: socks5://194.67.207.95:19080
   protocol: socks5
@@ -2658,36 +5098,6 @@
   geolocation:
     country: RU
     city: Magnitogorsk
-- proxy: socks5://82.97.246.229:1080
-  protocol: socks5
-  ip: 82.97.246.229
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: AU
-    city: Melbourne
-- proxy: socks5://1.53.40.240:1080
-  protocol: socks5
-  ip: 1.53.40.240
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VN
-    city: Ho Chi Minh City
-- proxy: socks5://58.187.97.254:1057
-  protocol: socks5
-  ip: 58.187.97.254
-  port: 1057
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VN
-    city: Hanoi
 - proxy: socks5://83.237.82.146:1080
   protocol: socks5
   ip: 83.237.82.146
@@ -2708,16 +5118,6 @@
   geolocation:
     country: DE
     city: Frankfurt am Main
-- proxy: socks5://184.178.172.11:4145
-  protocol: socks5
-  ip: 184.178.172.11
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Roanoke
 - proxy: socks5://149.248.18.106:1080
   protocol: socks5
   ip: 149.248.18.106
@@ -2728,16 +5128,6 @@
   geolocation:
     country: US
     city: Los Angeles
-- proxy: socks5://98.191.0.37:4145
-  protocol: socks5
-  ip: 98.191.0.37
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Gilbert
 - proxy: socks5://199.102.105.242:4145
   protocol: socks5
   ip: 199.102.105.242
@@ -2748,46 +5138,6 @@
   geolocation:
     country: US
     city: Unknown
-- proxy: socks5://98.191.0.47:4145
-  protocol: socks5
-  ip: 98.191.0.47
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Gilbert
-- proxy: socks5://90.188.20.181:1080
-  protocol: socks5
-  ip: 90.188.20.181
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Barnaul
-- proxy: socks5://171.253.91.148:1069
-  protocol: socks5
-  ip: 171.253.91.148
-  port: 1069
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VN
-    city: Hanoi
-- proxy: socks5://184.182.240.211:4145
-  protocol: socks5
-  ip: 184.182.240.211
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Phoenix
 - proxy: socks5://138.124.74.88:1080
   protocol: socks5
   ip: 138.124.74.88
@@ -2798,16 +5148,6 @@
   geolocation:
     country: UA
     city: Odesa
-- proxy: socks5://163.47.37.190:1080
-  protocol: socks5
-  ip: 163.47.37.190
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: BD
-    city: Kushtia
 - proxy: socks5://79.134.4.192:1080
   protocol: socks5
   ip: 79.134.4.192
@@ -2818,16 +5158,6 @@
   geolocation:
     country: RU
     city: Unknown
-- proxy: socks5://212.252.73.120:1080
-  protocol: socks5
-  ip: 212.252.73.120
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TR
-    city: Kilis
 - proxy: socks5://36.92.193.99:1080
   protocol: socks5
   ip: 36.92.193.99
@@ -2878,16 +5208,6 @@
   geolocation:
     country: RU
     city: Novosibirsk
-- proxy: socks5://98.175.31.222:4145
-  protocol: socks5
-  ip: 98.175.31.222
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Norfolk
 - proxy: socks5://184.170.245.148:4145
   protocol: socks5
   ip: 184.170.245.148
@@ -2918,16 +5238,6 @@
   geolocation:
     country: RU
     city: Ryazan
-- proxy: socks5://184.182.240.12:4145
-  protocol: socks5
-  ip: 184.182.240.12
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Phoenix
 - proxy: socks5://82.21.200.222:1080
   protocol: socks5
   ip: 82.21.200.222
@@ -2938,16 +5248,6 @@
   geolocation:
     country: GB
     city: Rossendale
-- proxy: socks5://23.134.76.173:1080
-  protocol: socks5
-  ip: 23.134.76.173
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ZZ
-    city: Unknown
 - proxy: socks5://98.144.147.140:1080
   protocol: socks5
   ip: 98.144.147.140
@@ -2978,36 +5278,6 @@
   geolocation:
     country: VN
     city: Ho Chi Minh City
-- proxy: socks5://43.230.193.154:1080
-  protocol: socks5
-  ip: 43.230.193.154
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: KH
-    city: Unknown
-- proxy: socks5://72.207.113.97:4145
-  protocol: socks5
-  ip: 72.207.113.97
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: El Cajon
-- proxy: socks5://144.91.83.56:9050
-  protocol: socks5
-  ip: 144.91.83.56
-  port: 9050
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Nuremberg
 - proxy: socks5://184.181.217.194:4145
   protocol: socks5
   ip: 184.181.217.194
@@ -3058,16 +5328,6 @@
   geolocation:
     country: JP
     city: Unknown
-- proxy: socks5://92.205.186.129:1080
-  protocol: socks5
-  ip: 92.205.186.129
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: FR
-    city: Strasbourg
 - proxy: socks5://82.115.5.121:40000
   protocol: socks5
   ip: 82.115.5.121
@@ -3078,56 +5338,6 @@
   geolocation:
     country: US
     city: Unknown
-- proxy: socks5://91.151.195.138:1080
-  protocol: socks5
-  ip: 91.151.195.138
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: St Petersburg
-- proxy: socks5://98.178.72.30:4145
-  protocol: socks5
-  ip: 98.178.72.30
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Unknown
-- proxy: socks5://216.105.143.146:4145
-  protocol: socks5
-  ip: 216.105.143.146
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Simpsonville
-- proxy: socks5://95.64.183.46:1080
-  protocol: socks5
-  ip: 95.64.183.46
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Moscow
-- proxy: socks5://216.105.128.144:4145
-  protocol: socks5
-  ip: 216.105.128.144
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Simpsonville
 - proxy: socks5://65.109.191.247:1080
   protocol: socks5
   ip: 65.109.191.247
@@ -3138,16 +5348,6 @@
   geolocation:
     country: FI
     city: Helsinki
-- proxy: socks5://45.92.217.106:1080
-  protocol: socks5
-  ip: 45.92.217.106
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Frankfurt am Main
 - proxy: socks5://95.83.152.62:1080
   protocol: socks5
   ip: 95.83.152.62
@@ -3158,26 +5358,6 @@
   geolocation:
     country: RU
     city: Ryazan
-- proxy: socks5://192.111.137.34:18765
-  protocol: socks5
-  ip: 192.111.137.34
-  port: 18765
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Brampton
-- proxy: socks5://27.69.71.254:1031
-  protocol: socks5
-  ip: 27.69.71.254
-  port: 1031
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VN
-    city: Unknown
 - proxy: socks5://31.77.18.217:10000
   protocol: socks5
   ip: 31.77.18.217
@@ -3218,26 +5398,6 @@
   geolocation:
     country: CH
     city: Unknown
-- proxy: socks5://103.239.52.100:1080
-  protocol: socks5
-  ip: 103.239.52.100
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: KH
-    city: Unknown
-- proxy: socks5://184.181.217.206:4145
-  protocol: socks5
-  ip: 184.181.217.206
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Unknown
 - proxy: socks5://74.205.206.13:1080
   protocol: socks5
   ip: 74.205.206.13
@@ -3258,16 +5418,6 @@
   geolocation:
     country: GB
     city: Unknown
-- proxy: socks5://78.80.149.106:1080
-  protocol: socks5
-  ip: 78.80.149.106
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CZ
-    city: Prague
 - proxy: socks5://192.111.135.17:18302
   protocol: socks5
   ip: 192.111.135.17
@@ -3298,36 +5448,6 @@
   geolocation:
     country: NL
     city: Unknown
-- proxy: socks5://27.69.70.18:1091
-  protocol: socks5
-  ip: 27.69.70.18
-  port: 1091
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VN
-    city: Unknown
-- proxy: socks5://209.97.150.167:1080
-  protocol: socks5
-  ip: 209.97.150.167
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Clifton
-- proxy: socks5://194.44.255.112:8090
-  protocol: socks5
-  ip: 194.44.255.112
-  port: 8090
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: UA
-    city: Lviv
 - proxy: socks5://184.178.172.17:4145
   protocol: socks5
   ip: 184.178.172.17
@@ -3378,16 +5498,6 @@
   geolocation:
     country: KR
     city: Seoul
-- proxy: socks5://79.137.160.138:1080
-  protocol: socks5
-  ip: 79.137.160.138
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Unknown
 - proxy: socks5://161.97.107.63:9050
   protocol: socks5
   ip: 161.97.107.63
@@ -3418,16 +5528,6 @@
   geolocation:
     country: CA
     city: Toronto
-- proxy: socks5://185.247.141.86:1080
-  protocol: socks5
-  ip: 185.247.141.86
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: FI
-    city: Helsinki
 - proxy: socks5://72.37.217.3:4145
   protocol: socks5
   ip: 72.37.217.3
@@ -3438,36 +5538,6 @@
   geolocation:
     country: US
     city: Unknown
-- proxy: socks5://49.13.150.79:9050
-  protocol: socks5
-  ip: 49.13.150.79
-  port: 9050
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Nuremberg
-- proxy: socks5://202.4.101.249:9090
-  protocol: socks5
-  ip: 202.4.101.249
-  port: 9090
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: BD
-    city: Unknown
-- proxy: socks5://171.253.93.127:1091
-  protocol: socks5
-  ip: 171.253.93.127
-  port: 1091
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VN
-    city: Hanoi
 - proxy: socks5://109.201.65.165:1080
   protocol: socks5
   ip: 109.201.65.165
@@ -3478,16 +5548,6 @@
   geolocation:
     country: RU
     city: Unknown
-- proxy: socks5://116.104.52.59:1114
-  protocol: socks5
-  ip: 116.104.52.59
-  port: 1114
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VN
-    city: Hanoi
 - proxy: socks5://8.220.204.92:9091
   protocol: socks5
   ip: 8.220.204.92
@@ -3578,26 +5638,6 @@
   geolocation:
     country: HK
     city: Unknown
-- proxy: socks5://77.221.152.59:1080
-  protocol: socks5
-  ip: 77.221.152.59
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Unknown
-- proxy: socks5://43.160.245.155:8080
-  protocol: socks5
-  ip: 43.160.245.155
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: SG
-    city: Singapore
 - proxy: socks5://161.97.104.161:9050
   protocol: socks5
   ip: 161.97.104.161
@@ -3608,26 +5648,6 @@
   geolocation:
     country: DE
     city: Nuremberg
-- proxy: socks5://98.170.57.249:4145
-  protocol: socks5
-  ip: 98.170.57.249
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Unknown
-- proxy: socks5://202.40.190.74:1080
-  protocol: socks5
-  ip: 202.40.190.74
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: BD
-    city: Unknown
 - proxy: socks5://144.24.171.189:555
   protocol: socks5
   ip: 144.24.171.189
@@ -3648,16 +5668,6 @@
   geolocation:
     country: US
     city: Unknown
-- proxy: socks5://202.44.106.141:1080
-  protocol: socks5
-  ip: 202.44.106.141
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: BD
-    city: Dhaka
 - proxy: socks5://68.1.210.189:4145
   protocol: socks5
   ip: 68.1.210.189
@@ -3698,16 +5708,6 @@
   geolocation:
     country: US
     city: Unknown
-- proxy: socks5://217.171.85.178:1080
-  protocol: socks5
-  ip: 217.171.85.178
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CD
-    city: Unknown
 - proxy: socks5://5.78.181.0:9052
   protocol: socks5
   ip: 5.78.181.0
@@ -3728,16 +5728,6 @@
   geolocation:
     country: RU
     city: Elista
-- proxy: socks5://198.199.86.11:1080
-  protocol: socks5
-  ip: 198.199.86.11
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: North Bergen
 - proxy: socks5://94.183.150.152:1080
   protocol: socks5
   ip: 94.183.150.152
@@ -3798,16 +5788,6 @@
   geolocation:
     country: ZZ
     city: Unknown
-- proxy: socks5://151.145.63.243:1080
-  protocol: socks5
-  ip: 151.145.63.243
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Montreal
 - proxy: socks5://132.145.125.61:1080
   protocol: socks5
   ip: 132.145.125.61
@@ -3817,16 +5797,6 @@
   score: 1
   geolocation:
     country: JP
-    city: Unknown
-- proxy: socks5://80.65.211.149:8888
-  protocol: socks5
-  ip: 80.65.211.149
-  port: 8888
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: IL
     city: Unknown
 - proxy: socks5://46.174.121.3:8090
   protocol: socks5
@@ -3838,26 +5808,6 @@
   geolocation:
     country: UA
     city: Lviv
-- proxy: socks5://78.142.217.197:1080
-  protocol: socks5
-  ip: 78.142.217.197
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Piscataway
-- proxy: socks5://184.178.172.28:15294
-  protocol: socks5
-  ip: 184.178.172.28
-  port: 15294
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Roanoke
 - proxy: socks5://98.190.239.3:4145
   protocol: socks5
   ip: 98.190.239.3
@@ -3888,16 +5838,6 @@
   geolocation:
     country: US
     city: Los Angeles
-- proxy: socks5://101.36.112.205:1081
-  protocol: socks5
-  ip: 101.36.112.205
-  port: 1081
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: HK
-    city: Hong Kong
 - proxy: socks5://80.211.131.230:9050
   protocol: socks5
   ip: 80.211.131.230
@@ -3908,16 +5848,6 @@
   geolocation:
     country: IT
     city: Arezzo
-- proxy: socks5://89.43.133.56:1080
-  protocol: socks5
-  ip: 89.43.133.56
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: HU
-    city: Unknown
 - proxy: socks5://103.134.220.114:1080
   protocol: socks5
   ip: 103.134.220.114
@@ -3968,16 +5898,6 @@
   geolocation:
     country: IN
     city: Surat
-- proxy: socks5://149.104.24.86:40001
-  protocol: socks5
-  ip: 149.104.24.86
-  port: 40001
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: HK
-    city: Unknown
 - proxy: socks5://184.178.172.13:15311
   protocol: socks5
   ip: 184.178.172.13
@@ -3988,36 +5908,6 @@
   geolocation:
     country: US
     city: Roanoke
-- proxy: socks5://24.249.199.12:4145
-  protocol: socks5
-  ip: 24.249.199.12
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Crestview
-- proxy: socks5://124.248.177.43:1080
-  protocol: socks5
-  ip: 124.248.177.43
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: KH
-    city: Unknown
-- proxy: socks5://103.66.46.54:69
-  protocol: socks5
-  ip: 103.66.46.54
-  port: 69
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ID
-    city: Unknown
 - proxy: socks5://43.242.227.10:9051
   protocol: socks5
   ip: 43.242.227.10
@@ -4037,16 +5927,6 @@
   score: 1
   geolocation:
     country: BD
-    city: Unknown
-- proxy: socks5://185.20.47.94:1080
-  protocol: socks5
-  ip: 185.20.47.94
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
     city: Unknown
 - proxy: socks5://129.158.48.4:9050
   protocol: socks5
@@ -4098,16 +5978,6 @@
   geolocation:
     country: RU
     city: Severodvinsk
-- proxy: socks5://192.111.130.5:17002
-  protocol: socks5
-  ip: 192.111.130.5
-  port: 17002
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Brampton
 - proxy: socks5://120.133.82.62:44058
   protocol: socks5
   ip: 120.133.82.62
@@ -4118,16 +5988,6 @@
   geolocation:
     country: CN
     city: Unknown
-- proxy: socks5://192.252.209.158:4145
-  protocol: socks5
-  ip: 192.252.209.158
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Portland
 - proxy: socks5://37.221.248.119:10002
   protocol: socks5
   ip: 37.221.248.119
@@ -4168,16 +6028,6 @@
   geolocation:
     country: CA
     city: Winnipeg
-- proxy: socks5://78.40.198.4:8443
-  protocol: socks5
-  ip: 78.40.198.4
-  port: 8443
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: NL
-    city: Unknown
 - proxy: socks5://95.216.117.50:9050
   protocol: socks5
   ip: 95.216.117.50
@@ -4258,16 +6108,6 @@
   geolocation:
     country: RU
     city: Unknown
-- proxy: socks5://174.77.111.196:4145
-  protocol: socks5
-  ip: 174.77.111.196
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Unknown
 - proxy: socks5://198.252.108.20:9050
   protocol: socks5
   ip: 198.252.108.20
@@ -4298,16 +6138,6 @@
   geolocation:
     country: RU
     city: Unknown
-- proxy: socks5://95.216.8.124:1081
-  protocol: socks5
-  ip: 95.216.8.124
-  port: 1081
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: FI
-    city: Helsinki
 - proxy: socks5://72.195.114.184:4145
   protocol: socks5
   ip: 72.195.114.184
@@ -4328,16 +6158,6 @@
   geolocation:
     country: IR
     city: Rasht
-- proxy: socks5://72.195.114.169:4145
-  protocol: socks5
-  ip: 72.195.114.169
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Unknown
 - proxy: socks5://8.215.15.163:4145
   protocol: socks5
   ip: 8.215.15.163
@@ -4357,16 +6177,6 @@
   score: 1
   geolocation:
     country: US
-    city: Unknown
-- proxy: socks5://43.108.34.208:1080
-  protocol: socks5
-  ip: 43.108.34.208
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: SG
     city: Unknown
 - proxy: socks5://203.83.43.120:1080
   protocol: socks5
@@ -4408,16 +6218,6 @@
   geolocation:
     country: RU
     city: Unknown
-- proxy: socks5://168.138.9.147:1080
-  protocol: socks5
-  ip: 168.138.9.147
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: AU
-    city: Melbourne
 - proxy: socks5://72.195.34.41:4145
   protocol: socks5
   ip: 72.195.34.41
@@ -4438,16 +6238,6 @@
   geolocation:
     country: DE
     city: Unknown
-- proxy: socks5://116.104.53.115:1064
-  protocol: socks5
-  ip: 116.104.53.115
-  port: 1064
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VN
-    city: Hanoi
 - proxy: socks5://8.217.103.13:8443
   protocol: socks5
   ip: 8.217.103.13
@@ -4528,26 +6318,6 @@
   geolocation:
     country: ID
     city: Batu
-- proxy: socks5://202.91.41.102:1080
-  protocol: socks5
-  ip: 202.91.41.102
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: BD
-    city: Gāzipur
-- proxy: socks5://141.148.65.110:1081
-  protocol: socks5
-  ip: 141.148.65.110
-  port: 1081
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Ashburn
 - proxy: socks5://103.206.68.241:1080
   protocol: socks5
   ip: 103.206.68.241
@@ -4557,16 +6327,6 @@
   score: 1
   geolocation:
     country: MN
-    city: Unknown
-- proxy: socks5://119.148.20.109:22122
-  protocol: socks5
-  ip: 119.148.20.109
-  port: 22122
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: BD
     city: Unknown
 - proxy: socks5://103.236.190.197:1080
   protocol: socks5
@@ -4598,16 +6358,6 @@
   geolocation:
     country: BD
     city: Panchagarh
-- proxy: socks5://130.255.95.177:4080
-  protocol: socks5
-  ip: 130.255.95.177
-  port: 4080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: IQ
-    city: Unknown
 - proxy: socks5://193.218.118.128:1080
   protocol: socks5
   ip: 193.218.118.128
@@ -4708,16 +6458,6 @@
   geolocation:
     country: BD
     city: Unknown
-- proxy: socks5://91.238.123.147:1080
-  protocol: socks5
-  ip: 91.238.123.147
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Unknown
 - proxy: socks5://38.76.194.9:11080
   protocol: socks5
   ip: 38.76.194.9
@@ -4758,16 +6498,6 @@
   geolocation:
     country: US
     city: Boardman
-- proxy: socks5://88.198.69.51:1089
-  protocol: socks5
-  ip: 88.198.69.51
-  port: 1089
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Unknown
 - proxy: socks5://85.90.205.156:1080
   protocol: socks5
   ip: 85.90.205.156
@@ -4797,16 +6527,6 @@
   score: 1
   geolocation:
     country: US
-    city: Unknown
-- proxy: socks5://89.213.208.34:1080
-  protocol: socks5
-  ip: 89.213.208.34
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: GB
     city: Unknown
 - proxy: socks5://104.238.100.115:45314
   protocol: socks5
@@ -4858,16 +6578,6 @@
   geolocation:
     country: CA
     city: Toronto
-- proxy: socks5://202.142.167.194:1080
-  protocol: socks5
-  ip: 202.142.167.194
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: PK
-    city: Unknown
 - proxy: socks5://81.23.182.162:1080
   protocol: socks5
   ip: 81.23.182.162
@@ -4878,36 +6588,6 @@
   geolocation:
     country: RU
     city: Tolyatti
-- proxy: socks5://113.160.188.21:1080
-  protocol: socks5
-  ip: 113.160.188.21
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VN
-    city: Thanh Hóa
-- proxy: socks5://192.111.135.18:18301
-  protocol: socks5
-  ip: 192.111.135.18
-  port: 18301
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Atlanta
-- proxy: socks5://95.104.243.66:1080
-  protocol: socks5
-  ip: 95.104.243.66
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Unknown
 - proxy: socks5://31.211.142.115:8192
   protocol: socks5
   ip: 31.211.142.115
@@ -4958,16 +6638,6 @@
   geolocation:
     country: US
     city: Johnson City
-- proxy: socks5://46.39.16.132:1080
-  protocol: socks5
-  ip: 46.39.16.132
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Kogalym
 - proxy: socks5://72.195.34.58:4145
   protocol: socks5
   ip: 72.195.34.58
@@ -5008,16 +6678,6 @@
   geolocation:
     country: ID
     city: Sidoarjo
-- proxy: socks5://72.206.74.126:4145
-  protocol: socks5
-  ip: 72.206.74.126
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Fairfax
 - proxy: socks5://110.93.199.114:1080
   protocol: socks5
   ip: 110.93.199.114
@@ -5098,26 +6758,6 @@
   geolocation:
     country: GB
     city: Unknown
-- proxy: socks5://88.84.204.217:1080
-  protocol: socks5
-  ip: 88.84.204.217
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Noginsk
-- proxy: socks5://216.51.177.106:1080
-  protocol: socks5
-  ip: 216.51.177.106
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Boone
 - proxy: socks5://83.69.80.63:8443
   protocol: socks5
   ip: 83.69.80.63
@@ -5158,16 +6798,6 @@
   geolocation:
     country: US
     city: Plano
-- proxy: socks5://142.54.229.249:4145
-  protocol: socks5
-  ip: 142.54.229.249
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Unknown
 - proxy: socks5://90.154.61.187:1080
   protocol: socks5
   ip: 90.154.61.187
@@ -5218,16 +6848,6 @@
   geolocation:
     country: US
     city: Unknown
-- proxy: socks5://24.249.199.4:4145
-  protocol: socks5
-  ip: 24.249.199.4
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Crestview
 - proxy: socks5://77.91.108.85:1080
   protocol: socks5
   ip: 77.91.108.85
@@ -5238,16 +6858,6 @@
   geolocation:
     country: RU
     city: Mytishchi
-- proxy: socks5://141.147.109.224:1080
-  protocol: socks5
-  ip: 141.147.109.224
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: GB
-    city: Slough
 - proxy: socks5://160.30.113.24:1080
   protocol: socks5
   ip: 160.30.113.24
@@ -5278,16 +6888,6 @@
   geolocation:
     country: BD
     city: Mīrpur
-- proxy: socks5://85.192.2.50:1080
-  protocol: socks5
-  ip: 85.192.2.50
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Unknown
 - proxy: socks5://176.115.192.185:1080
   protocol: socks5
   ip: 176.115.192.185
@@ -5298,16 +6898,6 @@
   geolocation:
     country: RU
     city: Moscow
-- proxy: socks5://98.175.31.195:4145
-  protocol: socks5
-  ip: 98.175.31.195
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Norfolk
 - proxy: socks5://67.201.58.190:4145
   protocol: socks5
   ip: 67.201.58.190
@@ -5358,16 +6948,6 @@
   geolocation:
     country: CA
     city: Toronto
-- proxy: socks5://218.77.50.79:6666
-  protocol: socks5
-  ip: 218.77.50.79
-  port: 6666
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CN
-    city: Unknown
 - proxy: socks5://192.252.215.5:16137
   protocol: socks5
   ip: 192.252.215.5
@@ -5388,16 +6968,6 @@
   geolocation:
     country: CN
     city: Unknown
-- proxy: socks5://95.216.8.124:1084
-  protocol: socks5
-  ip: 95.216.8.124
-  port: 1084
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: FI
-    city: Helsinki
 - proxy: socks5://172.86.84.97:1086
   protocol: socks5
   ip: 172.86.84.97
@@ -5408,26 +6978,6 @@
   geolocation:
     country: US
     city: Cleveland
-- proxy: socks5://164.152.122.199:19100
-  protocol: socks5
-  ip: 164.152.122.199
-  port: 19100
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Unknown
-- proxy: socks5://129.101.121.240:8080
-  protocol: socks5
-  ip: 129.101.121.240
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Pullman
 - proxy: socks5://221.176.85.228:1080
   protocol: socks5
   ip: 221.176.85.228
@@ -5438,16 +6988,6 @@
   geolocation:
     country: CN
     city: Unknown
-- proxy: socks5://85.92.153.134:1080
-  protocol: socks5
-  ip: 85.92.153.134
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Garden City
 - proxy: socks5://82.21.200.56:1080
   protocol: socks5
   ip: 82.21.200.56
@@ -5458,16 +6998,6 @@
   geolocation:
     country: GB
     city: Rossendale
-- proxy: socks5://72.207.33.64:4145
-  protocol: socks5
-  ip: 72.207.33.64
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: San Diego
 - proxy: socks5://103.138.145.102:1999
   protocol: socks5
   ip: 103.138.145.102
@@ -5498,36 +7028,6 @@
   geolocation:
     country: FR
     city: Montpellier
-- proxy: socks5://209.160.241.5:1080
-  protocol: socks5
-  ip: 209.160.241.5
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Los Angeles
-- proxy: socks5://103.163.244.106:1080
-  protocol: socks5
-  ip: 103.163.244.106
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: IN
-    city: Panipat
-- proxy: socks5://184.178.172.14:4145
-  protocol: socks5
-  ip: 184.178.172.14
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Roanoke
 - proxy: socks5://138.199.25.13:3907
   protocol: socks5
   ip: 138.199.25.13
@@ -5538,16 +7038,6 @@
   geolocation:
     country: SG
     city: Singapore
-- proxy: socks5://103.175.242.124:1088
-  protocol: socks5
-  ip: 103.175.242.124
-  port: 1088
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: BD
-    city: Unknown
 - proxy: socks5://142.54.235.9:4145
   protocol: socks5
   ip: 142.54.235.9
@@ -5578,16 +7068,6 @@
   geolocation:
     country: US
     city: Alexandria
-- proxy: socks5://46.232.249.209:40001
-  protocol: socks5
-  ip: 46.232.249.209
-  port: 40001
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Unknown
 - proxy: socks5://185.213.91.24:9100
   protocol: socks5
   ip: 185.213.91.24
@@ -5598,16 +7078,6 @@
   geolocation:
     country: US
     city: Manassas
-- proxy: socks5://103.39.49.101:1082
-  protocol: socks5
-  ip: 103.39.49.101
-  port: 1082
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ID
-    city: Bandung
 - proxy: socks5://47.83.14.133:1011
   protocol: socks5
   ip: 47.83.14.133
@@ -5688,16 +7158,6 @@
   geolocation:
     country: US
     city: Unknown
-- proxy: socks5://139.162.78.109:1080
-  protocol: socks5
-  ip: 139.162.78.109
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: JP
-    city: Tokyo
 - proxy: socks5://103.215.216.13:9050
   protocol: socks5
   ip: 103.215.216.13
@@ -5708,26 +7168,6 @@
   geolocation:
     country: IN
     city: Navi Mumbai
-- proxy: socks5://72.194.42.131:4145
-  protocol: socks5
-  ip: 72.194.42.131
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Unknown
-- proxy: socks5://82.21.200.141:1080
-  protocol: socks5
-  ip: 82.21.200.141
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: GB
-    city: Rossendale
 - proxy: socks5://144.91.82.211:9050
   protocol: socks5
   ip: 144.91.82.211
@@ -5798,16 +7238,6 @@
   geolocation:
     country: RU
     city: Moscow
-- proxy: socks5://78.187.157.235:1080
-  protocol: socks5
-  ip: 78.187.157.235
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TR
-    city: Adana
 - proxy: socks5://134.209.29.120:1080
   protocol: socks5
   ip: 134.209.29.120
@@ -5818,16 +7248,6 @@
   geolocation:
     country: GB
     city: Slough
-- proxy: socks5://162.254.178.133:1080
-  protocol: socks5
-  ip: 162.254.178.133
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Dryden
 - proxy: socks5://8.213.195.191:90
   protocol: socks5
   ip: 8.213.195.191
@@ -5848,16 +7268,6 @@
   geolocation:
     country: TH
     city: Bangkok
-- proxy: socks5://103.179.172.167:18888
-  protocol: socks5
-  ip: 103.179.172.167
-  port: 18888
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VN
-    city: Ha Long
 - proxy: socks5://8.213.195.191:8060
   protocol: socks5
   ip: 8.213.195.191
@@ -5868,16 +7278,6 @@
   geolocation:
     country: TH
     city: Bangkok
-- proxy: socks5://160.22.197.58:1080
-  protocol: socks5
-  ip: 160.22.197.58
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ZZ
-    city: Unknown
 - proxy: socks5://24.121.73.10:1080
   protocol: socks5
   ip: 24.121.73.10
@@ -5928,16 +7328,6 @@
   geolocation:
     country: IR
     city: Unknown
-- proxy: socks5://160.187.1.225:9050
-  protocol: socks5
-  ip: 160.187.1.225
-  port: 9050
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ZZ
-    city: Unknown
 - proxy: socks5://109.191.10.98:1080
   protocol: socks5
   ip: 109.191.10.98
@@ -5968,26 +7358,6 @@
   geolocation:
     country: US
     city: Los Angeles
-- proxy: socks5://5.144.133.195:9050
-  protocol: socks5
-  ip: 5.144.133.195
-  port: 9050
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: IR
-    city: Unknown
-- proxy: socks5://174.64.199.79:4145
-  protocol: socks5
-  ip: 174.64.199.79
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Unknown
 - proxy: socks5://72.207.109.5:4145
   protocol: socks5
   ip: 72.207.109.5
@@ -6008,16 +7378,6 @@
   geolocation:
     country: GB
     city: Leeds
-- proxy: socks5://80.249.81.179:9050
-  protocol: socks5
-  ip: 80.249.81.179
-  port: 9050
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: BY
-    city: Unknown
 - proxy: socks5://194.177.28.66:10808
   protocol: socks5
   ip: 194.177.28.66
@@ -6118,16 +7478,6 @@
   geolocation:
     country: SY
     city: Unknown
-- proxy: socks5://47.238.130.212:9080
-  protocol: socks5
-  ip: 47.238.130.212
-  port: 9080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: HK
-    city: Hong Kong
 - proxy: socks5://46.172.125.101:1080
   protocol: socks5
   ip: 46.172.125.101
@@ -6138,16 +7488,6 @@
   geolocation:
     country: RU
     city: Myski
-- proxy: socks5://47.238.130.212:1337
-  protocol: socks5
-  ip: 47.238.130.212
-  port: 1337
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: HK
-    city: Hong Kong
 - proxy: socks5://91.144.9.131:1080
   protocol: socks5
   ip: 91.144.9.131
@@ -6178,16 +7518,6 @@
   geolocation:
     country: ID
     city: Jakarta
-- proxy: socks5://47.254.36.213:13
-  protocol: socks5
-  ip: 47.254.36.213
-  port: 13
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Unknown
 - proxy: socks5://8.215.15.163:3129
   protocol: socks5
   ip: 8.215.15.163
@@ -6198,16 +7528,6 @@
   geolocation:
     country: ID
     city: Jakarta
-- proxy: socks5://47.254.36.213:9999
-  protocol: socks5
-  ip: 47.254.36.213
-  port: 9999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Unknown
 - proxy: socks5://8.211.195.173:9080
   protocol: socks5
   ip: 8.211.195.173
@@ -6278,16 +7598,6 @@
   geolocation:
     country: ID
     city: Jakarta
-- proxy: socks5://47.238.130.212:3128
-  protocol: socks5
-  ip: 47.238.130.212
-  port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: HK
-    city: Hong Kong
 - proxy: socks5://47.250.159.65:801
   protocol: socks5
   ip: 47.250.159.65
@@ -6308,16 +7618,6 @@
   geolocation:
     country: UA
     city: Zhytomyr
-- proxy: socks5://212.115.59.74:1080
-  protocol: socks5
-  ip: 212.115.59.74
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Unknown
 - proxy: socks5://66.94.112.133:1088
   protocol: socks5
   ip: 66.94.112.133
@@ -6398,26 +7698,6 @@
   geolocation:
     country: VN
     city: Ho Chi Minh City
-- proxy: socks5://192.252.209.155:14455
-  protocol: socks5
-  ip: 192.252.209.155
-  port: 14455
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Portland
-- proxy: socks5://103.197.241.209:1080
-  protocol: socks5
-  ip: 103.197.241.209
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: MN
-    city: Unknown
 - proxy: socks5://195.135.255.98:1080
   protocol: socks5
   ip: 195.135.255.98
@@ -6508,16 +7788,6 @@
   geolocation:
     country: ID
     city: Cirebon
-- proxy: socks5://103.36.11.18:8199
-  protocol: socks5
-  ip: 103.36.11.18
-  port: 8199
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ID
-    city: Pandeglang
 - proxy: socks5://103.18.78.156:1080
   protocol: socks5
   ip: 103.18.78.156
@@ -6528,16 +7798,6 @@
   geolocation:
     country: ID
     city: Bogor
-- proxy: socks5://118.179.136.122:9090
-  protocol: socks5
-  ip: 118.179.136.122
-  port: 9090
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: BD
-    city: Dhaka
 - proxy: socks5://217.69.222.174:1080
   protocol: socks5
   ip: 217.69.222.174
@@ -6548,26 +7808,6 @@
   geolocation:
     country: RU
     city: Unknown
-- proxy: socks5://202.142.153.220:1080
-  protocol: socks5
-  ip: 202.142.153.220
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: PK
-    city: Lahore
-- proxy: socks5://103.178.121.234:1080
-  protocol: socks5
-  ip: 103.178.121.234
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: PK
-    city: Jhang
 - proxy: socks5://110.93.205.254:1080
   protocol: socks5
   ip: 110.93.205.254
@@ -6578,26 +7818,6 @@
   geolocation:
     country: PK
     city: Karachi
-- proxy: socks5://149.40.242.118:1080
-  protocol: socks5
-  ip: 149.40.242.118
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Frankfurt am Main
-- proxy: socks5://170.233.72.43:1080
-  protocol: socks5
-  ip: 170.233.72.43
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: GP
-    city: Sainte-Anne
 - proxy: socks5://81.211.26.237:1080
   protocol: socks5
   ip: 81.211.26.237
@@ -6618,16 +7838,6 @@
   geolocation:
     country: AF
     city: Unknown
-- proxy: socks5://38.172.125.42:1080
-  protocol: socks5
-  ip: 38.172.125.42
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Lubbock
 - proxy: socks5://8.40.19.133:1080
   protocol: socks5
   ip: 8.40.19.133
@@ -6698,16 +7908,6 @@
   geolocation:
     country: TR
     city: Selcuklu
-- proxy: socks5://46.174.120.163:8090
-  protocol: socks5
-  ip: 46.174.120.163
-  port: 8090
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: UA
-    city: Lviv
 - proxy: socks5://103.157.78.22:8199
   protocol: socks5
   ip: 103.157.78.22
@@ -6778,16 +7978,6 @@
   geolocation:
     country: US
     city: Mobile
-- proxy: socks5://216.234.216.39:1080
-  protocol: socks5
-  ip: 216.234.216.39
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Albuquerque
 - proxy: socks5://192.232.48.69:1080
   protocol: socks5
   ip: 192.232.48.69
@@ -6798,16 +7988,6 @@
   geolocation:
     country: ZZ
     city: Unknown
-- proxy: socks5://102.211.145.179:1080
-  protocol: socks5
-  ip: 102.211.145.179
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: KE
-    city: Nairobi
 - proxy: socks5://45.150.9.155:40000
   protocol: socks5
   ip: 45.150.9.155
@@ -6918,16 +8098,6 @@
   geolocation:
     country: US
     city: Unknown
-- proxy: socks5://176.193.91.171:1080
-  protocol: socks5
-  ip: 176.193.91.171
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Cheboksary
 - proxy: socks5://80.248.53.90:1080
   protocol: socks5
   ip: 80.248.53.90
@@ -6948,26 +8118,6 @@
   geolocation:
     country: VN
     city: Unknown
-- proxy: socks5://213.79.5.192:1080
-  protocol: socks5
-  ip: 213.79.5.192
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Unknown
-- proxy: socks5://152.70.104.79:1080
-  protocol: socks5
-  ip: 152.70.104.79
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: JP
-    city: Unknown
 - proxy: socks5://8.220.136.174:8084
   protocol: socks5
   ip: 8.220.136.174
@@ -6978,16 +8128,6 @@
   geolocation:
     country: PH
     city: Manila
-- proxy: socks5://82.21.200.223:1080
-  protocol: socks5
-  ip: 82.21.200.223
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: GB
-    city: Rossendale
 - proxy: socks5://157.90.113.23:9052
   protocol: socks5
   ip: 157.90.113.23
@@ -6998,16 +8138,6 @@
   geolocation:
     country: DE
     city: Unknown
-- proxy: socks5://8.220.136.174:8086
-  protocol: socks5
-  ip: 8.220.136.174
-  port: 8086
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: PH
-    city: Manila
 - proxy: socks5://66.170.46.17:1080
   protocol: socks5
   ip: 66.170.46.17
@@ -7028,26 +8158,6 @@
   geolocation:
     country: RU
     city: Unknown
-- proxy: socks5://8.220.136.174:9080
-  protocol: socks5
-  ip: 8.220.136.174
-  port: 9080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: PH
-    city: Manila
-- proxy: socks5://194.9.233.171:1080
-  protocol: socks5
-  ip: 194.9.233.171
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Moscow
 - proxy: socks5://188.233.187.89:1080
   protocol: socks5
   ip: 188.233.187.89
@@ -7058,16 +8168,6 @@
   geolocation:
     country: RU
     city: Volgograd
-- proxy: socks5://202.74.203.17:1080
-  protocol: socks5
-  ip: 202.74.203.17
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: NZ
-    city: Auckland
 - proxy: socks5://91.240.122.28:1080
   protocol: socks5
   ip: 91.240.122.28
@@ -7088,46 +8188,6 @@
   geolocation:
     country: RU
     city: Unknown
-- proxy: socks5://200.4.107.137:1080
-  protocol: socks5
-  ip: 200.4.107.137
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: BR
-    city: Feira de Santana
-- proxy: socks5://184.178.172.26:4145
-  protocol: socks5
-  ip: 184.178.172.26
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Roanoke
-- proxy: socks5://95.189.109.115:1080
-  protocol: socks5
-  ip: 95.189.109.115
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Chita
-- proxy: socks5://45.90.163.5:8080
-  protocol: socks5
-  ip: 45.90.163.5
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: FR
-    city: Paris
 - proxy: socks5://198.8.84.3:4145
   protocol: socks5
   ip: 198.8.84.3
@@ -7168,16 +8228,6 @@
   geolocation:
     country: KH
     city: Unknown
-- proxy: socks5://163.5.53.209:1080
-  protocol: socks5
-  ip: 163.5.53.209
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: FR
-    city: Unknown
 - proxy: socks5://195.182.149.117:1080
   protocol: socks5
   ip: 195.182.149.117
@@ -7198,16 +8248,6 @@
   geolocation:
     country: IR
     city: Unknown
-- proxy: socks5://27.131.14.9:1088
-  protocol: socks5
-  ip: 27.131.14.9
-  port: 1088
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: BD
-    city: Dhaka
 - proxy: socks5://94.230.127.180:1080
   protocol: socks5
   ip: 94.230.127.180
@@ -7308,16 +8348,6 @@
   geolocation:
     country: CA
     city: Brampton
-- proxy: socks5://87.76.138.36:1080
-  protocol: socks5
-  ip: 87.76.138.36
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: UA
-    city: Unknown
 - proxy: socks5://194.182.178.90:1080
   protocol: socks5
   ip: 194.182.178.90
@@ -7358,16 +8388,6 @@
   geolocation:
     country: RU
     city: Unknown
-- proxy: socks5://199.168.131.234:1080
-  protocol: socks5
-  ip: 199.168.131.234
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Atlanta
 - proxy: socks5://192.252.216.86:4145
   protocol: socks5
   ip: 192.252.216.86
@@ -7408,16 +8428,6 @@
   geolocation:
     country: TR
     city: Istanbul
-- proxy: socks5://82.19.0.114:9150
-  protocol: socks5
-  ip: 82.19.0.114
-  port: 9150
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: GB
-    city: Ayr
 - proxy: socks5://117.50.223.75:1080
   protocol: socks5
   ip: 117.50.223.75
@@ -7608,36 +8618,6 @@
   geolocation:
     country: RU
     city: Volgograd
-- proxy: socks5://178.18.147.109:9050
-  protocol: socks5
-  ip: 178.18.147.109
-  port: 9050
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Unknown
-- proxy: socks5://159.195.62.125:9050
-  protocol: socks5
-  ip: 159.195.62.125
-  port: 9050
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DK
-    city: Unknown
-- proxy: socks5://94.103.90.107:1080
-  protocol: socks5
-  ip: 94.103.90.107
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Moscow
 - proxy: socks5://85.92.153.46:1080
   protocol: socks5
   ip: 85.92.153.46
@@ -7688,16 +8668,6 @@
   geolocation:
     country: AZ
     city: Unknown
-- proxy: socks5://84.42.102.18:1080
-  protocol: socks5
-  ip: 84.42.102.18
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Unknown
 - proxy: socks5://8.221.139.222:4443
   protocol: socks5
   ip: 8.221.139.222
@@ -7728,16 +8698,6 @@
   geolocation:
     country: RU
     city: Omsk
-- proxy: socks5://78.129.141.197:1080
-  protocol: socks5
-  ip: 78.129.141.197
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: GB
-    city: Unknown
 - proxy: socks5://47.252.18.37:6379
   protocol: socks5
   ip: 47.252.18.37
@@ -7858,36 +8818,6 @@
   geolocation:
     country: BR
     city: Brasília
-- proxy: socks5://103.136.106.5:1081
-  protocol: socks5
-  ip: 103.136.106.5
-  port: 1081
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: BD
-    city: Unknown
-- proxy: socks5://103.118.85.144:1080
-  protocol: socks5
-  ip: 103.118.85.144
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: BD
-    city: Birampur
-- proxy: socks5://103.189.63.149:53053
-  protocol: socks5
-  ip: 103.189.63.149
-  port: 53053
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ID
-    city: Unknown
 - proxy: socks5://91.202.5.45:1080
   protocol: socks5
   ip: 91.202.5.45
@@ -7928,16 +8858,6 @@
   geolocation:
     country: PK
     city: Unknown
-- proxy: socks5://204.8.189.118:1080
-  protocol: socks5
-  ip: 204.8.189.118
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Poplar Bluff
 - proxy: socks5://103.154.90.90:9099
   protocol: socks5
   ip: 103.154.90.90
@@ -8088,26 +9008,6 @@
   geolocation:
     country: RU
     city: Moscow
-- proxy: socks5://188.75.3.66:1080
-  protocol: socks5
-  ip: 188.75.3.66
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Unknown
-- proxy: socks5://68.71.241.33:4145
-  protocol: socks5
-  ip: 68.71.241.33
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Toronto
 - proxy: socks5://142.54.237.38:4145
   protocol: socks5
   ip: 142.54.237.38
@@ -8118,16 +9018,6 @@
   geolocation:
     country: US
     city: Unknown
-- proxy: socks5://8.40.19.147:1080
-  protocol: socks5
-  ip: 8.40.19.147
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Martins Ferry
 - proxy: socks5://46.36.74.66:1080
   protocol: socks5
   ip: 46.36.74.66
@@ -8168,16 +9058,6 @@
   geolocation:
     country: PK
     city: Unknown
-- proxy: socks5://87.76.138.49:1080
-  protocol: socks5
-  ip: 87.76.138.49
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: UA
-    city: Unknown
 - proxy: socks5://192.252.210.233:4145
   protocol: socks5
   ip: 192.252.210.233
@@ -8188,16 +9068,6 @@
   geolocation:
     country: US
     city: Portland
-- proxy: socks5://37.49.224.243:1080
-  protocol: socks5
-  ip: 37.49.224.243
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: NL
-    city: Amsterdam
 - proxy: socks5://47.237.2.245:5060
   protocol: socks5
   ip: 47.237.2.245
@@ -8208,16 +9078,6 @@
   geolocation:
     country: SG
     city: Unknown
-- proxy: socks5://199.116.112.6:4145
-  protocol: socks5
-  ip: 199.116.112.6
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Newark
 - proxy: socks5://47.237.2.245:1081
   protocol: socks5
   ip: 47.237.2.245
@@ -8278,16 +9138,6 @@
   geolocation:
     country: BR
     city: Unknown
-- proxy: socks5://104.200.135.46:4145
-  protocol: socks5
-  ip: 104.200.135.46
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Los Angeles
 - proxy: socks5://194.87.232.240:1080
   protocol: socks5
   ip: 194.87.232.240
@@ -8318,16 +9168,6 @@
   geolocation:
     country: US
     city: Unknown
-- proxy: socks5://107.152.98.5:4145
-  protocol: socks5
-  ip: 107.152.98.5
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Unknown
 - proxy: socks5://95.84.178.39:1080
   protocol: socks5
   ip: 95.84.178.39
@@ -8338,16 +9178,6 @@
   geolocation:
     country: RU
     city: Moscow
-- proxy: socks5://199.102.107.145:4145
-  protocol: socks5
-  ip: 199.102.107.145
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Unknown
 - proxy: socks5://192.232.48.27:1080
   protocol: socks5
   ip: 192.232.48.27
@@ -8378,16 +9208,6 @@
   geolocation:
     country: US
     city: Albuquerque
-- proxy: socks5://175.107.30.110:1080
-  protocol: socks5
-  ip: 175.107.30.110
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: PK
-    city: Lahore
 - proxy: socks5://72.214.108.67:4145
   protocol: socks5
   ip: 72.214.108.67
@@ -8488,26 +9308,6 @@
   geolocation:
     country: US
     city: Newcastle
-- proxy: socks5://103.118.85.146:1080
-  protocol: socks5
-  ip: 103.118.85.146
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: BD
-    city: Birampur
-- proxy: socks5://110.38.233.122:1080
-  protocol: socks5
-  ip: 110.38.233.122
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: PK
-    city: Unknown
 - proxy: socks5://8.219.94.23:7890
   protocol: socks5
   ip: 8.219.94.23
@@ -8578,16 +9378,6 @@
   geolocation:
     country: RU
     city: Perm
-- proxy: socks5://165.154.20.187:10808
-  protocol: socks5
-  ip: 165.154.20.187
-  port: 10808
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: HK
-    city: Hong Kong
 - proxy: socks5://81.23.187.118:1080
   protocol: socks5
   ip: 81.23.187.118
@@ -8648,16 +9438,6 @@
   geolocation:
     country: US
     city: Unknown
-- proxy: socks5://103.118.85.75:1080
-  protocol: socks5
-  ip: 103.118.85.75
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: BD
-    city: Birampur
 - proxy: socks5://8.211.42.167:80
   protocol: socks5
   ip: 8.211.42.167
@@ -8688,26 +9468,6 @@
   geolocation:
     country: HK
     city: Unknown
-- proxy: socks5://83.237.214.70:1080
-  protocol: socks5
-  ip: 83.237.214.70
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Moscow
-- proxy: socks5://77.51.182.67:1080
-  protocol: socks5
-  ip: 77.51.182.67
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Podolsk
 - proxy: socks5://8.220.141.8:1080
   protocol: socks5
   ip: 8.220.141.8
@@ -8818,16 +9578,6 @@
   geolocation:
     country: RU
     city: Ufa
-- proxy: socks5://8.215.12.103:8008
-  protocol: socks5
-  ip: 8.215.12.103
-  port: 8008
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ID
-    city: Jakarta
 - proxy: socks5://103.151.75.21:2025
   protocol: socks5
   ip: 103.151.75.21
@@ -8968,16 +9718,6 @@
   geolocation:
     country: US
     city: Unknown
-- proxy: socks5://192.252.215.2:4145
-  protocol: socks5
-  ip: 192.252.215.2
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Portland
 - proxy: socks5://68.71.242.118:4145
   protocol: socks5
   ip: 68.71.242.118
@@ -8988,26 +9728,6 @@
   geolocation:
     country: CA
     city: Toronto
-- proxy: socks5://68.71.247.130:4145
-  protocol: socks5
-  ip: 68.71.247.130
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Toronto
-- proxy: socks5://103.131.215.221:10800
-  protocol: socks5
-  ip: 103.131.215.221
-  port: 10800
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: PK
-    city: Mian Channu
 - proxy: socks5://64.83.0.132:1080
   protocol: socks5
   ip: 64.83.0.132
@@ -9038,16 +9758,6 @@
   geolocation:
     country: RU
     city: St Petersburg
-- proxy: socks5://47.197.80.108:1080
-  protocol: socks5
-  ip: 47.197.80.108
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: St. Petersburg
 - proxy: socks5://67.201.59.70:4145
   protocol: socks5
   ip: 67.201.59.70
@@ -9058,16 +9768,6 @@
   geolocation:
     country: US
     city: Unknown
-- proxy: socks5://68.104.184.104:1080
-  protocol: socks5
-  ip: 68.104.184.104
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Phoenix
 - proxy: socks5://163.223.231.155:59152
   protocol: socks5
   ip: 163.223.231.155
@@ -9178,16 +9878,6 @@
   geolocation:
     country: BR
     city: Unknown
-- proxy: socks5://158.101.8.92:1080
-  protocol: socks5
-  ip: 158.101.8.92
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Phoenix
 - proxy: socks5://85.92.153.132:1080
   protocol: socks5
   ip: 85.92.153.132
@@ -9228,16 +9918,6 @@
   geolocation:
     country: US
     city: Los Angeles
-- proxy: socks5://103.155.185.26:1088
-  protocol: socks5
-  ip: 103.155.185.26
-  port: 1088
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: BD
-    city: Bangshal
 - proxy: socks5://5.189.35.126:1991
   protocol: socks5
   ip: 5.189.35.126
@@ -9298,16 +9978,6 @@
   geolocation:
     country: US
     city: Santee
-- proxy: socks5://82.65.237.58:9050
-  protocol: socks5
-  ip: 82.65.237.58
-  port: 9050
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: FR
-    city: Trets
 - proxy: socks5://116.172.234.154:1181
   protocol: socks5
   ip: 116.172.234.154
@@ -9468,16 +10138,6 @@
   geolocation:
     country: NL
     city: Unknown
-- proxy: socks5://95.217.167.252:11110
-  protocol: socks5
-  ip: 95.217.167.252
-  port: 11110
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: FI
-    city: Helsinki
 - proxy: socks5://129.151.130.247:1111
   protocol: socks5
   ip: 129.151.130.247
@@ -9498,16 +10158,6 @@
   geolocation:
     country: RU
     city: Moscow
-- proxy: socks5://80.82.54.243:1080
-  protocol: socks5
-  ip: 80.82.54.243
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Voronezh
 - proxy: socks5://119.63.130.153:1080
   protocol: socks5
   ip: 119.63.130.153
@@ -9518,16 +10168,6 @@
   geolocation:
     country: PK
     city: Lahore
-- proxy: socks5://49.12.188.170:3001
-  protocol: socks5
-  ip: 49.12.188.170
-  port: 3001
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Unknown
 - proxy: socks5://103.137.75.65:1081
   protocol: socks5
   ip: 103.137.75.65
@@ -9588,16 +10228,6 @@
   geolocation:
     country: CN
     city: Unknown
-- proxy: socks5://92.43.166.54:1080
-  protocol: socks5
-  ip: 92.43.166.54
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Krasnozavodsk
 - proxy: socks5://212.33.250.53:1080
   protocol: socks5
   ip: 212.33.250.53
@@ -9718,16 +10348,6 @@
   geolocation:
     country: RU
     city: St Petersburg
-- proxy: socks5://72.195.34.60:27391
-  protocol: socks5
-  ip: 72.195.34.60
-  port: 27391
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Unknown
 - proxy: socks5://172.105.192.212:9080
   protocol: socks5
   ip: 172.105.192.212
@@ -9738,16 +10358,6 @@
   geolocation:
     country: JP
     city: Tokyo
-- proxy: socks5://74.119.147.209:4145
-  protocol: socks5
-  ip: 74.119.147.209
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Unknown
 - proxy: socks5://84.75.214.63:8080
   protocol: socks5
   ip: 84.75.214.63
@@ -9798,16 +10408,6 @@
   geolocation:
     country: DE
     city: Unknown
-- proxy: socks5://85.92.153.24:1080
-  protocol: socks5
-  ip: 85.92.153.24
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Garden City
 - proxy: socks5://107.181.168.145:4145
   protocol: socks5
   ip: 107.181.168.145
@@ -9998,16 +10598,6 @@
   geolocation:
     country: DE
     city: Gunzenhausen
-- proxy: socks5://83.237.213.34:1080
-  protocol: socks5
-  ip: 83.237.213.34
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Moscow
 - proxy: socks5://78.156.229.34:1080
   protocol: socks5
   ip: 78.156.229.34
@@ -10048,16 +10638,6 @@
   geolocation:
     country: RU
     city: Kirov
-- proxy: socks5://93.153.222.83:1080
-  protocol: socks5
-  ip: 93.153.222.83
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Unknown
 - proxy: socks5://82.21.200.154:1080
   protocol: socks5
   ip: 82.21.200.154
@@ -10078,26 +10658,6 @@
   geolocation:
     country: US
     city: Tappahannock
-- proxy: socks5://84.42.63.113:1080
-  protocol: socks5
-  ip: 84.42.63.113
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Unknown
-- proxy: socks5://104.37.135.145:4145
-  protocol: socks5
-  ip: 104.37.135.145
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Unknown
 - proxy: socks5://47.91.89.3:20
   protocol: socks5
   ip: 47.91.89.3
@@ -10138,16 +10698,6 @@
   geolocation:
     country: NL
     city: Amsterdam
-- proxy: socks5://8.216.40.169:7890
-  protocol: socks5
-  ip: 8.216.40.169
-  port: 7890
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: JP
-    city: Tokyo
 - proxy: socks5://8.220.204.215:3129
   protocol: socks5
   ip: 8.220.204.215
@@ -10198,16 +10748,6 @@
   geolocation:
     country: BD
     city: Chittagong
-- proxy: socks5://83.221.222.194:1080
-  protocol: socks5
-  ip: 83.221.222.194
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Rostov-on-Don
 - proxy: socks5://61.9.32.142:58765
   protocol: socks5
   ip: 61.9.32.142
@@ -10278,16 +10818,6 @@
   geolocation:
     country: BD
     city: Dhaka
-- proxy: socks5://103.4.95.90:1080
-  protocol: socks5
-  ip: 103.4.95.90
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: PK
-    city: Lahore
 - proxy: socks5://87.107.68.231:1081
   protocol: socks5
   ip: 87.107.68.231
@@ -10338,16 +10868,6 @@
   geolocation:
     country: RU
     city: Unknown
-- proxy: socks5://107.181.161.81:4145
-  protocol: socks5
-  ip: 107.181.161.81
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Unknown
 - proxy: socks5://223.25.109.74:8199
   protocol: socks5
   ip: 223.25.109.74
@@ -10378,16 +10898,6 @@
   geolocation:
     country: MY
     city: Kuala Lumpur
-- proxy: socks5://199.116.114.11:4145
-  protocol: socks5
-  ip: 199.116.114.11
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Newark
 - proxy: socks5://195.13.182.211:443
   protocol: socks5
   ip: 195.13.182.211
@@ -10427,26 +10937,6 @@
   score: 1
   geolocation:
     country: RU
-    city: Unknown
-- proxy: socks5://103.135.226.234:1080
-  protocol: socks5
-  ip: 103.135.226.234
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ID
-    city: Bekasi
-- proxy: socks5://79.98.32.125:1080
-  protocol: socks5
-  ip: 79.98.32.125
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: GB
     city: Unknown
 - proxy: socks5://195.114.7.6:1080
   protocol: socks5
@@ -10508,30 +10998,10 @@
   geolocation:
     country: US
     city: Unknown
-- proxy: socks5://103.151.74.5:2025
-  protocol: socks5
-  ip: 103.151.74.5
-  port: 2025
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: BD
-    city: Unknown
 - proxy: socks5://8.213.156.191:9091
   protocol: socks5
   ip: 8.213.156.191
   port: 9091
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: SG
-    city: Unknown
-- proxy: socks5://8.213.156.191:443
-  protocol: socks5
-  ip: 8.213.156.191
-  port: 443
   https: false
   anonymity: transparent
   score: 1
@@ -10568,46 +11038,6 @@
   geolocation:
     country: ES
     city: Madrid
-- proxy: socks5://58.27.207.253:1080
-  protocol: socks5
-  ip: 58.27.207.253
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: PK
-    city: Faisalabad
-- proxy: socks5://138.2.216.186:1080
-  protocol: socks5
-  ip: 138.2.216.186
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Ashburn
-- proxy: socks5://68.233.8.123:1080
-  protocol: socks5
-  ip: 68.233.8.123
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Springer
-- proxy: socks5://8.213.156.191:1036
-  protocol: socks5
-  ip: 8.213.156.191
-  port: 1036
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: SG
-    city: Unknown
 - proxy: socks5://90.188.236.195:1080
   protocol: socks5
   ip: 90.188.236.195
@@ -10718,16 +11148,6 @@
   geolocation:
     country: CA
     city: Brampton
-- proxy: socks5://45.202.240.161:10808
-  protocol: socks5
-  ip: 45.202.240.161
-  port: 10808
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Unknown
 - proxy: socks5://78.111.149.103:1080
   protocol: socks5
   ip: 78.111.149.103
@@ -10758,16 +11178,6 @@
   geolocation:
     country: DE
     city: Unknown
-- proxy: socks5://82.21.200.149:1080
-  protocol: socks5
-  ip: 82.21.200.149
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: GB
-    city: Rossendale
 - proxy: socks5://138.124.74.22:1080
   protocol: socks5
   ip: 138.124.74.22
@@ -10788,16 +11198,6 @@
   geolocation:
     country: BR
     city: Unknown
-- proxy: socks5://124.248.191.83:1080
-  protocol: socks5
-  ip: 124.248.191.83
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: KH
-    city: Phnom Penh
 - proxy: socks5://47.237.92.86:8080
   protocol: socks5
   ip: 47.237.92.86
@@ -10828,16 +11228,6 @@
   geolocation:
     country: DE
     city: Frankfurt am Main
-- proxy: socks5://8.209.96.245:8081
-  protocol: socks5
-  ip: 8.209.96.245
-  port: 8081
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Frankfurt am Main
 - proxy: socks5://47.91.115.179:3128
   protocol: socks5
   ip: 47.91.115.179
@@ -10848,16 +11238,6 @@
   geolocation:
     country: AE
     city: Dubai
-- proxy: socks5://210.16.122.12:1080
-  protocol: socks5
-  ip: 210.16.122.12
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: HK
-    city: Unknown
 - proxy: socks5://23.134.76.172:1080
   protocol: socks5
   ip: 23.134.76.172
@@ -10958,16 +11338,6 @@
   geolocation:
     country: US
     city: Cleveland
-- proxy: socks5://142.54.231.38:4145
-  protocol: socks5
-  ip: 142.54.231.38
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Unknown
 - proxy: socks5://144.24.72.155:20202
   protocol: socks5
   ip: 144.24.72.155
@@ -11018,16 +11388,6 @@
   geolocation:
     country: TR
     city: Unknown
-- proxy: socks5://58.187.192.47:1080
-  protocol: socks5
-  ip: 58.187.192.47
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VN
-    city: Hanoi
 - proxy: socks5://192.111.134.10:4145
   protocol: socks5
   ip: 192.111.134.10
@@ -11088,16 +11448,6 @@
   geolocation:
     country: US
     city: Portland
-- proxy: socks5://123.203.138.220:1080
-  protocol: socks5
-  ip: 123.203.138.220
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: HK
-    city: Tuen Mun
 - proxy: socks5://221.176.85.229:1080
   protocol: socks5
   ip: 221.176.85.229
@@ -11107,36 +11457,6 @@
   score: 1
   geolocation:
     country: CN
-    city: Unknown
-- proxy: socks5://23.134.76.170:1080
-  protocol: socks5
-  ip: 23.134.76.170
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ZZ
-    city: Unknown
-- proxy: socks5://79.98.32.17:1080
-  protocol: socks5
-  ip: 79.98.32.17
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: GB
-    city: Unknown
-- proxy: socks5://207.189.130.130:1080
-  protocol: socks5
-  ip: 207.189.130.130
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
     city: Unknown
 - proxy: socks5://161.49.116.131:1338
   protocol: socks5
@@ -11168,26 +11488,6 @@
   geolocation:
     country: DE
     city: Gunzenhausen
-- proxy: socks5://81.168.119.85:443
-  protocol: socks5
-  ip: 81.168.119.85
-  port: 443
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: GB
-    city: Crawley
-- proxy: socks5://68.71.249.158:4145
-  protocol: socks5
-  ip: 68.71.249.158
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Toronto
 - proxy: socks5://160.22.200.70:69
   protocol: socks5
   ip: 160.22.200.70
@@ -11307,16 +11607,6 @@
   score: 1
   geolocation:
     country: US
-    city: Unknown
-- proxy: socks5://138.3.218.141:54261
-  protocol: socks5
-  ip: 138.3.218.141
-  port: 54261
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: JP
     city: Unknown
 - proxy: socks5://186.219.212.53:7080
   protocol: socks5
@@ -11448,16 +11738,6 @@
   geolocation:
     country: TR
     city: Sanliurfa
-- proxy: socks5://188.132.150.240:1080
-  protocol: socks5
-  ip: 188.132.150.240
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TR
-    city: Unknown
 - proxy: socks5://47.85.13.198:1080
   protocol: socks5
   ip: 47.85.13.198
@@ -11668,16 +11948,6 @@
   geolocation:
     country: PH
     city: Manila
-- proxy: socks5://161.97.106.223:9050
-  protocol: socks5
-  ip: 161.97.106.223
-  port: 9050
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Nuremberg
 - proxy: socks5://8.212.165.164:5094
   protocol: socks5
   ip: 8.212.165.164
@@ -11778,16 +12048,6 @@
   geolocation:
     country: ID
     city: Pasirlayung
-- proxy: socks5://85.92.153.14:1080
-  protocol: socks5
-  ip: 85.92.153.14
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Garden City
 - proxy: socks5://119.148.31.170:22122
   protocol: socks5
   ip: 119.148.31.170
@@ -11838,16 +12098,6 @@
   geolocation:
     country: RU
     city: Rostov-on-Don
-- proxy: socks5://46.180.156.142:10800
-  protocol: socks5
-  ip: 46.180.156.142
-  port: 10800
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Myski
 - proxy: socks5://140.82.35.234:44444
   protocol: socks5
   ip: 140.82.35.234
@@ -12168,16 +12418,6 @@
   geolocation:
     country: RU
     city: Samara
-- proxy: socks5://171.247.45.19:1080
-  protocol: socks5
-  ip: 171.247.45.19
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VN
-    city: Ho Chi Minh City
 - proxy: socks5://221.225.48.121:8989
   protocol: socks5
   ip: 221.225.48.121
@@ -12598,16 +12838,6 @@
   geolocation:
     country: AE
     city: Sharjah
-- proxy: socks5://91.107.186.23:1080
-  protocol: socks5
-  ip: 91.107.186.23
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: DE
-    city: Unknown
 - proxy: socks5://37.128.252.5:1080
   protocol: socks5
   ip: 37.128.252.5
@@ -12768,16 +12998,6 @@
   geolocation:
     country: GB
     city: Southampton
-- proxy: socks5://71.44.207.66:1080
-  protocol: socks5
-  ip: 71.44.207.66
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: US
-    city: Tampa
 - proxy: socks5://128.69.178.28:1080
   protocol: socks5
   ip: 128.69.178.28
@@ -13048,16 +13268,6 @@
   geolocation:
     country: RU
     city: Vladivostok
-- proxy: socks5://95.188.76.160:1080
-  protocol: socks5
-  ip: 95.188.76.160
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Krasnoyarsk
 - proxy: socks5://31.57.28.179:4433
   protocol: socks5
   ip: 31.57.28.179
@@ -13528,16 +13738,6 @@
   geolocation:
     country: FI
     city: Unknown
-- proxy: socks5://113.163.189.162:1080
-  protocol: socks5
-  ip: 113.163.189.162
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VN
-    city: Ho Chi Minh City
 - proxy: socks5://31.25.139.82:21
   protocol: socks5
   ip: 31.25.139.82
@@ -14138,16 +14338,6 @@
   geolocation:
     country: SG
     city: Unknown
-- proxy: socks5://178.253.38.101:10808
-  protocol: socks5
-  ip: 178.253.38.101
-  port: 10808
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: IR
-    city: Unknown
 - proxy: socks5://103.126.173.159:1080
   protocol: socks5
   ip: 103.126.173.159
@@ -14408,16 +14598,6 @@
   geolocation:
     country: EE
     city: Unknown
-- proxy: socks5://154.126.213.152:1080
-  protocol: socks5
-  ip: 154.126.213.152
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ZA
-    city: Emalahleni
 - proxy: socks5://91.199.137.149:2010
   protocol: socks5
   ip: 91.199.137.149
@@ -15058,16 +15238,6 @@
   geolocation:
     country: RO
     city: Unknown
-- proxy: socks5://103.25.209.202:2021
-  protocol: socks5
-  ip: 103.25.209.202
-  port: 2021
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ID
-    city: Purwokerto Wetan
 - proxy: socks5://72.223.61.88:1080
   protocol: socks5
   ip: 72.223.61.88
@@ -15898,16 +16068,6 @@
   geolocation:
     country: FR
     city: Strasbourg
-- proxy: socks5://45.8.88.236:1080
-  protocol: socks5
-  ip: 45.8.88.236
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Orenburg
 - proxy: socks5://89.189.72.235:1080
   protocol: socks5
   ip: 89.189.72.235
@@ -30828,16 +30988,6 @@
   geolocation:
     country: GB
     city: Birmingham
-- proxy: socks5://103.88.234.239:40002
-  protocol: socks5
-  ip: 103.88.234.239
-  port: 40002
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: MX
-    city: Mexico City
 - proxy: socks5://195.209.208.53:1080
   protocol: socks5
   ip: 195.209.208.53
@@ -40027,16 +40177,6 @@
   score: 1
   geolocation:
     country: RU
-    city: Unknown
-- proxy: socks5://163.5.85.149:1080
-  protocol: socks5
-  ip: 163.5.85.149
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: FR
     city: Unknown
 - proxy: socks5://163.5.85.65:1080
   protocol: socks5
