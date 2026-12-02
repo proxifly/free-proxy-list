@@ -1,13 +1,3 @@
-- proxy: socks4://62.103.186.66:4153
-  protocol: socks4
-  ip: 62.103.186.66
-  port: 4153
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: GR
-    city: Athens
 - proxy: https://88.197.53.165:443
   protocol: https
   ip: 88.197.53.165
@@ -18,16 +8,16 @@
   geolocation:
     country: GR
     city: Kallithea
-- proxy: http://94.68.245.147:8080
-  protocol: http
-  ip: 94.68.245.147
-  port: 8080
-  https: false
+- proxy: https://84.205.229.213:443
+  protocol: https
+  ip: 84.205.229.213
+  port: 443
+  https: true
   anonymity: transparent
   score: 1
   geolocation:
     country: GR
-    city: Alexándreia
+    city: Athens
 - proxy: socks5://62.217.77.159:1080
   protocol: socks5
   ip: 62.217.77.159
@@ -68,13 +58,3 @@
   geolocation:
     country: GR
     city: Pátrai
-- proxy: http://194.177.207.44:3128
-  protocol: http
-  ip: 194.177.207.44
-  port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: GR
-    city: Unknown
