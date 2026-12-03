@@ -1,7 +1,27 @@
-- proxy: http://103.153.202.201:8181
+- proxy: http://74.50.211.190:8080
   protocol: http
-  ip: 103.153.202.201
-  port: 8181
+  ip: 74.50.211.190
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: MM
+    city: Unknown
+- proxy: http://103.233.207.34:8080
+  protocol: http
+  ip: 103.233.207.34
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: MM
+    city: Yangon
+- proxy: http://204.157.171.42:8080
+  protocol: http
+  ip: 204.157.171.42
+  port: 8080
   https: false
   anonymity: transparent
   score: 1
@@ -18,10 +38,10 @@
   geolocation:
     country: MM
     city: Yangon
-- proxy: http://103.233.207.34:1080
+- proxy: http://103.153.202.201:8181
   protocol: http
-  ip: 103.233.207.34
-  port: 1080
+  ip: 103.153.202.201
+  port: 8181
   https: false
   anonymity: transparent
   score: 1
