@@ -1,23 +1,3 @@
-- proxy: socks5://194.44.255.112:8090
-  protocol: socks5
-  ip: 194.44.255.112
-  port: 8090
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: UA
-    city: Lviv
-- proxy: socks5://46.174.120.163:8090
-  protocol: socks5
-  ip: 46.174.120.163
-  port: 8090
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: UA
-    city: Lviv
 - proxy: socks5://91.225.109.154:1080
   protocol: socks5
   ip: 91.225.109.154
@@ -28,6 +8,26 @@
   geolocation:
     country: UA
     city: Kryvyi Rih
+- proxy: socks5://178.158.198.212:1080
+  protocol: socks5
+  ip: 178.158.198.212
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: UA
+    city: Hlevakha
+- proxy: socks5://46.160.90.7:1080
+  protocol: socks5
+  ip: 46.160.90.7
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: UA
+    city: Kharkiv
 - proxy: socks4://193.105.62.11:58973
   protocol: socks4
   ip: 193.105.62.11
@@ -38,6 +38,16 @@
   geolocation:
     country: UA
     city: Liubar
+- proxy: socks4://195.140.226.32:5678
+  protocol: socks4
+  ip: 195.140.226.32
+  port: 5678
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: UA
+    city: Kharkiv
 - proxy: socks4://37.52.13.164:5678
   protocol: socks4
   ip: 37.52.13.164
@@ -48,36 +58,16 @@
   geolocation:
     country: UA
     city: Kyiv
-- proxy: socks4://46.98.193.59:5678
+- proxy: socks4://195.225.49.138:55774
   protocol: socks4
-  ip: 46.98.193.59
-  port: 5678
+  ip: 195.225.49.138
+  port: 55774
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: UA
-    city: Poltava
-- proxy: socks4://46.98.192.116:5678
-  protocol: socks4
-  ip: 46.98.192.116
-  port: 5678
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: UA
-    city: Poltava
-- proxy: socks4://95.182.78.17:5678
-  protocol: socks4
-  ip: 95.182.78.17
-  port: 5678
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: UA
-    city: Liuboml
+    city: Koryukivka
 - proxy: http://176.111.37.5:39811
   protocol: http
   ip: 176.111.37.5
@@ -88,86 +78,36 @@
   geolocation:
     country: UA
     city: Dobropol'ye
-- proxy: http://134.249.86.47:8080
+- proxy: http://5.58.7.214:8080
   protocol: http
-  ip: 134.249.86.47
+  ip: 5.58.7.214
   port: 8080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: UA
-    city: Kyiv
-- proxy: http://134.249.185.223:41890
-  protocol: http
-  ip: 134.249.185.223
-  port: 41890
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: UA
-    city: Kyiv
-- proxy: http://87.76.138.166:8080
-  protocol: http
-  ip: 87.76.138.166
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: UA
-    city: Unknown
-- proxy: http://45.149.24.61:8080
-  protocol: http
-  ip: 45.149.24.61
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: UA
-    city: Odesa
-- proxy: http://195.34.91.67:8080
-  protocol: http
-  ip: 195.34.91.67
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: UA
-    city: Kyiv
-- proxy: socks5://138.124.74.22:1080
+    city: Ternopil
+- proxy: socks5://46.174.120.163:8090
   protocol: socks5
-  ip: 138.124.74.22
-  port: 1080
+  ip: 46.174.120.163
+  port: 8090
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: UA
-    city: Odesa
-- proxy: http://185.65.247.133:48049
-  protocol: http
-  ip: 185.65.247.133
-  port: 48049
+    city: Lviv
+- proxy: socks4://95.182.78.17:5678
+  protocol: socks4
+  ip: 95.182.78.17
+  port: 5678
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: UA
-    city: Unknown
-- proxy: http://178.251.111.18:8080
-  protocol: http
-  ip: 178.251.111.18
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: UA
-    city: Putyvl'
+    city: Liuboml
 - proxy: socks4://193.106.57.96:5678
   protocol: socks4
   ip: 193.106.57.96
@@ -178,36 +118,6 @@
   geolocation:
     country: UA
     city: Kyiv
-- proxy: http://88.135.210.179:8080
-  protocol: http
-  ip: 88.135.210.179
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: UA
-    city: Ivano-Frankivsk
-- proxy: http://178.165.42.166:3128
-  protocol: http
-  ip: 178.165.42.166
-  port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: UA
-    city: Kharkiv
-- proxy: http://195.226.213.254:8888
-  protocol: http
-  ip: 195.226.213.254
-  port: 8888
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: UA
-    city: Fontanka
 - proxy: socks5://138.124.74.88:1080
   protocol: socks5
   ip: 138.124.74.88
@@ -218,6 +128,66 @@
   geolocation:
     country: UA
     city: Odesa
+- proxy: socks5://138.124.74.22:1080
+  protocol: socks5
+  ip: 138.124.74.22
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: UA
+    city: Odesa
+- proxy: http://45.149.24.61:8080
+  protocol: http
+  ip: 45.149.24.61
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: UA
+    city: Odesa
+- proxy: socks5://87.76.138.49:1080
+  protocol: socks5
+  ip: 87.76.138.49
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: UA
+    city: Unknown
+- proxy: http://195.226.213.254:8888
+  protocol: http
+  ip: 195.226.213.254
+  port: 8888
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: UA
+    city: Fontanka
+- proxy: http://45.149.24.140:8080
+  protocol: http
+  ip: 45.149.24.140
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: UA
+    city: Odesa
+- proxy: socks5://194.44.255.112:8090
+  protocol: socks5
+  ip: 194.44.255.112
+  port: 8090
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: UA
+    city: Lviv
 - proxy: socks5://178.92.120.194:5000
   protocol: socks5
   ip: 178.92.120.194
@@ -231,16 +201,6 @@
 - proxy: socks5://87.76.138.36:1080
   protocol: socks5
   ip: 87.76.138.36
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: UA
-    city: Unknown
-- proxy: socks5://87.76.138.49:1080
-  protocol: socks5
-  ip: 87.76.138.49
   port: 1080
   https: false
   anonymity: transparent
@@ -968,6 +928,26 @@
   geolocation:
     country: UA
     city: Sevastopol
+- proxy: http://91.210.117.184:8080
+  protocol: http
+  ip: 91.210.117.184
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: UA
+    city: Unknown
+- proxy: http://31.202.49.61:33761
+  protocol: http
+  ip: 31.202.49.61
+  port: 33761
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: UA
+    city: Kharkiv
 - proxy: http://176.105.220.74:3129
   protocol: http
   ip: 176.105.220.74
@@ -978,26 +958,26 @@
   geolocation:
     country: UA
     city: Semenivka
-- proxy: http://178.251.111.22:8080
+- proxy: http://178.165.42.166:3128
   protocol: http
-  ip: 178.251.111.22
+  ip: 178.165.42.166
+  port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: UA
+    city: Kharkiv
+- proxy: http://87.76.138.166:8080
+  protocol: http
+  ip: 87.76.138.166
   port: 8080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: UA
-    city: Putyvl'
-- proxy: http://188.190.177.47:8989
-  protocol: http
-  ip: 188.190.177.47
-  port: 8989
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: UA
-    city: Khmelnytskyi
+    city: Unknown
 - proxy: http://195.123.190.37:8585
   protocol: http
   ip: 195.123.190.37
@@ -1008,36 +988,26 @@
   geolocation:
     country: UA
     city: Unknown
-- proxy: http://91.210.108.19:8080
+- proxy: http://93.171.218.52:8080
   protocol: http
-  ip: 91.210.108.19
+  ip: 93.171.218.52
   port: 8080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: UA
-    city: Smila
-- proxy: http://2.63.188.78:1080
+    city: Kerch
+- proxy: http://45.149.24.147:8080
   protocol: http
-  ip: 2.63.188.78
-  port: 1080
+  ip: 45.149.24.147
+  port: 8080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: UA
-    city: Simferopol
-- proxy: http://91.238.103.65:80
-  protocol: http
-  ip: 91.238.103.65
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: UA
-    city: Unknown
+    city: Odesa
 - proxy: http://93.175.204.173:8080
   protocol: http
   ip: 93.175.204.173
@@ -1048,6 +1018,66 @@
   geolocation:
     country: UA
     city: Ivano-Frankivsk
+- proxy: http://95.182.78.7:5678
+  protocol: http
+  ip: 95.182.78.7
+  port: 5678
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: UA
+    city: Liuboml
+- proxy: http://193.106.57.96:5678
+  protocol: http
+  ip: 193.106.57.96
+  port: 5678
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: UA
+    city: Kyiv
+- proxy: http://91.238.103.65:80
+  protocol: http
+  ip: 91.238.103.65
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: UA
+    city: Unknown
+- proxy: http://195.138.72.170:8080
+  protocol: http
+  ip: 195.138.72.170
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: UA
+    city: Odesa
+- proxy: http://46.160.90.7:1080
+  protocol: http
+  ip: 46.160.90.7
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: UA
+    city: Kharkiv
+- proxy: http://95.182.78.13:5678
+  protocol: http
+  ip: 95.182.78.13
+  port: 5678
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: UA
+    city: Liuboml
 - proxy: http://46.174.120.163:8090
   protocol: http
   ip: 46.174.120.163
@@ -1068,39 +1098,19 @@
   geolocation:
     country: UA
     city: Luhansk
-- proxy: http://178.251.111.26:8080
+- proxy: http://130.0.238.52:10001
   protocol: http
-  ip: 178.251.111.26
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: UA
-    city: Putyvl'
-- proxy: http://193.106.57.96:5678
-  protocol: http
-  ip: 193.106.57.96
-  port: 5678
+  ip: 130.0.238.52
+  port: 10001
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: UA
     city: Kyiv
-- proxy: http://195.140.226.32:5678
+- proxy: http://95.182.78.17:5678
   protocol: http
-  ip: 195.140.226.32
-  port: 5678
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: UA
-    city: Kharkiv
-- proxy: http://95.182.78.13:5678
-  protocol: http
-  ip: 95.182.78.13
+  ip: 95.182.78.17
   port: 5678
   https: false
   anonymity: transparent
@@ -1108,56 +1118,36 @@
   geolocation:
     country: UA
     city: Liuboml
-- proxy: http://194.44.255.112:8090
+- proxy: http://87.76.138.49:1080
   protocol: http
-  ip: 194.44.255.112
-  port: 8090
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: UA
-    city: Lviv
-- proxy: http://195.138.72.170:8080
-  protocol: http
-  ip: 195.138.72.170
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: UA
-    city: Odesa
-- proxy: http://138.124.74.88:1080
-  protocol: http
-  ip: 138.124.74.88
+  ip: 87.76.138.49
   port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: UA
-    city: Odesa
-- proxy: http://94.45.84.250:1080
-  protocol: http
-  ip: 94.45.84.250
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: UA
-    city: Kyiv
-- proxy: http://91.210.117.184:8080
-  protocol: http
-  ip: 91.210.117.184
-  port: 8080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: UA
     city: Unknown
+- proxy: http://134.249.86.47:8080
+  protocol: http
+  ip: 134.249.86.47
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: UA
+    city: Kyiv
+- proxy: http://31.148.99.133:4000
+  protocol: http
+  ip: 31.148.99.133
+  port: 4000
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: UA
+    city: Lviv
 - proxy: http://91.236.156.30:8282
   protocol: http
   ip: 91.236.156.30
@@ -1168,6 +1158,46 @@
   geolocation:
     country: UA
     city: Poltava
+- proxy: http://134.249.185.223:41890
+  protocol: http
+  ip: 134.249.185.223
+  port: 41890
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: UA
+    city: Kyiv
+- proxy: http://185.65.247.133:48049
+  protocol: http
+  ip: 185.65.247.133
+  port: 48049
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: UA
+    city: Unknown
+- proxy: http://188.190.177.47:8989
+  protocol: http
+  ip: 188.190.177.47
+  port: 8989
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: UA
+    city: Khmelnytskyi
+- proxy: http://88.135.210.179:8080
+  protocol: http
+  ip: 88.135.210.179
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: UA
+    city: Ivano-Frankivsk
 - proxy: http://178.165.42.166:3129
   protocol: http
   ip: 178.165.42.166
@@ -1178,3 +1208,23 @@
   geolocation:
     country: UA
     city: Kharkiv
+- proxy: http://91.210.108.19:8080
+  protocol: http
+  ip: 91.210.108.19
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: UA
+    city: Smila
+- proxy: http://94.179.153.218:8081
+  protocol: http
+  ip: 94.179.153.218
+  port: 8081
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: UA
+    city: Unknown
