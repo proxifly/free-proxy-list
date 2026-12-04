@@ -1,13 +1,13 @@
-- proxy: socks4://185.196.178.238:60606
+- proxy: socks4://83.218.186.22:5678
   protocol: socks4
-  ip: 185.196.178.238
-  port: 60606
+  ip: 83.218.186.22
+  port: 5678
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: AT
-    city: Längenfeld
+    city: Unknown
 - proxy: https://195.192.209.130:443
   protocol: https
   ip: 195.192.209.130
@@ -148,16 +148,16 @@
   geolocation:
     country: AT
     city: Vienna
-- proxy: http://178.115.230.100:8080
+- proxy: http://213.33.98.123:8080
   protocol: http
-  ip: 178.115.230.100
+  ip: 213.33.98.123
   port: 8080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: AT
-    city: Leitring
+    city: Vienna
 - proxy: http://90.146.196.18:8080
   protocol: http
   ip: 90.146.196.18
@@ -168,3 +168,33 @@
   geolocation:
     country: AT
     city: Pasching
+- proxy: http://185.196.178.238:60606
+  protocol: http
+  ip: 185.196.178.238
+  port: 60606
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: AT
+    city: Längenfeld
+- proxy: http://152.53.137.180:1081
+  protocol: http
+  ip: 152.53.137.180
+  port: 1081
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: AT
+    city: Unknown
+- proxy: http://152.53.251.231:18080
+  protocol: http
+  ip: 152.53.251.231
+  port: 18080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: AT
+    city: Unknown
