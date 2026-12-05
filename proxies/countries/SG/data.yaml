@@ -28,16 +28,6 @@
   geolocation:
     country: SG
     city: Unknown
-- proxy: socks4://8.219.94.23:7890
-  protocol: socks4
-  ip: 8.219.94.23
-  port: 7890
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: SG
-    city: Unknown
 - proxy: https://51.79.173.71:443
   protocol: https
   ip: 51.79.173.71
@@ -118,9 +108,9 @@
   geolocation:
     country: SG
     city: Singapore
-- proxy: https://166.0.9.32:9443
+- proxy: https://166.0.9.168:9443
   protocol: https
-  ip: 166.0.9.32
+  ip: 166.0.9.168
   port: 9443
   https: true
   anonymity: transparent
@@ -128,9 +118,9 @@
   geolocation:
     country: SG
     city: Singapore
-- proxy: https://166.0.9.100:9443
+- proxy: https://166.0.9.206:9443
   protocol: https
-  ip: 166.0.9.100
+  ip: 166.0.9.206
   port: 9443
   https: true
   anonymity: transparent
@@ -138,9 +128,9 @@
   geolocation:
     country: SG
     city: Singapore
-- proxy: https://166.0.9.82:9443
+- proxy: https://166.0.9.246:9443
   protocol: https
-  ip: 166.0.9.82
+  ip: 166.0.9.246
   port: 9443
   https: true
   anonymity: transparent
@@ -148,16 +138,16 @@
   geolocation:
     country: SG
     city: Singapore
-- proxy: https://103.107.198.242:9443
+- proxy: https://156.146.56.97:9443
   protocol: https
-  ip: 103.107.198.242
+  ip: 156.146.56.97
   port: 9443
   https: true
   anonymity: transparent
   score: 1
   geolocation:
     country: SG
-    city: Unknown
+    city: Singapore
 - proxy: https://66.42.49.247:8443
   protocol: https
   ip: 66.42.49.247
@@ -188,10 +178,10 @@
   geolocation:
     country: SG
     city: Singapore
-- proxy: https://82.102.25.50:9443
+- proxy: https://18.139.84.28:443
   protocol: https
-  ip: 82.102.25.50
-  port: 9443
+  ip: 18.139.84.28
+  port: 443
   https: true
   anonymity: transparent
   score: 1
@@ -212,16 +202,6 @@
   protocol: https
   ip: 149.28.143.99
   port: 443
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: SG
-    city: Singapore
-- proxy: https://47.129.130.0:12726
-  protocol: https
-  ip: 47.129.130.0
-  port: 12726
   https: true
   anonymity: transparent
   score: 1
@@ -278,50 +258,20 @@
   geolocation:
     country: SG
     city: Unknown
-- proxy: https://13.215.184.250:6706
-  protocol: https
-  ip: 13.215.184.250
-  port: 6706
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: SG
-    city: Singapore
-- proxy: https://47.129.105.10:15288
-  protocol: https
-  ip: 47.129.105.10
-  port: 15288
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: SG
-    city: Singapore
-- proxy: https://13.215.184.250:3629
-  protocol: https
-  ip: 13.215.184.250
-  port: 3629
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: SG
-    city: Singapore
-- proxy: https://47.129.130.0:13917
-  protocol: https
-  ip: 47.129.130.0
-  port: 13917
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: SG
-    city: Singapore
 - proxy: http://4.144.146.21:80
   protocol: http
   ip: 4.144.146.21
   port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SG
+    city: Singapore
+- proxy: http://188.166.224.40:3128
+  protocol: http
+  ip: 188.166.224.40
+  port: 3128
   https: false
   anonymity: transparent
   score: 1
@@ -398,6 +348,16 @@
   geolocation:
     country: SG
     city: Unknown
+- proxy: socks5://47.237.207.66:8443
+  protocol: socks5
+  ip: 47.237.207.66
+  port: 8443
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SG
+    city: Unknown
 - proxy: socks4://43.160.245.155:8080
   protocol: socks4
   ip: 43.160.245.155
@@ -408,6 +368,66 @@
   geolocation:
     country: SG
     city: Singapore
+- proxy: socks4://8.213.128.6:8060
+  protocol: socks4
+  ip: 8.213.128.6
+  port: 8060
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SG
+    city: Unknown
+- proxy: socks4://8.213.128.6:7657
+  protocol: socks4
+  ip: 8.213.128.6
+  port: 7657
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SG
+    city: Unknown
+- proxy: socks5://34.124.190.108:8080
+  protocol: socks5
+  ip: 34.124.190.108
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SG
+    city: Singapore
+- proxy: socks4://8.219.94.23:7890
+  protocol: socks4
+  ip: 8.219.94.23
+  port: 7890
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SG
+    city: Unknown
+- proxy: http://8.213.151.128:3128
+  protocol: http
+  ip: 8.213.151.128
+  port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SG
+    city: Unknown
+- proxy: socks5://8.213.134.213:8889
+  protocol: socks5
+  ip: 8.213.134.213
+  port: 8889
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SG
+    city: Unknown
 - proxy: socks5://43.160.245.155:8080
   protocol: socks5
   ip: 43.160.245.155
@@ -418,20 +438,90 @@
   geolocation:
     country: SG
     city: Singapore
-- proxy: http://165.22.99.36:8017
+- proxy: http://139.59.103.183:80
   protocol: http
-  ip: 165.22.99.36
-  port: 8017
+  ip: 139.59.103.183
+  port: 80
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: SG
     city: Singapore
-- proxy: http://8.213.151.128:3128
+- proxy: socks5://8.213.134.213:9098
+  protocol: socks5
+  ip: 8.213.134.213
+  port: 9098
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SG
+    city: Unknown
+- proxy: socks5://8.213.134.213:202
+  protocol: socks5
+  ip: 8.213.134.213
+  port: 202
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SG
+    city: Unknown
+- proxy: http://8.219.97.248:80
   protocol: http
-  ip: 8.213.151.128
+  ip: 8.219.97.248
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SG
+    city: Unknown
+- proxy: http://8.213.156.191:202
+  protocol: http
+  ip: 8.213.156.191
+  port: 202
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SG
+    city: Unknown
+- proxy: http://8.213.156.191:888
+  protocol: http
+  ip: 8.213.156.191
+  port: 888
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SG
+    city: Unknown
+- proxy: http://178.128.223.15:3128
+  protocol: http
+  ip: 178.128.223.15
   port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SG
+    city: Singapore
+- proxy: http://47.237.2.245:10
+  protocol: http
+  ip: 47.237.2.245
+  port: 10
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SG
+    city: Unknown
+- proxy: http://8.213.128.6:9090
+  protocol: http
+  ip: 8.213.128.6
+  port: 9090
   https: false
   anonymity: transparent
   score: 1
@@ -498,120 +588,10 @@
   geolocation:
     country: SG
     city: Unknown
-- proxy: http://8.222.175.80:6128
-  protocol: http
-  ip: 8.222.175.80
-  port: 6128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: SG
-    city: Unknown
-- proxy: http://139.59.103.183:80
-  protocol: http
-  ip: 139.59.103.183
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: SG
-    city: Singapore
-- proxy: http://158.178.245.95:3128
-  protocol: http
-  ip: 158.178.245.95
-  port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: SG
-    city: Unknown
-- proxy: http://47.237.113.119:80
-  protocol: http
-  ip: 47.237.113.119
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: SG
-    city: Unknown
-- proxy: http://8.219.94.23:7890
-  protocol: http
-  ip: 8.219.94.23
-  port: 7890
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: SG
-    city: Unknown
-- proxy: http://47.237.113.119:8443
-  protocol: http
-  ip: 47.237.113.119
-  port: 8443
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: SG
-    city: Unknown
-- proxy: http://47.237.113.119:16044
-  protocol: http
-  ip: 47.237.113.119
-  port: 16044
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: SG
-    city: Unknown
-- proxy: http://43.164.129.36:3128
-  protocol: http
-  ip: 43.164.129.36
-  port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: SG
-    city: Unknown
 - proxy: socks5://47.237.92.86:4916
   protocol: socks5
   ip: 47.237.92.86
   port: 4916
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: SG
-    city: Unknown
-- proxy: http://47.237.92.86:5060
-  protocol: http
-  ip: 47.237.92.86
-  port: 5060
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: SG
-    city: Unknown
-- proxy: http://168.138.180.28:8118
-  protocol: http
-  ip: 168.138.180.28
-  port: 8118
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: SG
-    city: Unknown
-- proxy: http://8.219.229.53:20
-  protocol: http
-  ip: 8.219.229.53
-  port: 20
   https: false
   anonymity: transparent
   score: 1
@@ -668,16 +648,6 @@
   geolocation:
     country: SG
     city: Singapore
-- proxy: socks5://34.124.190.108:8080
-  protocol: socks5
-  ip: 34.124.190.108
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: SG
-    city: Singapore
 - proxy: socks5://8.219.94.23:7890
   protocol: socks5
   ip: 8.219.94.23
@@ -692,16 +662,6 @@
   protocol: socks5
   ip: 8.213.156.191
   port: 8443
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: SG
-    city: Unknown
-- proxy: socks5://8.213.156.191:8444
-  protocol: socks5
-  ip: 8.213.156.191
-  port: 8444
   https: false
   anonymity: transparent
   score: 1
@@ -1938,26 +1898,106 @@
   geolocation:
     country: SG
     city: Unknown
-- proxy: http://165.22.99.36:8011
+- proxy: http://47.237.92.86:1080
   protocol: http
-  ip: 165.22.99.36
-  port: 8011
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: SG
-    city: Singapore
-- proxy: http://8.219.97.248:80
-  protocol: http
-  ip: 8.219.97.248
-  port: 80
+  ip: 47.237.92.86
+  port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: SG
     city: Unknown
+- proxy: http://185.222.30.155:31623
+  protocol: http
+  ip: 185.222.30.155
+  port: 31623
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SG
+    city: Singapore
+- proxy: http://8.148.20.126:8443
+  protocol: http
+  ip: 8.148.20.126
+  port: 8443
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SG
+    city: Unknown
+- proxy: http://47.237.113.119:4145
+  protocol: http
+  ip: 47.237.113.119
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SG
+    city: Unknown
+- proxy: http://47.237.113.119:9000
+  protocol: http
+  ip: 47.237.113.119
+  port: 9000
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SG
+    city: Unknown
+- proxy: http://158.178.245.95:3128
+  protocol: http
+  ip: 158.178.245.95
+  port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SG
+    city: Unknown
+- proxy: http://47.237.113.119:89
+  protocol: http
+  ip: 47.237.113.119
+  port: 89
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SG
+    city: Unknown
+- proxy: http://168.138.180.28:8118
+  protocol: http
+  ip: 168.138.180.28
+  port: 8118
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SG
+    city: Unknown
+- proxy: http://47.237.207.66:8443
+  protocol: http
+  ip: 47.237.207.66
+  port: 8443
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SG
+    city: Unknown
+- proxy: http://43.156.237.221:80
+  protocol: http
+  ip: 43.156.237.221
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SG
+    city: Singapore
 - proxy: http://43.99.60.244:8089
   protocol: http
   ip: 43.99.60.244
@@ -1968,90 +2008,50 @@
   geolocation:
     country: SG
     city: Unknown
-- proxy: http://165.22.99.36:8002
+- proxy: http://165.22.99.36:8007
   protocol: http
   ip: 165.22.99.36
-  port: 8002
+  port: 8007
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: SG
     city: Singapore
-- proxy: http://8.213.134.213:5060
+- proxy: http://43.167.240.38:8118
   protocol: http
-  ip: 8.213.134.213
-  port: 5060
+  ip: 43.167.240.38
+  port: 8118
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: SG
     city: Unknown
-- proxy: http://8.213.134.213:20
+- proxy: http://13.215.184.250:32485
   protocol: http
-  ip: 8.213.134.213
-  port: 20
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: SG
-    city: Unknown
-- proxy: http://8.213.156.191:5060
-  protocol: http
-  ip: 8.213.156.191
-  port: 5060
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: SG
-    city: Unknown
-- proxy: http://43.167.153.37:9090
-  protocol: http
-  ip: 43.167.153.37
-  port: 9090
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: SG
-    city: Unknown
-- proxy: http://43.167.165.123:10808
-  protocol: http
-  ip: 43.167.165.123
-  port: 10808
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: SG
-    city: Unknown
-- proxy: http://128.199.202.122:8080
-  protocol: http
-  ip: 128.199.202.122
-  port: 8080
+  ip: 13.215.184.250
+  port: 32485
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: SG
     city: Singapore
-- proxy: http://143.42.66.91:80
+- proxy: http://150.109.12.63:8999
   protocol: http
-  ip: 143.42.66.91
-  port: 80
+  ip: 150.109.12.63
+  port: 8999
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: SG
     city: Singapore
-- proxy: http://165.154.236.174:80
+- proxy: http://47.237.2.245:31281
   protocol: http
-  ip: 165.154.236.174
-  port: 80
+  ip: 47.237.2.245
+  port: 31281
   https: false
   anonymity: transparent
   score: 1
@@ -2068,89 +2068,39 @@
   geolocation:
     country: SG
     city: Singapore
-- proxy: http://94.100.26.202:80
+- proxy: http://47.129.130.0:29088
   protocol: http
-  ip: 94.100.26.202
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: SG
-    city: Unknown
-- proxy: http://138.2.79.142:3128
-  protocol: http
-  ip: 138.2.79.142
-  port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: SG
-    city: Unknown
-- proxy: http://150.109.12.63:8999
-  protocol: http
-  ip: 150.109.12.63
-  port: 8999
+  ip: 47.129.130.0
+  port: 29088
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: SG
     city: Singapore
-- proxy: http://34.87.103.220:80
+- proxy: http://165.22.99.36:8013
   protocol: http
-  ip: 34.87.103.220
-  port: 80
+  ip: 165.22.99.36
+  port: 8013
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: SG
     city: Singapore
-- proxy: http://20.44.206.138:80
+- proxy: http://43.160.228.78:8081
   protocol: http
-  ip: 20.44.206.138
-  port: 80
+  ip: 43.160.228.78
+  port: 8081
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: SG
     city: Singapore
-- proxy: http://138.2.68.129:3128
+- proxy: http://47.245.99.1:1080
   protocol: http
-  ip: 138.2.68.129
-  port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: SG
-    city: Unknown
-- proxy: http://165.154.236.214:80
-  protocol: http
-  ip: 165.154.236.214
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: SG
-    city: Unknown
-- proxy: http://8.213.128.6:7657
-  protocol: http
-  ip: 8.213.128.6
-  port: 7657
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: SG
-    city: Unknown
-- proxy: http://43.108.34.208:1080
-  protocol: http
-  ip: 43.108.34.208
+  ip: 47.245.99.1
   port: 1080
   https: false
   anonymity: transparent
@@ -2158,40 +2108,20 @@
   geolocation:
     country: SG
     city: Unknown
-- proxy: http://43.160.245.155:8080
+- proxy: http://43.159.62.17:40001
   protocol: http
-  ip: 43.160.245.155
-  port: 8080
+  ip: 43.159.62.17
+  port: 40001
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: SG
     city: Singapore
-- proxy: http://128.199.247.154:3128
+- proxy: http://154.18.220.190:5678
   protocol: http
-  ip: 128.199.247.154
-  port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: SG
-    city: Singapore
-- proxy: http://185.222.30.155:31623
-  protocol: http
-  ip: 185.222.30.155
-  port: 31623
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: SG
-    city: Singapore
-- proxy: http://47.237.2.245:9098
-  protocol: http
-  ip: 47.237.2.245
-  port: 9098
+  ip: 154.18.220.190
+  port: 5678
   https: false
   anonymity: transparent
   score: 1
@@ -2208,19 +2138,149 @@
   geolocation:
     country: SG
     city: Unknown
-- proxy: http://139.59.232.241:9200
+- proxy: http://165.154.236.214:80
   protocol: http
-  ip: 139.59.232.241
-  port: 9200
+  ip: 165.154.236.214
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SG
+    city: Unknown
+- proxy: http://165.22.99.36:8017
+  protocol: http
+  ip: 165.22.99.36
+  port: 8017
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: SG
     city: Singapore
-- proxy: http://51.79.207.21:8080
+- proxy: http://165.154.236.174:80
   protocol: http
-  ip: 51.79.207.21
+  ip: 165.154.236.174
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SG
+    city: Unknown
+- proxy: http://68.183.185.51:8118
+  protocol: http
+  ip: 68.183.185.51
+  port: 8118
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SG
+    city: Singapore
+- proxy: http://94.100.26.202:80
+  protocol: http
+  ip: 94.100.26.202
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SG
+    city: Unknown
+- proxy: http://20.44.206.138:80
+  protocol: http
+  ip: 20.44.206.138
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SG
+    city: Singapore
+- proxy: http://34.87.103.220:80
+  protocol: http
+  ip: 34.87.103.220
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SG
+    city: Singapore
+- proxy: http://188.166.198.82:3128
+  protocol: http
+  ip: 188.166.198.82
+  port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SG
+    city: Singapore
+- proxy: http://143.42.66.91:80
+  protocol: http
+  ip: 143.42.66.91
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SG
+    city: Singapore
+- proxy: http://167.71.204.247:9050
+  protocol: http
+  ip: 167.71.204.247
+  port: 9050
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SG
+    city: Singapore
+- proxy: http://43.165.133.188:9050
+  protocol: http
+  ip: 43.165.133.188
+  port: 9050
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SG
+    city: Unknown
+- proxy: http://138.2.68.129:3128
+  protocol: http
+  ip: 138.2.68.129
+  port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SG
+    city: Unknown
+- proxy: http://138.2.79.142:3128
+  protocol: http
+  ip: 138.2.79.142
+  port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SG
+    city: Unknown
+- proxy: http://124.243.150.41:3128
+  protocol: http
+  ip: 124.243.150.41
+  port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SG
+    city: Unknown
+- proxy: http://128.199.202.122:8080
+  protocol: http
+  ip: 128.199.202.122
   port: 8080
   https: false
   anonymity: transparent
@@ -2228,29 +2288,49 @@
   geolocation:
     country: SG
     city: Singapore
-- proxy: http://8.213.134.213:81
+- proxy: http://188.166.197.213:3128
   protocol: http
-  ip: 8.213.134.213
-  port: 81
+  ip: 188.166.197.213
+  port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SG
+    city: Singapore
+- proxy: http://47.236.86.147:443
+  protocol: http
+  ip: 47.236.86.147
+  port: 443
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: SG
     city: Unknown
-- proxy: http://47.237.2.245:119
+- proxy: http://188.166.224.40:3129
   protocol: http
-  ip: 47.237.2.245
-  port: 119
+  ip: 188.166.224.40
+  port: 3129
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: SG
-    city: Unknown
+    city: Singapore
 - proxy: http://8.213.151.128:3129
   protocol: http
   ip: 8.213.151.128
+  port: 3129
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SG
+    city: Unknown
+- proxy: http://165.154.236.164:3129
+  protocol: http
+  ip: 165.154.236.164
   port: 3129
   https: false
   anonymity: transparent
