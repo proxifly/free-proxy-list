@@ -1,3 +1,13 @@
+- proxy: socks4://81.18.90.43:4153
+  protocol: socks4
+  ip: 81.18.90.43
+  port: 4153
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RO
+    city: Ploieşti
 - proxy: https://193.176.84.34:9002
   protocol: https
   ip: 193.176.84.34
@@ -11,6 +21,16 @@
 - proxy: https://193.176.84.20:9002
   protocol: https
   ip: 193.176.84.20
+  port: 9002
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RO
+    city: Bucharest
+- proxy: https://193.176.84.36:9002
+  protocol: https
+  ip: 193.176.84.36
   port: 9002
   https: true
   anonymity: transparent
@@ -78,6 +98,16 @@
   geolocation:
     country: RO
     city: Bucharest
+- proxy: https://193.176.84.37:9002
+  protocol: https
+  ip: 193.176.84.37
+  port: 9002
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RO
+    city: Bucharest
 - proxy: https://193.176.84.19:9002
   protocol: https
   ip: 193.176.84.19
@@ -128,6 +158,16 @@
   geolocation:
     country: RO
     city: Bucharest
+- proxy: https://193.176.84.30:9002
+  protocol: https
+  ip: 193.176.84.30
+  port: 9002
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RO
+    city: Bucharest
 - proxy: https://193.176.84.32:9002
   protocol: https
   ip: 193.176.84.32
@@ -141,6 +181,16 @@
 - proxy: https://193.176.84.21:9002
   protocol: https
   ip: 193.176.84.21
+  port: 9002
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RO
+    city: Bucharest
+- proxy: https://193.176.84.35:9002
+  protocol: https
+  ip: 193.176.84.35
   port: 9002
   https: true
   anonymity: transparent
@@ -378,16 +428,6 @@
   geolocation:
     country: RO
     city: Bucharest
-- proxy: http://91.132.224.113:6789
-  protocol: http
-  ip: 91.132.224.113
-  port: 6789
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RO
-    city: Unknown
 - proxy: http://45.12.30.44:80
   protocol: http
   ip: 45.12.30.44
@@ -578,6 +618,46 @@
   geolocation:
     country: RO
     city: Unknown
+- proxy: http://45.80.151.33:3128
+  protocol: http
+  ip: 45.80.151.33
+  port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RO
+    city: Unknown
+- proxy: socks4://81.12.157.98:5678
+  protocol: socks4
+  ip: 81.12.157.98
+  port: 5678
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RO
+    city: Făgăraș
+- proxy: socks5://81.196.198.208:1080
+  protocol: socks5
+  ip: 81.196.198.208
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RO
+    city: Galati
+- proxy: http://92.86.207.198:8080
+  protocol: http
+  ip: 92.86.207.198
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RO
+    city: Giroc
 - proxy: socks5://185.100.85.64:1080
   protocol: socks5
   ip: 185.100.85.64
@@ -598,16 +678,6 @@
   geolocation:
     country: RO
     city: Năvodari
-- proxy: socks5://81.196.198.208:1080
-  protocol: socks5
-  ip: 81.196.198.208
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RO
-    city: Galati
 - proxy: socks5://81.196.115.184:1080
   protocol: socks5
   ip: 81.196.115.184
@@ -888,36 +958,16 @@
   geolocation:
     country: RO
     city: Hârlău
-- proxy: http://45.80.151.33:3128
+- proxy: http://188.211.30.65:8787
   protocol: http
-  ip: 45.80.151.33
-  port: 3128
+  ip: 188.211.30.65
+  port: 8787
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: RO
-    city: Unknown
-- proxy: http://92.86.207.198:8080
-  protocol: http
-  ip: 92.86.207.198
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RO
-    city: Giroc
-- proxy: http://86.125.19.21:8080
-  protocol: http
-  ip: 86.125.19.21
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RO
-    city: Craiova
+    city: Românești
 - proxy: http://93.115.175.190:3128
   protocol: http
   ip: 93.115.175.190
@@ -978,3 +1028,23 @@
   geolocation:
     country: RO
     city: Cerneți
+- proxy: http://91.132.224.113:6789
+  protocol: http
+  ip: 91.132.224.113
+  port: 6789
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RO
+    city: Unknown
+- proxy: http://45.80.151.33:3129
+  protocol: http
+  ip: 45.80.151.33
+  port: 3129
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RO
+    city: Unknown
