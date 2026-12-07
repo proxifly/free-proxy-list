@@ -1,13 +1,13 @@
-- proxy: socks4://160.226.220.30:1080
-  protocol: socks4
-  ip: 160.226.220.30
-  port: 1080
+- proxy: socks5://168.253.92.93:10808
+  protocol: socks5
+  ip: 168.253.92.93
+  port: 10808
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: ZA
-    city: Bloemfontein
+    city: Middelburg
 - proxy: socks4://102.215.245.6:4153
   protocol: socks4
   ip: 102.215.245.6
@@ -28,6 +28,16 @@
   geolocation:
     country: ZA
     city: Johannesburg
+- proxy: socks4://105.30.248.241:1080
+  protocol: socks4
+  ip: 105.30.248.241
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ZA
+    city: Durban
 - proxy: https://129.151.160.199:443
   protocol: https
   ip: 129.151.160.199
@@ -38,6 +48,16 @@
   geolocation:
     country: ZA
     city: Johannesburg
+- proxy: https://196.21.61.67:443
+  protocol: https
+  ip: 196.21.61.67
+  port: 443
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ZA
+    city: Durban
 - proxy: https://196.21.109.82:443
   protocol: https
   ip: 196.21.109.82
@@ -58,6 +78,26 @@
   geolocation:
     country: ZA
     city: Nelspruit
+- proxy: https://108.181.120.26:443
+  protocol: https
+  ip: 108.181.120.26
+  port: 443
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ZA
+    city: Johannesburg
+- proxy: https://108.181.120.26:9443
+  protocol: https
+  ip: 108.181.120.26
+  port: 9443
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ZA
+    city: Johannesburg
 - proxy: https://45.220.173.35:443
   protocol: https
   ip: 45.220.173.35
@@ -78,36 +118,16 @@
   geolocation:
     country: ZA
     city: Cape Town
-- proxy: https://13.245.183.150:21040
+- proxy: https://13.245.161.189:29493
   protocol: https
-  ip: 13.245.183.150
-  port: 21040
+  ip: 13.245.161.189
+  port: 29493
   https: true
   anonymity: transparent
   score: 1
   geolocation:
     country: ZA
     city: Cape Town
-- proxy: http://196.251.222.234:8080
-  protocol: http
-  ip: 196.251.222.234
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ZA
-    city: Brits
-- proxy: http://196.251.210.99:8081
-  protocol: http
-  ip: 196.251.210.99
-  port: 8081
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ZA
-    city: North West
 - proxy: http://206.238.236.92:80
   protocol: http
   ip: 206.238.236.92
@@ -128,6 +148,36 @@
   geolocation:
     country: ZA
     city: Midrand
+- proxy: http://196.223.129.21:80
+  protocol: http
+  ip: 196.223.129.21
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ZA
+    city: Cape Town
+- proxy: http://20.33.10.79:9400
+  protocol: http
+  ip: 20.33.10.79
+  port: 9400
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ZA
+    city: Johannesburg
+- proxy: http://20.33.10.79:80
+  protocol: http
+  ip: 20.33.10.79
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ZA
+    city: Johannesburg
 - proxy: http://20.33.10.79:9443
   protocol: http
   ip: 20.33.10.79
@@ -138,36 +188,16 @@
   geolocation:
     country: ZA
     city: Johannesburg
-- proxy: http://102.165.120.111:3128
+- proxy: http://196.251.195.253:8081
   protocol: http
-  ip: 102.165.120.111
-  port: 3128
+  ip: 196.251.195.253
+  port: 8081
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: ZA
-    city: Hermanus
-- proxy: http://20.33.10.79:9480
-  protocol: http
-  ip: 20.33.10.79
-  port: 9480
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ZA
-    city: Johannesburg
-- proxy: http://20.33.10.132:443
-  protocol: http
-  ip: 20.33.10.132
-  port: 443
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ZA
-    city: Johannesburg
+    city: Brits
 - proxy: http://156.155.50.93:8080
   protocol: http
   ip: 156.155.50.93
@@ -178,46 +208,26 @@
   geolocation:
     country: ZA
     city: Johannesburg
-- proxy: http://105.22.37.218:8080
+- proxy: http://217.29.208.206:9999
   protocol: http
-  ip: 105.22.37.218
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ZA
-    city: Johannesburg
-- proxy: http://102.222.240.10:9999
-  protocol: http
-  ip: 102.222.240.10
+  ip: 217.29.208.206
   port: 9999
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: ZA
-    city: Plettenberg Bay
-- proxy: http://105.27.130.22:9812
+    city: Potchefstroom
+- proxy: http://20.33.10.132:443
   protocol: http
-  ip: 105.27.130.22
-  port: 9812
+  ip: 20.33.10.132
+  port: 443
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: ZA
-    city: Port Elizabeth
-- proxy: http://41.222.159.15:8081
-  protocol: http
-  ip: 41.222.159.15
-  port: 8081
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ZA
-    city: Brits
+    city: Johannesburg
 - proxy: socks5://102.220.53.153:1080
   protocol: socks5
   ip: 102.220.53.153
@@ -258,16 +268,6 @@
   geolocation:
     country: ZA
     city: Cape Town
-- proxy: socks5://168.253.92.93:10808
-  protocol: socks5
-  ip: 168.253.92.93
-  port: 10808
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ZA
-    city: Middelburg
 - proxy: socks5://154.126.213.152:1080
   protocol: socks5
   ip: 154.126.213.152
@@ -298,126 +298,6 @@
   geolocation:
     country: ZA
     city: Johannesburg
-- proxy: http://20.33.10.79:9400
-  protocol: http
-  ip: 20.33.10.79
-  port: 9400
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ZA
-    city: Johannesburg
-- proxy: http://196.223.129.21:80
-  protocol: http
-  ip: 196.223.129.21
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ZA
-    city: Cape Town
-- proxy: http://196.25.34.194:8080
-  protocol: http
-  ip: 196.25.34.194
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ZA
-    city: Port Elizabeth
-- proxy: http://41.180.70.2:8080
-  protocol: http
-  ip: 41.180.70.2
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ZA
-    city: Johannesburg
-- proxy: http://196.251.221.38:8080
-  protocol: http
-  ip: 196.251.221.38
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ZA
-    city: Brits
-- proxy: http://102.222.51.105:8080
-  protocol: http
-  ip: 102.222.51.105
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ZA
-    city: Unknown
-- proxy: http://102.217.139.31:8180
-  protocol: http
-  ip: 102.217.139.31
-  port: 8180
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ZA
-    city: Cape Town
-- proxy: http://196.251.193.252:8083
-  protocol: http
-  ip: 196.251.193.252
-  port: 8083
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ZA
-    city: Brits
-- proxy: http://154.117.154.194:8080
-  protocol: http
-  ip: 154.117.154.194
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ZA
-    city: Havenside
-- proxy: http://196.15.149.177:8080
-  protocol: http
-  ip: 196.15.149.177
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ZA
-    city: Knysna
-- proxy: http://196.6.115.165:8080
-  protocol: http
-  ip: 196.6.115.165
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ZA
-    city: Phalaborwa
-- proxy: http://102.23.234.93:8080
-  protocol: http
-  ip: 102.23.234.93
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ZA
-    city: Potchefstroom
 - proxy: http://196.251.222.222:8080
   protocol: http
   ip: 196.251.222.222
@@ -428,6 +308,126 @@
   geolocation:
     country: ZA
     city: Brits
+- proxy: http://105.22.37.218:8080
+  protocol: http
+  ip: 105.22.37.218
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ZA
+    city: Johannesburg
+- proxy: http://196.251.210.99:8081
+  protocol: http
+  ip: 196.251.210.99
+  port: 8081
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ZA
+    city: North West
+- proxy: http://102.23.234.93:8080
+  protocol: http
+  ip: 102.23.234.93
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ZA
+    city: Potchefstroom
+- proxy: http://196.216.132.35:8080
+  protocol: http
+  ip: 196.216.132.35
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ZA
+    city: Jan Kempdorp
+- proxy: http://102.135.142.234:12354
+  protocol: http
+  ip: 102.135.142.234
+  port: 12354
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ZA
+    city: Pretoria
+- proxy: http://41.78.184.38:8080
+  protocol: http
+  ip: 41.78.184.38
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ZA
+    city: Krugersdorp
+- proxy: http://102.222.51.105:8080
+  protocol: http
+  ip: 102.222.51.105
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ZA
+    city: Unknown
+- proxy: http://196.251.221.38:8080
+  protocol: http
+  ip: 196.251.221.38
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ZA
+    city: Brits
+- proxy: http://213.172.130.3:9999
+  protocol: http
+  ip: 213.172.130.3
+  port: 9999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ZA
+    city: Worcester
+- proxy: http://196.251.213.192:8081
+  protocol: http
+  ip: 196.251.213.192
+  port: 8081
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ZA
+    city: Brits
+- proxy: http://102.69.196.5:8080
+  protocol: http
+  ip: 102.69.196.5
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ZA
+    city: Kempton Park
+- proxy: http://217.29.209.22:8865
+  protocol: http
+  ip: 217.29.209.22
+  port: 8865
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ZA
+    city: Potchefstroom
 - proxy: http://13.245.183.150:8182
   protocol: http
   ip: 13.245.183.150
@@ -438,39 +438,9 @@
   geolocation:
     country: ZA
     city: Cape Town
-- proxy: http://41.216.190.241:8043
+- proxy: http://105.214.29.122:5678
   protocol: http
-  ip: 41.216.190.241
-  port: 8043
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ZA
-    city: Unknown
-- proxy: http://13.245.161.189:5712
-  protocol: http
-  ip: 13.245.161.189
-  port: 5712
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ZA
-    city: Cape Town
-- proxy: http://105.27.180.194:1080
-  protocol: http
-  ip: 105.27.180.194
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ZA
-    city: Johannesburg
-- proxy: http://105.214.111.172:5678
-  protocol: http
-  ip: 105.214.111.172
+  ip: 105.214.29.122
   port: 5678
   https: false
   anonymity: transparent
@@ -478,26 +448,16 @@
   geolocation:
     country: ZA
     city: Johannesburg
-- proxy: http://169.159.128.73:1080
+- proxy: http://102.215.245.6:4153
   protocol: http
-  ip: 169.159.128.73
-  port: 1080
+  ip: 102.215.245.6
+  port: 4153
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: ZA
-    city: Pretoria
-- proxy: http://102.36.127.249:1080
-  protocol: http
-  ip: 102.36.127.249
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ZA
-    city: Nelspruit
+    city: Benoni
 - proxy: http://196.47.63.65:8080
   protocol: http
   ip: 196.47.63.65
@@ -508,13 +468,53 @@
   geolocation:
     country: ZA
     city: Unknown
-- proxy: http://196.251.221.30:8080
+- proxy: http://168.253.92.93:10808
   protocol: http
-  ip: 196.251.221.30
+  ip: 168.253.92.93
+  port: 10808
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ZA
+    city: Middelburg
+- proxy: http://102.165.120.111:3129
+  protocol: http
+  ip: 102.165.120.111
+  port: 3129
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ZA
+    city: Hermanus
+- proxy: http://160.226.165.228:8080
+  protocol: http
+  ip: 160.226.165.228
   port: 8080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: ZA
-    city: Brits
+    city: Tzaneen
+- proxy: http://105.27.130.22:9812
+  protocol: http
+  ip: 105.27.130.22
+  port: 9812
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ZA
+    city: Port Elizabeth
+- proxy: http://102.222.240.10:9999
+  protocol: http
+  ip: 102.222.240.10
+  port: 9999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ZA
+    city: Plettenberg Bay
