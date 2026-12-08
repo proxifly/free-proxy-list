@@ -1,13 +1,23 @@
-- proxy: http://45.133.107.10:81
-  protocol: http
-  ip: 45.133.107.10
-  port: 81
+- proxy: socks4://185.215.54.66:3629
+  protocol: socks4
+  ip: 185.215.54.66
+  port: 3629
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: AM
-    city: Unknown
+    city: Yerevan
+- proxy: socks4://212.34.230.101:4153
+  protocol: socks4
+  ip: 212.34.230.101
+  port: 4153
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: AM
+    city: Yerevan
 - proxy: http://185.162.228.44:80
   protocol: http
   ip: 185.162.228.44
@@ -218,9 +228,19 @@
   geolocation:
     country: AM
     city: Unknown
-- proxy: http://45.133.107.128:81
+- proxy: http://130.193.123.34:5678
   protocol: http
-  ip: 45.133.107.128
+  ip: 130.193.123.34
+  port: 5678
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: AM
+    city: Yerevan
+- proxy: http://91.204.190.140:81
+  protocol: http
+  ip: 91.204.190.140
   port: 81
   https: false
   anonymity: transparent
@@ -228,36 +248,6 @@
   geolocation:
     country: AM
     city: Unknown
-- proxy: http://185.215.53.193:3629
-  protocol: http
-  ip: 185.215.53.193
-  port: 3629
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: AM
-    city: Unknown
-- proxy: http://185.215.53.129:3629
-  protocol: http
-  ip: 185.215.53.129
-  port: 3629
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: AM
-    city: Unknown
-- proxy: http://212.34.230.101:4153
-  protocol: http
-  ip: 212.34.230.101
-  port: 4153
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: AM
-    city: Yerevan
 - proxy: http://195.250.92.58:8080
   protocol: http
   ip: 195.250.92.58
