@@ -1,53 +1,3 @@
-- proxy: socks5://195.13.182.211:8080
-  protocol: socks5
-  ip: 195.13.182.211
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: LV
-    city: Riga
-- proxy: socks4://159.148.146.65:5678
-  protocol: socks4
-  ip: 159.148.146.65
-  port: 5678
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: LV
-    city: Unknown
-- proxy: socks4://31.170.19.5:4153
-  protocol: socks4
-  ip: 31.170.19.5
-  port: 4153
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: LV
-    city: Saldus
-- proxy: socks4://31.170.19.4:4153
-  protocol: socks4
-  ip: 31.170.19.4
-  port: 4153
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: LV
-    city: Saldus
-- proxy: socks4://31.170.18.1:4153
-  protocol: socks4
-  ip: 31.170.18.1
-  port: 4153
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: LV
-    city: Saldus
 - proxy: https://89.111.30.89:443
   protocol: https
   ip: 89.111.30.89
@@ -278,6 +228,16 @@
   geolocation:
     country: LV
     city: Unknown
+- proxy: socks5://195.13.182.211:8080
+  protocol: socks5
+  ip: 195.13.182.211
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: LV
+    city: Riga
 - proxy: socks5://195.13.182.210:8080
   protocol: socks5
   ip: 195.13.182.210
@@ -398,20 +358,30 @@
   geolocation:
     country: LV
     city: Unknown
-- proxy: http://213.21.254.26:1081
+- proxy: http://31.170.17.141:4153
   protocol: http
-  ip: 213.21.254.26
-  port: 1081
+  ip: 31.170.17.141
+  port: 4153
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: LV
+    city: Kuldīga
+- proxy: http://195.123.212.87:3056
+  protocol: http
+  ip: 195.123.212.87
+  port: 3056
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: LV
     city: Riga
-- proxy: http://85.31.96.14:9150
+- proxy: http://195.13.169.219:4153
   protocol: http
-  ip: 85.31.96.14
-  port: 9150
+  ip: 195.13.169.219
+  port: 4153
   https: false
   anonymity: transparent
   score: 1
