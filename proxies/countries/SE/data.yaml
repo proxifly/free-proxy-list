@@ -1,13 +1,3 @@
-- proxy: socks4://81.228.44.187:65530
-  protocol: socks4
-  ip: 81.228.44.187
-  port: 65530
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: SE
-    city: Kinna
 - proxy: https://84.235.228.156:443
   protocol: https
   ip: 84.235.228.156
@@ -38,20 +28,20 @@
   geolocation:
     country: SE
     city: Unknown
-- proxy: http://194.14.207.87:80
+- proxy: http://84.8.248.36:8686
   protocol: http
-  ip: 194.14.207.87
-  port: 80
+  ip: 84.8.248.36
+  port: 8686
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: SE
-    city: Falun
-- proxy: http://194.14.207.87:8001
+    city: Unknown
+- proxy: http://194.14.207.87:80
   protocol: http
   ip: 194.14.207.87
-  port: 8001
+  port: 80
   https: false
   anonymity: transparent
   score: 1
@@ -508,9 +498,19 @@
   geolocation:
     country: SE
     city: Limhamn
-- proxy: http://193.181.35.138:8118
+- proxy: http://194.14.207.87:8001
   protocol: http
-  ip: 193.181.35.138
+  ip: 194.14.207.87
+  port: 8001
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SE
+    city: Falun
+- proxy: http://217.64.149.146:8118
+  protocol: http
+  ip: 217.64.149.146
   port: 8118
   https: false
   anonymity: transparent
@@ -528,43 +528,3 @@
   geolocation:
     country: SE
     city: Åkersberga
-- proxy: http://80.225.224.2:10808
-  protocol: http
-  ip: 80.225.224.2
-  port: 10808
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: SE
-    city: Unknown
-- proxy: http://84.8.248.36:3128
-  protocol: http
-  ip: 84.8.248.36
-  port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: SE
-    city: Unknown
-- proxy: http://217.64.149.146:8118
-  protocol: http
-  ip: 217.64.149.146
-  port: 8118
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: SE
-    city: Stockholm
-- proxy: http://84.8.248.36:8686
-  protocol: http
-  ip: 84.8.248.36
-  port: 8686
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: SE
-    city: Unknown

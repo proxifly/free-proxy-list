@@ -8,6 +8,16 @@
   geolocation:
     country: IL
     city: Ramat Gan
+- proxy: http://147.236.181.86:50009
+  protocol: http
+  ip: 147.236.181.86
+  port: 50009
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: IL
+    city: '''Ezer'
 - proxy: socks5://80.65.211.149:8888
   protocol: socks5
   ip: 80.65.211.149
@@ -128,26 +138,16 @@
   geolocation:
     country: IL
     city: Jerusalem
-- proxy: http://2.54.100.184:8080
+- proxy: http://51.17.99.135:10808
   protocol: http
-  ip: 2.54.100.184
-  port: 8080
+  ip: 51.17.99.135
+  port: 10808
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: IL
-    city: Unknown
-- proxy: http://193.202.11.126:20000
-  protocol: http
-  ip: 193.202.11.126
-  port: 20000
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: IL
-    city: Unknown
+    city: Tel Aviv
 - proxy: http://51.17.99.116:51247
   protocol: http
   ip: 51.17.99.116
@@ -168,13 +168,3 @@
   geolocation:
     country: IL
     city: Unknown
-- proxy: http://51.17.99.135:10808
-  protocol: http
-  ip: 51.17.99.135
-  port: 10808
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: IL
-    city: Tel Aviv
