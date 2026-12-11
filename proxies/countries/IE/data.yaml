@@ -1,3 +1,13 @@
+- proxy: socks5://176.61.36.121:1080
+  protocol: socks5
+  ip: 176.61.36.121
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: IE
+    city: Dublin
 - proxy: https://89.124.11.13:443
   protocol: https
   ip: 89.124.11.13
@@ -228,31 +238,21 @@
   geolocation:
     country: IE
     city: Dublin
-- proxy: https://108.131.152.118:8686
+- proxy: https://108.131.152.118:11040
   protocol: https
   ip: 108.131.152.118
-  port: 8686
+  port: 11040
   https: true
   anonymity: transparent
   score: 1
   geolocation:
     country: IE
     city: Dublin
-- proxy: https://52.214.92.206:55135
+- proxy: https://52.214.92.206:16856
   protocol: https
   ip: 52.214.92.206
-  port: 55135
+  port: 16856
   https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: IE
-    city: Dublin
-- proxy: socks5://176.61.36.121:1080
-  protocol: socks5
-  ip: 176.61.36.121
-  port: 1080
-  https: false
   anonymity: transparent
   score: 1
   geolocation:
@@ -398,26 +398,6 @@
   geolocation:
     country: IE
     city: Unknown
-- proxy: http://176.61.36.121:1080
-  protocol: http
-  ip: 176.61.36.121
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: IE
-    city: Dublin
-- proxy: http://78.17.60.250:1089
-  protocol: http
-  ip: 78.17.60.250
-  port: 1089
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: IE
-    city: Carlow
 - proxy: http://87.192.243.177:8080
   protocol: http
   ip: 87.192.243.177

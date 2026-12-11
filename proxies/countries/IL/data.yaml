@@ -8,30 +8,50 @@
   geolocation:
     country: IL
     city: Ramat Gan
-- proxy: https://51.16.4.39:54686
+- proxy: https://169.150.248.17:443
   protocol: https
-  ip: 51.16.4.39
-  port: 54686
+  ip: 169.150.248.17
+  port: 443
   https: true
   anonymity: transparent
   score: 1
   geolocation:
     country: IL
     city: Tel Aviv
-- proxy: https://51.16.4.39:1456
+- proxy: https://169.150.248.17:9443
   protocol: https
-  ip: 51.16.4.39
-  port: 1456
+  ip: 169.150.248.17
+  port: 9443
   https: true
   anonymity: transparent
   score: 1
   geolocation:
     country: IL
     city: Tel Aviv
-- proxy: https://51.16.4.39:32346
+- proxy: https://185.191.204.98:9443
   protocol: https
-  ip: 51.16.4.39
-  port: 32346
+  ip: 185.191.204.98
+  port: 9443
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: IL
+    city: Unknown
+- proxy: https://51.17.99.116:9480
+  protocol: https
+  ip: 51.17.99.116
+  port: 9480
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: IL
+    city: Tel Aviv
+- proxy: https://51.17.99.135:22783
+  protocol: https
+  ip: 51.17.99.135
+  port: 22783
   https: true
   anonymity: transparent
   score: 1
@@ -158,16 +178,6 @@
   geolocation:
     country: IL
     city: Jerusalem
-- proxy: http://147.236.181.86:50009
-  protocol: http
-  ip: 147.236.181.86
-  port: 50009
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: IL
-    city: '''Ezer'
 - proxy: http://51.17.99.116:51247
   protocol: http
   ip: 51.17.99.116
@@ -188,13 +198,23 @@
   geolocation:
     country: IL
     city: Unknown
-- proxy: http://51.17.99.135:10808
+- proxy: http://83.229.73.113:13554
   protocol: http
-  ip: 51.17.99.135
-  port: 10808
+  ip: 83.229.73.113
+  port: 13554
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: IL
-    city: Tel Aviv
+    city: Haifa
+- proxy: http://80.65.211.149:8888
+  protocol: http
+  ip: 80.65.211.149
+  port: 8888
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: IL
+    city: Unknown

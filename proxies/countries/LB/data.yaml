@@ -1,3 +1,13 @@
+- proxy: socks4://185.114.89.74:1080
+  protocol: socks4
+  ip: 185.114.89.74
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: LB
+    city: Unknown
 - proxy: https://141.105.83.68:443
   protocol: https
   ip: 141.105.83.68
@@ -108,10 +118,30 @@
   geolocation:
     country: LB
     city: Unknown
-- proxy: http://213.165.40.7:1080
+- proxy: http://85.112.65.130:8080
   protocol: http
-  ip: 213.165.40.7
-  port: 1080
+  ip: 85.112.65.130
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: LB
+    city: Unknown
+- proxy: http://213.165.43.9:3128
+  protocol: http
+  ip: 213.165.43.9
+  port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: LB
+    city: Unknown
+- proxy: http://185.82.98.18:8080
+  protocol: http
+  ip: 185.82.98.18
+  port: 8080
   https: false
   anonymity: transparent
   score: 1
