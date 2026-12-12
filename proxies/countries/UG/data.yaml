@@ -48,19 +48,9 @@
   geolocation:
     country: UG
     city: Kampala
-- proxy: https://154.72.198.149:443
-  protocol: https
-  ip: 154.72.198.149
-  port: 443
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: UG
-    city: Unknown
-- proxy: http://154.72.204.210:1080
-  protocol: http
-  ip: 154.72.204.210
+- proxy: socks4://154.72.195.174:1080
+  protocol: socks4
+  ip: 154.72.195.174
   port: 1080
   https: false
   anonymity: transparent
@@ -68,11 +58,11 @@
   geolocation:
     country: UG
     city: Kampala
-- proxy: http://196.0.113.10:31651
-  protocol: http
-  ip: 196.0.113.10
-  port: 31651
-  https: false
+- proxy: https://154.72.198.149:443
+  protocol: https
+  ip: 154.72.198.149
+  port: 443
+  https: true
   anonymity: transparent
   score: 1
   geolocation:
