@@ -48,26 +48,6 @@
   geolocation:
     country: CA
     city: Brampton
-- proxy: socks5://198.8.94.174:39078
-  protocol: socks5
-  ip: 198.8.94.174
-  port: 39078
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Toronto
-- proxy: socks5://68.71.249.153:48606
-  protocol: socks5
-  ip: 68.71.249.153
-  port: 48606
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Toronto
 - proxy: socks5://68.71.249.158:4145
   protocol: socks5
   ip: 68.71.249.158
@@ -88,26 +68,16 @@
   geolocation:
     country: CA
     city: Unknown
-- proxy: socks5://162.254.178.133:1080
+- proxy: socks5://68.233.127.229:1080
   protocol: socks5
-  ip: 162.254.178.133
+  ip: 68.233.127.229
   port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: CA
-    city: Dryden
-- proxy: socks5://129.222.108.201:1080
-  protocol: socks5
-  ip: 129.222.108.201
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Winnipeg
+    city: Montreal
 - proxy: socks5://129.222.104.118:1080
   protocol: socks5
   ip: 129.222.104.118
@@ -118,19 +88,9 @@
   geolocation:
     country: CA
     city: Winnipeg
-- proxy: socks5://129.222.104.140:1080
+- proxy: socks5://129.222.104.24:1080
   protocol: socks5
-  ip: 129.222.104.140
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Winnipeg
-- proxy: socks5://129.222.104.149:1080
-  protocol: socks5
-  ip: 129.222.104.149
+  ip: 129.222.104.24
   port: 1080
   https: false
   anonymity: transparent
@@ -168,16 +128,6 @@
   geolocation:
     country: CA
     city: Brampton
-- proxy: socks4://192.111.130.2:4145
-  protocol: socks4
-  ip: 192.111.130.2
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Brampton
 - proxy: socks4://198.8.94.170:4145
   protocol: socks4
   ip: 198.8.94.170
@@ -188,39 +138,9 @@
   geolocation:
     country: CA
     city: Toronto
-- proxy: socks4://192.111.129.150:4145
-  protocol: socks4
-  ip: 192.111.129.150
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Brampton
-- proxy: socks4://68.71.252.38:4145
-  protocol: socks4
-  ip: 68.71.252.38
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Toronto
 - proxy: socks4://68.71.242.118:4145
   protocol: socks4
   ip: 68.71.242.118
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Toronto
-- proxy: socks4://68.71.243.14:4145
-  protocol: socks4
-  ip: 68.71.243.14
   port: 4145
   https: false
   anonymity: transparent
@@ -248,29 +168,9 @@
   geolocation:
     country: CA
     city: Toronto
-- proxy: socks4://68.71.240.210:4145
-  protocol: socks4
-  ip: 68.71.240.210
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Toronto
 - proxy: socks4://68.71.241.33:4145
   protocol: socks4
   ip: 68.71.241.33
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Toronto
-- proxy: socks4://68.71.245.206:4145
-  protocol: socks4
-  ip: 68.71.245.206
   port: 4145
   https: false
   anonymity: transparent
@@ -298,16 +198,6 @@
   geolocation:
     country: CA
     city: Montreal
-- proxy: socks4://69.70.74.118:1337
-  protocol: socks4
-  ip: 69.70.74.118
-  port: 1337
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Boisbriand
 - proxy: socks4://50.67.100.178:8080
   protocol: socks4
   ip: 50.67.100.178
@@ -318,6 +208,26 @@
   geolocation:
     country: CA
     city: Vancouver
+- proxy: socks4://70.38.101.182:40000
+  protocol: socks4
+  ip: 70.38.101.182
+  port: 40000
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CA
+    city: Unknown
+- proxy: socks4://129.222.104.221:1080
+  protocol: socks4
+  ip: 129.222.104.221
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CA
+    city: Winnipeg
 - proxy: https://66.70.143.16:443
   protocol: https
   ip: 66.70.143.16
@@ -418,6 +328,16 @@
   geolocation:
     country: CA
     city: Unknown
+- proxy: https://206.223.183.16:9443
+  protocol: https
+  ip: 206.223.183.16
+  port: 9443
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CA
+    city: Toronto
 - proxy: https://206.223.183.13:9443
   protocol: https
   ip: 206.223.183.13
@@ -438,6 +358,16 @@
   geolocation:
     country: CA
     city: Toronto
+- proxy: https://206.223.183.16:443
+  protocol: https
+  ip: 206.223.183.16
+  port: 443
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CA
+    city: Toronto
 - proxy: https://208.66.248.70:443
   protocol: https
   ip: 208.66.248.70
@@ -448,16 +378,26 @@
   geolocation:
     country: CA
     city: Vancouver
-- proxy: https://69.161.222.48:8443
+- proxy: https://167.88.50.2:9443
   protocol: https
-  ip: 69.161.222.48
-  port: 8443
+  ip: 167.88.50.2
+  port: 9443
   https: true
   anonymity: transparent
   score: 1
   geolocation:
     country: CA
-    city: Hastings
+    city: Vancouver
+- proxy: https://15.223.187.219:8085
+  protocol: https
+  ip: 15.223.187.219
+  port: 8085
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CA
+    city: Montreal
 - proxy: https://155.138.145.11:443
   protocol: https
   ip: 155.138.145.11
@@ -478,16 +418,16 @@
   geolocation:
     country: CA
     city: Hastings
-- proxy: https://69.161.222.229:8443
+- proxy: https://149.57.28.6:9443
   protocol: https
-  ip: 69.161.222.229
-  port: 8443
+  ip: 149.57.28.6
+  port: 9443
   https: true
   anonymity: transparent
   score: 1
   geolocation:
     country: CA
-    city: Hastings
+    city: Toronto
 - proxy: https://3.97.6.83:443
   protocol: https
   ip: 3.97.6.83
@@ -498,39 +438,9 @@
   geolocation:
     country: CA
     city: Montreal
-- proxy: https://69.161.222.237:8443
+- proxy: https://69.161.222.59:8443
   protocol: https
-  ip: 69.161.222.237
-  port: 8443
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Hastings
-- proxy: https://69.161.222.42:8447
-  protocol: https
-  ip: 69.161.222.42
-  port: 8447
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Hastings
-- proxy: https://69.161.222.27:8443
-  protocol: https
-  ip: 69.161.222.27
-  port: 8443
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Hastings
-- proxy: https://69.161.223.129:8443
-  protocol: https
-  ip: 69.161.223.129
+  ip: 69.161.222.59
   port: 8443
   https: true
   anonymity: transparent
@@ -548,19 +458,9 @@
   geolocation:
     country: CA
     city: Toronto
-- proxy: https://69.161.222.92:8447
+- proxy: https://69.161.223.92:8443
   protocol: https
-  ip: 69.161.222.92
-  port: 8447
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Hastings
-- proxy: https://69.161.222.182:8443
-  protocol: https
-  ip: 69.161.222.182
+  ip: 69.161.223.92
   port: 8443
   https: true
   anonymity: transparent
@@ -568,119 +468,109 @@
   geolocation:
     country: CA
     city: Hastings
-- proxy: https://69.161.223.176:8443
-  protocol: https
-  ip: 69.161.223.176
-  port: 8443
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Hastings
-- proxy: https://69.161.223.251:8443
-  protocol: https
-  ip: 69.161.223.251
-  port: 8443
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Hastings
-- proxy: https://69.161.223.129:8447
-  protocol: https
-  ip: 69.161.223.129
-  port: 8447
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Hastings
-- proxy: https://149.50.222.51:9443
-  protocol: https
-  ip: 149.50.222.51
-  port: 9443
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Toronto
-- proxy: https://69.161.222.95:8443
-  protocol: https
-  ip: 69.161.222.95
-  port: 8443
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Hastings
-- proxy: https://15.223.187.219:10411
-  protocol: https
-  ip: 15.223.187.219
-  port: 10411
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Montreal
-- proxy: https://35.183.29.62:35918
+- proxy: https://35.183.29.62:55956
   protocol: https
   ip: 35.183.29.62
-  port: 35918
+  port: 55956
   https: true
   anonymity: transparent
   score: 1
   geolocation:
     country: CA
     city: Montreal
-- proxy: https://35.183.78.223:48029
+- proxy: https://69.161.222.188:8447
+  protocol: https
+  ip: 69.161.222.188
+  port: 8447
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CA
+    city: Hastings
+- proxy: https://35.183.78.223:10805
   protocol: https
   ip: 35.183.78.223
-  port: 48029
+  port: 10805
   https: true
   anonymity: transparent
   score: 1
   geolocation:
     country: CA
     city: Montreal
-- proxy: https://3.96.141.200:4226
+- proxy: https://35.183.78.223:4838
+  protocol: https
+  ip: 35.183.78.223
+  port: 4838
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CA
+    city: Montreal
+- proxy: https://35.183.78.223:27517
+  protocol: https
+  ip: 35.183.78.223
+  port: 27517
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CA
+    city: Montreal
+- proxy: https://3.96.141.200:44565
   protocol: https
   ip: 3.96.141.200
-  port: 4226
+  port: 44565
   https: true
   anonymity: transparent
   score: 1
   geolocation:
     country: CA
     city: Montreal
-- proxy: https://3.96.141.200:37101
+- proxy: https://3.96.141.200:37209
   protocol: https
   ip: 3.96.141.200
-  port: 37101
+  port: 37209
   https: true
   anonymity: transparent
   score: 1
   geolocation:
     country: CA
     city: Montreal
-- proxy: http://54.39.158.138:3128
-  protocol: http
-  ip: 54.39.158.138
-  port: 3128
+- proxy: socks4://192.111.129.150:4145
+  protocol: socks4
+  ip: 192.111.129.150
+  port: 4145
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: CA
-    city: Beauharnois
+    city: Brampton
 - proxy: socks4://68.71.249.158:4145
   protocol: socks4
   ip: 68.71.249.158
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CA
+    city: Toronto
+- proxy: socks4://68.71.240.210:4145
+  protocol: socks4
+  ip: 68.71.240.210
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CA
+    city: Toronto
+- proxy: socks4://68.71.243.14:4145
+  protocol: socks4
+  ip: 68.71.243.14
   port: 4145
   https: false
   anonymity: transparent
@@ -788,6 +678,16 @@
   geolocation:
     country: CA
     city: Brampton
+- proxy: socks4://68.71.245.206:4145
+  protocol: socks4
+  ip: 68.71.245.206
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CA
+    city: Toronto
 - proxy: http://23.227.39.115:80
   protocol: http
   ip: 23.227.39.115
@@ -818,6 +718,16 @@
   geolocation:
     country: CA
     city: Brampton
+- proxy: socks4://192.111.130.2:4145
+  protocol: socks4
+  ip: 192.111.130.2
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CA
+    city: Brampton
 - proxy: http://23.227.60.245:80
   protocol: http
   ip: 23.227.60.245
@@ -838,6 +748,16 @@
   geolocation:
     country: CA
     city: Ottawa
+- proxy: socks4://68.71.252.38:4145
+  protocol: socks4
+  ip: 68.71.252.38
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CA
+    city: Toronto
 - proxy: http://23.227.39.186:80
   protocol: http
   ip: 23.227.39.186
@@ -858,6 +778,136 @@
   geolocation:
     country: CA
     city: Toronto
+- proxy: socks5://68.71.241.33:4145
+  protocol: socks5
+  ip: 68.71.241.33
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CA
+    city: Toronto
+- proxy: http://184.70.113.34:3128
+  protocol: http
+  ip: 184.70.113.34
+  port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CA
+    city: Calgary
+- proxy: socks5://192.111.129.150:4145
+  protocol: socks5
+  ip: 192.111.129.150
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CA
+    city: Brampton
+- proxy: socks5://192.111.138.29:4145
+  protocol: socks5
+  ip: 192.111.138.29
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CA
+    city: Brampton
+- proxy: http://51.79.71.106:8080
+  protocol: http
+  ip: 51.79.71.106
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CA
+    city: Unknown
+- proxy: http://54.39.158.138:3128
+  protocol: http
+  ip: 54.39.158.138
+  port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CA
+    city: Beauharnois
+- proxy: socks5://129.222.104.149:1080
+  protocol: socks5
+  ip: 129.222.104.149
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CA
+    city: Winnipeg
+- proxy: socks5://192.111.139.165:4145
+  protocol: socks5
+  ip: 192.111.139.165
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CA
+    city: Brampton
+- proxy: socks5://198.8.94.174:39078
+  protocol: socks5
+  ip: 198.8.94.174
+  port: 39078
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CA
+    city: Toronto
+- proxy: socks5://68.71.249.153:48606
+  protocol: socks5
+  ip: 68.71.249.153
+  port: 48606
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CA
+    city: Toronto
+- proxy: socks5://162.254.178.133:1080
+  protocol: socks5
+  ip: 162.254.178.133
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CA
+    city: Dryden
+- proxy: socks5://129.222.108.201:1080
+  protocol: socks5
+  ip: 129.222.108.201
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CA
+    city: Winnipeg
+- proxy: socks5://129.222.104.140:1080
+  protocol: socks5
+  ip: 129.222.104.140
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CA
+    city: Winnipeg
 - proxy: socks5://192.111.130.2:4145
   protocol: socks5
   ip: 192.111.130.2
@@ -918,16 +968,6 @@
   geolocation:
     country: CA
     city: Montreal
-- proxy: socks5://129.222.104.24:1080
-  protocol: socks5
-  ip: 129.222.104.24
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Winnipeg
 - proxy: socks5://68.71.254.6:4145
   protocol: socks5
   ip: 68.71.254.6
@@ -958,16 +998,6 @@
   geolocation:
     country: CA
     city: Unknown
-- proxy: socks5://68.233.127.229:1080
-  protocol: socks5
-  ip: 68.233.127.229
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Montreal
 - proxy: socks5://129.222.104.80:1080
   protocol: socks5
   ip: 129.222.104.80
@@ -998,16 +1028,6 @@
   geolocation:
     country: CA
     city: Toronto
-- proxy: socks5://192.111.139.165:4145
-  protocol: socks5
-  ip: 192.111.139.165
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Brampton
 - proxy: socks5://198.8.94.170:4145
   protocol: socks5
   ip: 198.8.94.170
@@ -1048,26 +1068,6 @@
   geolocation:
     country: CA
     city: Toronto
-- proxy: socks5://192.111.138.29:4145
-  protocol: socks5
-  ip: 192.111.138.29
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Brampton
-- proxy: socks5://68.71.241.33:4145
-  protocol: socks5
-  ip: 68.71.241.33
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Toronto
 - proxy: socks5://68.71.243.14:4145
   protocol: socks5
   ip: 68.71.243.14
@@ -1078,16 +1078,6 @@
   geolocation:
     country: CA
     city: Toronto
-- proxy: socks5://192.111.129.150:4145
-  protocol: socks5
-  ip: 192.111.129.150
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Brampton
 - proxy: socks5://192.111.137.35:4145
   protocol: socks5
   ip: 192.111.137.35
@@ -1788,9 +1778,19 @@
   geolocation:
     country: CA
     city: Unknown
-- proxy: http://209.97.204.2:8080
+- proxy: http://34.130.92.118:443
   protocol: http
-  ip: 209.97.204.2
+  ip: 34.130.92.118
+  port: 443
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CA
+    city: Toronto
+- proxy: http://209.97.204.27:8080
+  protocol: http
+  ip: 209.97.204.27
   port: 8080
   https: false
   anonymity: transparent
@@ -1798,66 +1798,46 @@
   geolocation:
     country: CA
     city: Kelowna
-- proxy: http://165.225.208.23:12388
-  protocol: http
-  ip: 165.225.208.23
-  port: 12388
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Toronto
-- proxy: http://165.225.208.27:10053
-  protocol: http
-  ip: 165.225.208.27
-  port: 10053
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Toronto
-- proxy: http://165.225.208.26:10053
-  protocol: http
-  ip: 165.225.208.26
-  port: 10053
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Toronto
-- proxy: http://165.225.212.23:10911
-  protocol: http
-  ip: 165.225.212.23
-  port: 10911
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Montreal
-- proxy: http://3.96.141.200:53819
+- proxy: http://3.96.141.200:8087
   protocol: http
   ip: 3.96.141.200
-  port: 53819
+  port: 8087
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: CA
     city: Montreal
-- proxy: http://68.71.249.158:4145
+- proxy: http://172.105.107.223:3128
   protocol: http
-  ip: 68.71.249.158
-  port: 4145
+  ip: 172.105.107.223
+  port: 3128
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: CA
     city: Toronto
+- proxy: http://159.203.13.121:80
+  protocol: http
+  ip: 159.203.13.121
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CA
+    city: Toronto
+- proxy: http://167.114.172.208:1088
+  protocol: http
+  ip: 167.114.172.208
+  port: 1088
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CA
+    city: Montreal
 - proxy: http://192.111.130.2:4145
   protocol: http
   ip: 192.111.130.2
@@ -1868,86 +1848,6 @@
   geolocation:
     country: CA
     city: Brampton
-- proxy: http://159.203.61.169:3128
-  protocol: http
-  ip: 159.203.61.169
-  port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Toronto
-- proxy: http://50.67.100.178:8080
-  protocol: http
-  ip: 50.67.100.178
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Vancouver
-- proxy: http://70.38.101.182:40000
-  protocol: http
-  ip: 70.38.101.182
-  port: 40000
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Unknown
-- proxy: http://192.111.137.34:18765
-  protocol: http
-  ip: 192.111.137.34
-  port: 18765
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Brampton
-- proxy: http://192.111.139.162:4145
-  protocol: http
-  ip: 192.111.139.162
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Brampton
-- proxy: http://192.111.137.35:4145
-  protocol: http
-  ip: 192.111.137.35
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Brampton
-- proxy: http://68.71.242.118:4145
-  protocol: http
-  ip: 68.71.242.118
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Toronto
-- proxy: http://45.135.148.26:1080
-  protocol: http
-  ip: 45.135.148.26
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Montreal
 - proxy: http://24.156.198.241:8080
   protocol: http
   ip: 24.156.198.241
@@ -1958,6 +1858,46 @@
   geolocation:
     country: CA
     city: Belleville
+- proxy: http://15.235.50.91:1080
+  protocol: http
+  ip: 15.235.50.91
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CA
+    city: Terrebonne
+- proxy: http://51.222.30.140:3128
+  protocol: http
+  ip: 51.222.30.140
+  port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CA
+    city: Unknown
+- proxy: http://51.222.13.193:10084
+  protocol: http
+  ip: 51.222.13.193
+  port: 10084
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CA
+    city: Unknown
+- proxy: http://70.38.101.182:40000
+  protocol: http
+  ip: 70.38.101.182
+  port: 40000
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CA
+    city: Unknown
 - proxy: http://158.69.157.172:80
   protocol: http
   ip: 158.69.157.172
@@ -1968,9 +1908,19 @@
   geolocation:
     country: CA
     city: Montreal
-- proxy: http://129.222.104.24:1080
+- proxy: http://192.111.137.37:18762
   protocol: http
-  ip: 129.222.104.24
+  ip: 192.111.137.37
+  port: 18762
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CA
+    city: Brampton
+- proxy: http://129.222.104.149:1080
+  protocol: http
+  ip: 129.222.104.149
   port: 1080
   https: false
   anonymity: transparent
@@ -1978,39 +1928,69 @@
   geolocation:
     country: CA
     city: Winnipeg
-- proxy: http://68.71.241.33:4145
+- proxy: http://159.203.61.169:3128
   protocol: http
-  ip: 68.71.241.33
-  port: 4145
+  ip: 159.203.61.169
+  port: 3128
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: CA
     city: Toronto
-- proxy: http://155.138.132.50:80
+- proxy: http://213.199.48.89:80
   protocol: http
-  ip: 155.138.132.50
+  ip: 213.199.48.89
   port: 80
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: CA
-    city: Toronto
-- proxy: http://192.111.129.150:4145
+    city: Québec
+- proxy: http://192.111.129.145:16894
   protocol: http
-  ip: 192.111.129.150
-  port: 4145
+  ip: 192.111.129.145
+  port: 16894
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: CA
     city: Brampton
-- proxy: http://68.71.251.134:4145
+- proxy: http://129.222.104.151:1080
   protocol: http
-  ip: 68.71.251.134
+  ip: 129.222.104.151
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CA
+    city: Winnipeg
+- proxy: http://51.161.142.97:8080
+  protocol: http
+  ip: 51.161.142.97
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CA
+    city: Unknown
+- proxy: http://35.183.29.62:4851
+  protocol: http
+  ip: 35.183.29.62
+  port: 4851
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CA
+    city: Montreal
+- proxy: http://68.71.242.118:4145
+  protocol: http
+  ip: 68.71.242.118
   port: 4145
   https: false
   anonymity: transparent
@@ -2028,9 +2008,9 @@
   geolocation:
     country: CA
     city: Vancouver
-- proxy: http://159.203.13.121:80
+- proxy: http://155.138.132.50:80
   protocol: http
-  ip: 159.203.13.121
+  ip: 155.138.132.50
   port: 80
   https: false
   anonymity: transparent
@@ -2038,109 +2018,9 @@
   geolocation:
     country: CA
     city: Toronto
-- proxy: http://162.254.178.133:1080
+- proxy: http://209.97.204.2:8080
   protocol: http
-  ip: 162.254.178.133
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Dryden
-- proxy: http://68.71.254.6:4145
-  protocol: http
-  ip: 68.71.254.6
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Toronto
-- proxy: http://159.203.61.169:1080
-  protocol: http
-  ip: 159.203.61.169
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Toronto
-- proxy: http://138.124.51.151:1080
-  protocol: http
-  ip: 138.124.51.151
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Ottawa
-- proxy: http://172.105.107.223:3128
-  protocol: http
-  ip: 172.105.107.223
-  port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Toronto
-- proxy: http://198.8.84.3:4145
-  protocol: http
-  ip: 198.8.84.3
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Unknown
-- proxy: http://129.222.104.125:1080
-  protocol: http
-  ip: 129.222.104.125
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Winnipeg
-- proxy: http://68.71.252.38:4145
-  protocol: http
-  ip: 68.71.252.38
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Toronto
-- proxy: http://129.222.104.80:1080
-  protocol: http
-  ip: 129.222.104.80
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Winnipeg
-- proxy: http://54.39.158.138:3129
-  protocol: http
-  ip: 54.39.158.138
-  port: 3129
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Beauharnois
-- proxy: http://209.97.204.27:8080
-  protocol: http
-  ip: 209.97.204.27
+  ip: 209.97.204.2
   port: 8080
   https: false
   anonymity: transparent
@@ -2148,23 +2028,3 @@
   geolocation:
     country: CA
     city: Kelowna
-- proxy: http://129.222.204.27:10000
-  protocol: http
-  ip: 129.222.204.27
-  port: 10000
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Montreal
-- proxy: http://96.1.101.113:80
-  protocol: http
-  ip: 96.1.101.113
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CA
-    city: Unknown
