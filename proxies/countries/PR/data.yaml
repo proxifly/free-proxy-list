@@ -1,13 +1,3 @@
-- proxy: socks4://67.206.213.202:55555
-  protocol: socks4
-  ip: 67.206.213.202
-  port: 55555
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: PR
-    city: Bayamón
 - proxy: socks4://172.99.187.33:4145
   protocol: socks4
   ip: 172.99.187.33
@@ -18,16 +8,36 @@
   geolocation:
     country: PR
     city: San Juan
-- proxy: http://72.46.158.193:8087
+- proxy: http://204.77.11.13:999
   protocol: http
-  ip: 72.46.158.193
-  port: 8087
+  ip: 204.77.11.13
+  port: 999
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: PR
-    city: San Juan
+    city: Carolina
+- proxy: http://67.206.213.202:3120
+  protocol: http
+  ip: 67.206.213.202
+  port: 3120
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: PR
+    city: Bayamón
+- proxy: http://192.203.0.166:999
+  protocol: http
+  ip: 192.203.0.166
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: PR
+    city: Caguas
 - proxy: http://23.143.160.193:999
   protocol: http
   ip: 23.143.160.193
