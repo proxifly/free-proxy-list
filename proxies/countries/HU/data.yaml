@@ -1,6 +1,6 @@
-- proxy: socks4://89.43.135.181:1080
-  protocol: socks4
-  ip: 89.43.135.181
+- proxy: socks5://89.43.133.56:1080
+  protocol: socks5
+  ip: 89.43.133.56
   port: 1080
   https: false
   anonymity: transparent
@@ -8,16 +8,26 @@
   geolocation:
     country: HU
     city: Unknown
-- proxy: socks4://91.82.46.156:56665
+- proxy: socks4://91.147.235.162:4153
   protocol: socks4
-  ip: 91.82.46.156
-  port: 56665
+  ip: 91.147.235.162
+  port: 4153
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: HU
-    city: Rackeve
+    city: Kaba
+- proxy: socks4://89.132.170.211:4145
+  protocol: socks4
+  ip: 89.132.170.211
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: HU
+    city: Budapest
 - proxy: https://193.201.185.68:443
   protocol: https
   ip: 193.201.185.68
@@ -68,39 +78,9 @@
   geolocation:
     country: HU
     city: Budapest
-- proxy: socks4://89.132.170.211:4145
-  protocol: socks4
-  ip: 89.132.170.211
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: HU
-    city: Budapest
-- proxy: http://89.43.133.131:8080
-  protocol: http
-  ip: 89.43.133.131
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: HU
-    city: Unknown
-- proxy: socks5://80.98.239.126:1080
+- proxy: socks5://89.43.133.169:1080
   protocol: socks5
-  ip: 80.98.239.126
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: HU
-    city: Budapest
-- proxy: socks5://89.43.133.56:1080
-  protocol: socks5
-  ip: 89.43.133.56
+  ip: 89.43.133.169
   port: 1080
   https: false
   anonymity: transparent
@@ -118,6 +98,16 @@
   geolocation:
     country: HU
     city: Kutaso
+- proxy: socks5://80.98.239.126:1080
+  protocol: socks5
+  ip: 80.98.239.126
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: HU
+    city: Budapest
 - proxy: socks5://89.134.180.27:1080
   protocol: socks5
   ip: 89.134.180.27
@@ -128,16 +118,6 @@
   geolocation:
     country: HU
     city: Kiskunmajsa
-- proxy: socks5://89.43.133.169:1080
-  protocol: socks5
-  ip: 89.43.133.169
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: HU
-    city: Unknown
 - proxy: socks5://81.182.104.195:1080
   protocol: socks5
   ip: 81.182.104.195
@@ -208,19 +188,9 @@
   geolocation:
     country: HU
     city: Hatvan
-- proxy: http://89.43.132.219:8080
+- proxy: http://89.43.133.200:8080
   protocol: http
-  ip: 89.43.132.219
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: HU
-    city: Unknown
-- proxy: http://89.43.132.250:8080
-  protocol: http
-  ip: 89.43.132.250
+  ip: 89.43.133.200
   port: 8080
   https: false
   anonymity: transparent
@@ -238,20 +208,30 @@
   geolocation:
     country: HU
     city: Unknown
-- proxy: http://89.43.133.165:8080
+- proxy: http://89.135.59.65:8090
   protocol: http
-  ip: 89.43.133.165
+  ip: 89.135.59.65
+  port: 8090
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: HU
+    city: Budapest
+- proxy: http://95.214.123.76:8080
+  protocol: http
+  ip: 95.214.123.76
   port: 8080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: HU
-    city: Unknown
-- proxy: http://128.0.7.188:8085
+    city: Budapest
+- proxy: http://89.43.133.169:1080
   protocol: http
-  ip: 128.0.7.188
-  port: 8085
+  ip: 89.43.133.169
+  port: 1080
   https: false
   anonymity: transparent
   score: 1
@@ -268,26 +248,26 @@
   geolocation:
     country: HU
     city: Kaposvár
-- proxy: http://89.186.119.140:8080
+- proxy: http://89.132.170.211:4145
   protocol: http
-  ip: 89.186.119.140
-  port: 8080
+  ip: 89.132.170.211
+  port: 4145
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: HU
     city: Budapest
-- proxy: http://109.61.117.11:1080
+- proxy: http://81.182.104.195:1080
   protocol: http
-  ip: 109.61.117.11
+  ip: 81.182.104.195
   port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: HU
-    city: Pécs
+    city: Szigetszentmiklos
 - proxy: http://94.21.216.125:9999
   protocol: http
   ip: 94.21.216.125
@@ -298,9 +278,9 @@
   geolocation:
     country: HU
     city: Székesfehérvár
-- proxy: http://89.43.132.226:8080
+- proxy: http://89.43.133.131:8080
   protocol: http
-  ip: 89.43.132.226
+  ip: 89.43.133.131
   port: 8080
   https: false
   anonymity: transparent

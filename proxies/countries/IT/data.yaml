@@ -1,6 +1,16 @@
-- proxy: socks5://178.237.2.123:1080
+- proxy: socks5://5.133.99.199:1080
   protocol: socks5
-  ip: 178.237.2.123
+  ip: 5.133.99.199
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: IT
+    city: Portoferraio
+- proxy: socks5://178.237.3.29:1080
+  protocol: socks5
+  ip: 178.237.3.29
   port: 1080
   https: false
   anonymity: transparent
@@ -8,6 +18,16 @@
   geolocation:
     country: IT
     city: Unknown
+- proxy: socks4://91.192.25.158:4145
+  protocol: socks4
+  ip: 91.192.25.158
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: IT
+    city: San Giovanni Valdarno
 - proxy: https://93.63.43.131:443
   protocol: https
   ip: 93.63.43.131
@@ -28,6 +48,16 @@
   geolocation:
     country: IT
     city: Unknown
+- proxy: https://93.42.177.250:443
+  protocol: https
+  ip: 93.42.177.250
+  port: 443
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: IT
+    city: Limbiate
 - proxy: https://109.116.41.154:443
   protocol: https
   ip: 109.116.41.154
@@ -48,36 +78,6 @@
   geolocation:
     country: IT
     city: Milan
-- proxy: https://89.150.35.94:443
-  protocol: https
-  ip: 89.150.35.94
-  port: 443
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: IT
-    city: Esine
-- proxy: https://194.243.172.243:443
-  protocol: https
-  ip: 194.243.172.243
-  port: 443
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: IT
-    city: Rome
-- proxy: https://83.103.36.213:443
-  protocol: https
-  ip: 83.103.36.213
-  port: 443
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: IT
-    city: Arcore
 - proxy: https://2.228.224.4:443
   protocol: https
   ip: 2.228.224.4
@@ -148,9 +148,39 @@
   geolocation:
     country: IT
     city: Biella
-- proxy: socks5://178.237.3.29:1080
+- proxy: http://45.142.134.5:8080
+  protocol: http
+  ip: 45.142.134.5
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: IT
+    city: Trasacco
+- proxy: http://85.235.150.219:3128
+  protocol: http
+  ip: 85.235.150.219
+  port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: IT
+    city: Arezzo
+- proxy: http://93.55.126.190:8080
+  protocol: http
+  ip: 93.55.126.190
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: IT
+    city: Marsala
+- proxy: socks5://178.237.2.123:1080
   protocol: socks5
-  ip: 178.237.3.29
+  ip: 178.237.2.123
   port: 1080
   https: false
   anonymity: transparent
@@ -168,16 +198,6 @@
   geolocation:
     country: IT
     city: Borgomanero
-- proxy: socks5://5.133.99.199:1080
-  protocol: socks5
-  ip: 5.133.99.199
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: IT
-    city: Portoferraio
 - proxy: socks5://178.237.2.126:1080
   protocol: socks5
   ip: 178.237.2.126
@@ -448,36 +468,6 @@
   geolocation:
     country: IT
     city: Rome
-- proxy: http://149.86.203.217:8080
-  protocol: http
-  ip: 149.86.203.217
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: IT
-    city: Unknown
-- proxy: http://109.70.73.200:1080
-  protocol: http
-  ip: 109.70.73.200
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: IT
-    city: Unknown
-- proxy: http://95.143.111.49:8888
-  protocol: http
-  ip: 95.143.111.49
-  port: 8888
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: IT
-    city: Correggio
 - proxy: http://2.32.175.26:8080
   protocol: http
   ip: 2.32.175.26
@@ -488,36 +478,26 @@
   geolocation:
     country: IT
     city: Portici
-- proxy: http://46.21.186.252:1080
+- proxy: http://5.249.145.235:3200
   protocol: http
-  ip: 46.21.186.252
-  port: 1080
+  ip: 5.249.145.235
+  port: 3200
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: IT
-    city: Segrate
-- proxy: http://195.36.25.63:1080
+    city: Arezzo
+- proxy: http://80.211.24.177:3128
   protocol: http
-  ip: 195.36.25.63
-  port: 1080
+  ip: 80.211.24.177
+  port: 3128
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: IT
-    city: Borgomanero
-- proxy: http://93.55.126.190:8080
-  protocol: http
-  ip: 93.55.126.190
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: IT
-    city: Marsala
+    city: Arezzo
 - proxy: http://93.55.126.184:8080
   protocol: http
   ip: 93.55.126.184
@@ -538,16 +518,6 @@
   geolocation:
     country: IT
     city: Narzole
-- proxy: http://178.237.3.29:1080
-  protocol: http
-  ip: 178.237.3.29
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: IT
-    city: Unknown
 - proxy: http://77.89.35.50:8080
   protocol: http
   ip: 77.89.35.50
@@ -558,13 +528,23 @@
   geolocation:
     country: IT
     city: Massa Lombarda
-- proxy: http://80.211.24.177:3128
+- proxy: http://79.59.124.55:8080
   protocol: http
-  ip: 80.211.24.177
-  port: 3128
+  ip: 79.59.124.55
+  port: 8080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: IT
-    city: Arezzo
+    city: Sorbolo
+- proxy: http://149.86.203.217:8080
+  protocol: http
+  ip: 149.86.203.217
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: IT
+    city: Unknown
