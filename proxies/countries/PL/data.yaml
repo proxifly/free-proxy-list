@@ -1,3 +1,23 @@
+- proxy: socks5://109.95.175.64:1080
+  protocol: socks5
+  ip: 109.95.175.64
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: PL
+    city: Lubawa
+- proxy: socks5://194.49.106.50:1080
+  protocol: socks5
+  ip: 194.49.106.50
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: PL
+    city: Braniewo
 - proxy: socks4://31.42.2.113:5678
   protocol: socks4
   ip: 31.42.2.113
@@ -8,6 +28,46 @@
   geolocation:
     country: PL
     city: Radomsko
+- proxy: socks4://185.14.149.33:4145
+  protocol: socks4
+  ip: 185.14.149.33
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: PL
+    city: Zielona Góra
+- proxy: socks4://185.32.4.110:4153
+  protocol: socks4
+  ip: 185.32.4.110
+  port: 4153
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: PL
+    city: Unknown
+- proxy: socks4://91.211.100.35:44744
+  protocol: socks4
+  ip: 91.211.100.35
+  port: 44744
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: PL
+    city: Warsaw
+- proxy: socks4://46.151.118.108:5678
+  protocol: socks4
+  ip: 46.151.118.108
+  port: 5678
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: PL
+    city: Lipsko
 - proxy: socks4://77.65.50.118:34159
   protocol: socks4
   ip: 77.65.50.118
@@ -28,6 +88,36 @@
   geolocation:
     country: PL
     city: Drezdenko
+- proxy: socks4://89.186.8.107:1080
+  protocol: socks4
+  ip: 89.186.8.107
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: PL
+    city: Lublin
+- proxy: socks4://37.131.164.48:59341
+  protocol: socks4
+  ip: 37.131.164.48
+  port: 59341
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: PL
+    city: Drezdenko
+- proxy: socks4://37.128.107.102:4145
+  protocol: socks4
+  ip: 37.128.107.102
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: PL
+    city: Warsaw
 - proxy: socks4://91.150.189.122:1080
   protocol: socks4
   ip: 91.150.189.122
@@ -38,20 +128,30 @@
   geolocation:
     country: PL
     city: Rzeszów
-- proxy: socks4://37.131.164.124:59341
+- proxy: socks4://185.149.202.10:1080
   protocol: socks4
-  ip: 37.131.164.124
-  port: 59341
+  ip: 185.149.202.10
+  port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: PL
-    city: Drezdenko
+    city: Zakopane
 - proxy: https://151.115.78.51:443
   protocol: https
   ip: 151.115.78.51
   port: 443
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: PL
+    city: Warsaw
+- proxy: https://37.120.156.18:9443
+  protocol: https
+  ip: 37.120.156.18
+  port: 9443
   https: true
   anonymity: transparent
   score: 1
@@ -78,9 +178,9 @@
   geolocation:
     country: PL
     city: Warsaw
-- proxy: https://79.188.239.45:8443
+- proxy: https://79.188.239.40:8443
   protocol: https
-  ip: 79.188.239.45
+  ip: 79.188.239.40
   port: 8443
   https: true
   anonymity: transparent
@@ -88,9 +188,9 @@
   geolocation:
     country: PL
     city: Warsaw
-- proxy: https://79.188.239.42:8443
+- proxy: https://79.188.239.45:8443
   protocol: https
-  ip: 79.188.239.42
+  ip: 79.188.239.45
   port: 8443
   https: true
   anonymity: transparent
@@ -121,16 +221,6 @@
 - proxy: https://79.188.239.46:8443
   protocol: https
   ip: 79.188.239.46
-  port: 8443
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: PL
-    city: Warsaw
-- proxy: https://79.188.239.41:8443
-  protocol: https
-  ip: 79.188.239.41
   port: 8443
   https: true
   anonymity: transparent
@@ -198,6 +288,16 @@
   geolocation:
     country: PL
     city: Unknown
+- proxy: http://185.32.4.210:8070
+  protocol: http
+  ip: 185.32.4.210
+  port: 8070
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: PL
+    city: Unknown
 - proxy: socks4://193.243.154.146:4145
   protocol: socks4
   ip: 193.243.154.146
@@ -228,6 +328,16 @@
   geolocation:
     country: PL
     city: Olsztyn
+- proxy: socks4://94.40.127.166:4145
+  protocol: socks4
+  ip: 94.40.127.166
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: PL
+    city: Torun
 - proxy: http://185.76.242.207:80
   protocol: http
   ip: 185.76.242.207
@@ -238,16 +348,6 @@
   geolocation:
     country: PL
     city: Krakow
-- proxy: socks5://109.95.175.64:1080
-  protocol: socks5
-  ip: 109.95.175.64
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: PL
-    city: Lubawa
 - proxy: socks5://82.160.138.224:1080
   protocol: socks5
   ip: 82.160.138.224
@@ -278,16 +378,6 @@
   geolocation:
     country: PL
     city: Ustron
-- proxy: socks5://194.49.106.50:1080
-  protocol: socks5
-  ip: 194.49.106.50
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: PL
-    city: Braniewo
 - proxy: socks5://45.145.12.217:1080
   protocol: socks5
   ip: 45.145.12.217
@@ -668,56 +758,6 @@
   geolocation:
     country: PL
     city: Warsaw
-- proxy: http://78.9.232.205:8080
-  protocol: http
-  ip: 78.9.232.205
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: PL
-    city: Unknown
-- proxy: http://185.238.238.113:58080
-  protocol: http
-  ip: 185.238.238.113
-  port: 58080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: PL
-    city: Gmina Strzelin
-- proxy: http://185.238.238.21:58080
-  protocol: http
-  ip: 185.238.238.21
-  port: 58080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: PL
-    city: Gmina Strzelin
-- proxy: http://31.42.2.113:5678
-  protocol: http
-  ip: 31.42.2.113
-  port: 5678
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: PL
-    city: Radomsko
-- proxy: http://37.131.164.94:59341
-  protocol: http
-  ip: 37.131.164.94
-  port: 59341
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: PL
-    city: Drezdenko
 - proxy: http://185.166.196.14:3128
   protocol: http
   ip: 185.166.196.14
@@ -728,26 +768,46 @@
   geolocation:
     country: PL
     city: Warsaw
-- proxy: http://83.168.74.163:8080
+- proxy: http://151.115.60.148:3128
   protocol: http
-  ip: 83.168.74.163
-  port: 8080
+  ip: 151.115.60.148
+  port: 3128
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: PL
-    city: Unknown
-- proxy: http://109.95.175.64:1080
+    city: Warsaw
+- proxy: http://185.238.236.226:58080
   protocol: http
-  ip: 109.95.175.64
-  port: 1080
+  ip: 185.238.236.226
+  port: 58080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: PL
-    city: Lubawa
+    city: Gmina Strzelin
+- proxy: http://91.150.189.122:30389
+  protocol: http
+  ip: 91.150.189.122
+  port: 30389
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: PL
+    city: Rzeszów
+- proxy: http://185.238.238.169:58080
+  protocol: http
+  ip: 185.238.238.169
+  port: 58080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: PL
+    city: Gmina Strzelin
 - proxy: http://79.110.202.131:8081
   protocol: http
   ip: 79.110.202.131
@@ -758,3 +818,43 @@
   geolocation:
     country: PL
     city: Wroclaw
+- proxy: http://178.183.91.132:1080
+  protocol: http
+  ip: 178.183.91.132
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: PL
+    city: Warsaw
+- proxy: http://37.128.107.102:4145
+  protocol: http
+  ip: 37.128.107.102
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: PL
+    city: Warsaw
+- proxy: http://185.32.4.126:4153
+  protocol: http
+  ip: 185.32.4.126
+  port: 4153
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: PL
+    city: Unknown
+- proxy: http://83.168.74.163:8080
+  protocol: http
+  ip: 83.168.74.163
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: PL
+    city: Unknown
