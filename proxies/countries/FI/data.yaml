@@ -8,50 +8,40 @@
   geolocation:
     country: FI
     city: Helsinki
-- proxy: socks5://65.21.252.66:10808
+- proxy: socks5://65.21.252.66:10813
   protocol: socks5
   ip: 65.21.252.66
-  port: 10808
+  port: 10813
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: FI
     city: Helsinki
-- proxy: socks5://65.21.252.66:10809
+- proxy: socks5://65.21.252.66:10814
   protocol: socks5
   ip: 65.21.252.66
-  port: 10809
+  port: 10814
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: FI
     city: Helsinki
-- proxy: socks5://95.216.8.124:1082
+- proxy: socks5://95.217.167.252:11109
   protocol: socks5
-  ip: 95.216.8.124
-  port: 1082
+  ip: 95.217.167.252
+  port: 11109
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: FI
     city: Helsinki
-- proxy: socks5://95.216.8.124:1081
-  protocol: socks5
-  ip: 95.216.8.124
-  port: 1081
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: FI
-    city: Helsinki
-- proxy: socks5://95.216.8.124:1088
-  protocol: socks5
-  ip: 95.216.8.124
-  port: 1088
+- proxy: socks4://95.217.167.252:11110
+  protocol: socks4
+  ip: 95.217.167.252
+  port: 11110
   https: false
   anonymity: transparent
   score: 1
@@ -88,6 +78,16 @@
   geolocation:
     country: FI
     city: Unknown
+- proxy: https://213.214.134.50:443
+  protocol: https
+  ip: 213.214.134.50
+  port: 443
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: FI
+    city: Espoo
 - proxy: http://65.108.103.19:80
   protocol: http
   ip: 65.108.103.19
@@ -102,6 +102,46 @@
   protocol: http
   ip: 95.216.49.153
   port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: FI
+    city: Helsinki
+- proxy: socks5://95.216.8.124:1080
+  protocol: socks5
+  ip: 95.216.8.124
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: FI
+    city: Helsinki
+- proxy: socks5://95.217.167.252:11108
+  protocol: socks5
+  ip: 95.217.167.252
+  port: 11108
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: FI
+    city: Helsinki
+- proxy: socks5://95.216.8.124:1082
+  protocol: socks5
+  ip: 95.216.8.124
+  port: 1082
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: FI
+    city: Helsinki
+- proxy: socks5://95.216.8.124:1081
+  protocol: socks5
+  ip: 95.216.8.124
+  port: 1081
   https: false
   anonymity: transparent
   score: 1
@@ -132,36 +172,6 @@
   protocol: socks5
   ip: 194.53.54.214
   port: 10000
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: FI
-    city: Helsinki
-- proxy: socks5://95.217.167.252:11107
-  protocol: socks5
-  ip: 95.217.167.252
-  port: 11107
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: FI
-    city: Helsinki
-- proxy: socks5://95.217.167.252:11116
-  protocol: socks5
-  ip: 95.217.167.252
-  port: 11116
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: FI
-    city: Helsinki
-- proxy: socks5://95.217.167.252:11111
-  protocol: socks5
-  ip: 95.217.167.252
-  port: 11111
   https: false
   anonymity: transparent
   score: 1
@@ -888,6 +898,16 @@
   geolocation:
     country: FI
     city: Helsinki
+- proxy: http://65.109.230.25:8080
+  protocol: http
+  ip: 65.109.230.25
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: FI
+    city: Helsinki
 - proxy: http://95.216.230.239:80
   protocol: http
   ip: 95.216.230.239
@@ -898,20 +918,10 @@
   geolocation:
     country: FI
     city: Helsinki
-- proxy: http://65.108.159.129:8081
+- proxy: http://95.216.117.50:9050
   protocol: http
-  ip: 65.108.159.129
-  port: 8081
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: FI
-    city: Helsinki
-- proxy: http://65.109.230.25:8080
-  protocol: http
-  ip: 65.109.230.25
-  port: 8080
+  ip: 95.216.117.50
+  port: 9050
   https: false
   anonymity: transparent
   score: 1
