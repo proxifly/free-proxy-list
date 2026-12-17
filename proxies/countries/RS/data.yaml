@@ -1,3 +1,13 @@
+- proxy: socks5://80.76.49.244:60001
+  protocol: socks5
+  ip: 80.76.49.244
+  port: 60001
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RS
+    city: Čačak
 - proxy: socks4://109.245.110.145:4145
   protocol: socks4
   ip: 109.245.110.145
@@ -18,16 +28,6 @@
   geolocation:
     country: RS
     city: Unknown
-- proxy: socks4://217.169.223.18:1080
-  protocol: socks4
-  ip: 217.169.223.18
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RS
-    city: Belgrade
 - proxy: https://212.200.119.174:443
   protocol: https
   ip: 212.200.119.174
@@ -48,6 +48,16 @@
   geolocation:
     country: RS
     city: Belgrade
+- proxy: https://146.70.221.18:443
+  protocol: https
+  ip: 146.70.221.18
+  port: 443
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RS
+    city: Belgrade
 - proxy: socks5://138.124.125.198:1080
   protocol: socks5
   ip: 138.124.125.198
@@ -58,16 +68,6 @@
   geolocation:
     country: RS
     city: Belgrade
-- proxy: socks5://80.76.49.244:60001
-  protocol: socks5
-  ip: 80.76.49.244
-  port: 60001
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RS
-    city: Čačak
 - proxy: socks5://195.133.26.196:1080
   protocol: socks5
   ip: 195.133.26.196
@@ -78,10 +78,30 @@
   geolocation:
     country: RS
     city: Belgrade
-- proxy: http://77.46.138.49:8080
+- proxy: http://80.76.49.244:60001
   protocol: http
-  ip: 77.46.138.49
+  ip: 80.76.49.244
+  port: 60001
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RS
+    city: Čačak
+- proxy: http://195.178.33.86:8080
+  protocol: http
+  ip: 195.178.33.86
   port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RS
+    city: Kamenitz
+- proxy: http://109.245.110.145:4145
+  protocol: http
+  ip: 109.245.110.145
+  port: 4145
   https: false
   anonymity: transparent
   score: 1
@@ -108,16 +128,6 @@
   geolocation:
     country: RS
     city: Belgrade
-- proxy: http://95.140.118.34:1080
-  protocol: http
-  ip: 95.140.118.34
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RS
-    city: Unknown
 - proxy: http://138.124.125.198:3128
   protocol: http
   ip: 138.124.125.198
@@ -128,16 +138,6 @@
   geolocation:
     country: RS
     city: Belgrade
-- proxy: http://80.76.49.244:60001
-  protocol: http
-  ip: 80.76.49.244
-  port: 60001
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RS
-    city: Čačak
 - proxy: http://212.200.223.89:8080
   protocol: http
   ip: 212.200.223.89
@@ -148,33 +148,23 @@
   geolocation:
     country: RS
     city: Conoplja
-- proxy: http://82.117.211.42:8085
+- proxy: http://217.169.223.18:1080
   protocol: http
-  ip: 82.117.211.42
-  port: 8085
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RS
-    city: Novi Sad
-- proxy: http://95.140.113.74:6666
-  protocol: http
-  ip: 95.140.113.74
-  port: 6666
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RS
-    city: Unknown
-- proxy: http://109.111.242.134:6666
-  protocol: http
-  ip: 109.111.242.134
-  port: 6666
+  ip: 217.169.223.18
+  port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: RS
     city: Belgrade
+- proxy: http://195.178.56.37:8080
+  protocol: http
+  ip: 195.178.56.37
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RS
+    city: Užice
