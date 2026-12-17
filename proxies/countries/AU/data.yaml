@@ -8,16 +8,6 @@
   geolocation:
     country: AU
     city: Sydney
-- proxy: socks5://159.196.163.64:80
-  protocol: socks5
-  ip: 159.196.163.64
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: AU
-    city: Sydney
 - proxy: https://4.198.140.211:443
   protocol: https
   ip: 4.198.140.211
@@ -38,26 +28,6 @@
   geolocation:
     country: AU
     city: Brisbane
-- proxy: https://103.77.232.74:443
-  protocol: https
-  ip: 103.77.232.74
-  port: 443
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: AU
-    city: Sydney
-- proxy: https://103.77.232.74:9443
-  protocol: https
-  ip: 103.77.232.74
-  port: 9443
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: AU
-    city: Sydney
 - proxy: https://51.161.152.170:443
   protocol: https
   ip: 51.161.152.170
@@ -68,6 +38,16 @@
   geolocation:
     country: AU
     city: Sydney
+- proxy: https://203.12.28.18:9443
+  protocol: https
+  ip: 203.12.28.18
+  port: 9443
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: AU
+    city: Unknown
 - proxy: https://140.238.205.29:443
   protocol: https
   ip: 140.238.205.29
@@ -98,30 +78,70 @@
   geolocation:
     country: AU
     city: Bungarribee
-- proxy: https://103.7.139.158:8088
+- proxy: https://3.26.98.202:14878
   protocol: https
-  ip: 103.7.139.158
-  port: 8088
+  ip: 3.26.98.202
+  port: 14878
   https: true
   anonymity: transparent
   score: 1
   geolocation:
     country: AU
-    city: Unknown
-- proxy: https://16.51.5.77:33594
+    city: Sydney
+- proxy: https://3.26.199.107:58639
+  protocol: https
+  ip: 3.26.199.107
+  port: 58639
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: AU
+    city: Sydney
+- proxy: https://3.26.199.107:42911
+  protocol: https
+  ip: 3.26.199.107
+  port: 42911
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: AU
+    city: Sydney
+- proxy: https://3.26.98.202:35754
+  protocol: https
+  ip: 3.26.98.202
+  port: 35754
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: AU
+    city: Sydney
+- proxy: https://16.51.5.77:46875
   protocol: https
   ip: 16.51.5.77
-  port: 33594
+  port: 46875
   https: true
   anonymity: transparent
   score: 1
   geolocation:
     country: AU
     city: Melbourne
-- proxy: https://3.26.199.107:59243
+- proxy: https://13.239.253.213:10306
+  protocol: https
+  ip: 13.239.253.213
+  port: 10306
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: AU
+    city: Sydney
+- proxy: https://3.26.199.107:13008
   protocol: https
   ip: 3.26.199.107
-  port: 59243
+  port: 13008
   https: true
   anonymity: transparent
   score: 1
@@ -168,36 +188,16 @@
   geolocation:
     country: AU
     city: Sydney
-- proxy: http://114.111.151.41:80
-  protocol: http
-  ip: 114.111.151.41
+- proxy: socks5://159.196.163.64:80
+  protocol: socks5
+  ip: 159.196.163.64
   port: 80
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: AU
-    city: Melbourne
-- proxy: http://61.29.96.146:8000
-  protocol: http
-  ip: 61.29.96.146
-  port: 8000
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: AU
-    city: Melbourne
-- proxy: http://103.18.205.162:8080
-  protocol: http
-  ip: 103.18.205.162
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: AU
-    city: Melbourne
+    city: Sydney
 - proxy: socks5://157.85.64.237:1080
   protocol: socks5
   ip: 157.85.64.237
@@ -478,9 +478,9 @@
   geolocation:
     country: AU
     city: Unknown
-- proxy: http://61.29.96.146:80
+- proxy: http://114.111.151.41:80
   protocol: http
-  ip: 61.29.96.146
+  ip: 114.111.151.41
   port: 80
   https: false
   anonymity: transparent
@@ -488,6 +488,26 @@
   geolocation:
     country: AU
     city: Melbourne
+- proxy: http://61.29.96.146:8000
+  protocol: http
+  ip: 61.29.96.146
+  port: 8000
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: AU
+    city: Melbourne
+- proxy: http://152.67.99.80:80
+  protocol: http
+  ip: 152.67.99.80
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: AU
+    city: Bungarribee
 - proxy: http://103.248.47.230:1080
   protocol: http
   ip: 103.248.47.230
@@ -508,13 +528,23 @@
   geolocation:
     country: AU
     city: Sydney
-- proxy: http://152.67.99.80:80
+- proxy: http://180.181.215.232:3128
   protocol: http
-  ip: 152.67.99.80
+  ip: 180.181.215.232
+  port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: AU
+    city: Melbourne
+- proxy: http://61.29.96.146:80
+  protocol: http
+  ip: 61.29.96.146
   port: 80
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: AU
-    city: Bungarribee
+    city: Melbourne

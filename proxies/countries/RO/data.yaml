@@ -1,13 +1,3 @@
-- proxy: socks5://194.180.158.62:1080
-  protocol: socks5
-  ip: 194.180.158.62
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RO
-    city: Iasi
 - proxy: socks5://81.196.198.208:1080
   protocol: socks5
   ip: 81.196.198.208
@@ -38,16 +28,46 @@
   geolocation:
     country: RO
     city: Ramnicu Sarat
-- proxy: socks5://46.97.201.138:1080
+- proxy: socks5://46.214.152.30:1080
   protocol: socks5
-  ip: 46.97.201.138
+  ip: 46.214.152.30
   port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: RO
-    city: Ploieşti
+    city: Radauti
+- proxy: socks5://89.121.205.186:1080
+  protocol: socks5
+  ip: 89.121.205.186
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RO
+    city: Focşani
+- proxy: socks5://86.122.55.7:1080
+  protocol: socks5
+  ip: 86.122.55.7
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RO
+    city: Constanța
+- proxy: socks5://188.173.84.36:1080
+  protocol: socks5
+  ip: 188.173.84.36
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RO
+    city: Slobozia
 - proxy: socks4://81.12.157.98:5678
   protocol: socks4
   ip: 81.12.157.98
@@ -88,6 +108,36 @@
   geolocation:
     country: RO
     city: Alba Iulia
+- proxy: socks4://93.115.174.1:1080
+  protocol: socks4
+  ip: 93.115.174.1
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RO
+    city: Unknown
+- proxy: socks4://194.50.50.100:1080
+  protocol: socks4
+  ip: 194.50.50.100
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RO
+    city: Reci
+- proxy: socks4://81.12.169.254:4153
+  protocol: socks4
+  ip: 81.12.169.254
+  port: 4153
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RO
+    city: Bucharest
 - proxy: https://193.176.84.34:9002
   protocol: https
   ip: 193.176.84.34
@@ -388,9 +438,19 @@
   geolocation:
     country: RO
     city: Unknown
-- proxy: https://146.70.244.18:9443
+- proxy: https://146.70.242.146:9443
   protocol: https
-  ip: 146.70.244.18
+  ip: 146.70.242.146
+  port: 9443
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RO
+    city: Unknown
+- proxy: https://146.70.253.130:9443
+  protocol: https
+  ip: 146.70.253.130
   port: 9443
   https: true
   anonymity: transparent
@@ -408,10 +468,10 @@
   geolocation:
     country: RO
     city: Unknown
-- proxy: https://146.70.244.18:443
+- proxy: https://146.70.242.130:9443
   protocol: https
-  ip: 146.70.244.18
-  port: 443
+  ip: 146.70.242.130
+  port: 9443
   https: true
   anonymity: transparent
   score: 1
@@ -582,6 +642,16 @@
   protocol: https
   ip: 85.158.220.164
   port: 443
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RO
+    city: Unknown
+- proxy: https://146.70.244.2:9443
+  protocol: https
+  ip: 146.70.244.2
+  port: 9443
   https: true
   anonymity: transparent
   score: 1
@@ -778,36 +848,26 @@
   geolocation:
     country: RO
     city: Unknown
-- proxy: http://193.187.148.198:8118
-  protocol: http
-  ip: 193.187.148.198
-  port: 8118
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RO
-    city: Bucharest
-- proxy: http://91.132.224.113:6789
-  protocol: http
-  ip: 91.132.224.113
-  port: 6789
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RO
-    city: Unknown
-- proxy: socks4://93.115.174.1:1080
-  protocol: socks4
-  ip: 93.115.174.1
+- proxy: socks5://194.180.158.62:1080
+  protocol: socks5
+  ip: 194.180.158.62
   port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: RO
-    city: Unknown
+    city: Iasi
+- proxy: socks5://46.97.201.138:1080
+  protocol: socks5
+  ip: 46.97.201.138
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RO
+    city: Ploieşti
 - proxy: socks5://89.33.93.134:30000
   protocol: socks5
   ip: 89.33.93.134
@@ -1108,16 +1168,6 @@
   geolocation:
     country: RO
     city: Hârlău
-- proxy: http://109.100.133.66:1080
-  protocol: http
-  ip: 109.100.133.66
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RO
-    city: Timișoara
 - proxy: http://92.86.207.198:8080
   protocol: http
   ip: 92.86.207.198
@@ -1128,6 +1178,16 @@
   geolocation:
     country: RO
     city: Giroc
+- proxy: http://86.122.55.7:1080
+  protocol: http
+  ip: 86.122.55.7
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RO
+    city: Constanța
 - proxy: http://194.180.158.62:1080
   protocol: http
   ip: 194.180.158.62
@@ -1138,3 +1198,13 @@
   geolocation:
     country: RO
     city: Iasi
+- proxy: http://89.33.93.134:20000
+  protocol: http
+  ip: 89.33.93.134
+  port: 20000
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RO
+    city: Năvodari
