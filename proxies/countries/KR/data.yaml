@@ -18,16 +18,16 @@
   geolocation:
     country: KR
     city: Pohang
-- proxy: socks4://121.139.218.165:43295
-  protocol: socks4
-  ip: 121.139.218.165
-  port: 43295
+- proxy: socks5://43.155.215.149:20000
+  protocol: socks5
+  ip: 43.155.215.149
+  port: 20000
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: KR
-    city: Ansan-si
+    city: Seoul
 - proxy: socks4://152.70.237.238:3128
   protocol: socks4
   ip: 152.70.237.238
@@ -48,6 +48,16 @@
   geolocation:
     country: KR
     city: Unknown
+- proxy: socks4://144.24.72.155:20396
+  protocol: socks4
+  ip: 144.24.72.155
+  port: 20396
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: KR
+    city: Chuncheon
 - proxy: https://123.108.164.102:443
   protocol: https
   ip: 123.108.164.102
@@ -68,30 +78,20 @@
   geolocation:
     country: KR
     city: Gwanak-gu
-- proxy: https://13.209.65.136:51006
+- proxy: https://13.209.65.136:57245
   protocol: https
   ip: 13.209.65.136
-  port: 51006
+  port: 57245
   https: true
   anonymity: transparent
   score: 1
   geolocation:
     country: KR
     city: Incheon
-- proxy: https://13.209.65.136:39265
+- proxy: https://43.202.114.177:55219
   protocol: https
-  ip: 13.209.65.136
-  port: 39265
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: KR
-    city: Incheon
-- proxy: https://13.209.65.136:39665
-  protocol: https
-  ip: 13.209.65.136
-  port: 39665
+  ip: 43.202.114.177
+  port: 55219
   https: true
   anonymity: transparent
   score: 1
@@ -138,6 +138,26 @@
   geolocation:
     country: KR
     city: Yeongdeungpo-gu
+- proxy: socks4://121.139.218.165:43295
+  protocol: socks4
+  ip: 121.139.218.165
+  port: 43295
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: KR
+    city: Ansan-si
+- proxy: socks4://144.24.72.155:20308
+  protocol: socks4
+  ip: 144.24.72.155
+  port: 20308
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: KR
+    city: Chuncheon
 - proxy: socks4://183.106.215.208:1080
   protocol: socks4
   ip: 183.106.215.208
@@ -148,50 +168,40 @@
   geolocation:
     country: KR
     city: Pohang
-- proxy: http://61.111.251.68:80
-  protocol: http
-  ip: 61.111.251.68
-  port: 80
+- proxy: socks5://144.24.72.155:20396
+  protocol: socks5
+  ip: 144.24.72.155
+  port: 20396
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: KR
-    city: Unknown
-- proxy: socks4://144.24.72.155:20326
+    city: Chuncheon
+- proxy: socks4://8.220.204.215:31433
   protocol: socks4
-  ip: 144.24.72.155
-  port: 20326
+  ip: 8.220.204.215
+  port: 31433
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: KR
-    city: Chuncheon
-- proxy: socks5://144.24.72.155:20349
-  protocol: socks5
-  ip: 144.24.72.155
-  port: 20349
+    city: Seoul
+- proxy: socks4://8.220.204.215:43
+  protocol: socks4
+  ip: 8.220.204.215
+  port: 43
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: KR
-    city: Chuncheon
-- proxy: socks5://144.24.72.155:20326
-  protocol: socks5
-  ip: 144.24.72.155
-  port: 20326
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: KR
-    city: Chuncheon
-- proxy: socks5://43.155.215.149:20000
-  protocol: socks5
-  ip: 43.155.215.149
-  port: 20000
+    city: Seoul
+- proxy: http://8.220.204.92:8123
+  protocol: http
+  ip: 8.220.204.92
+  port: 8123
   https: false
   anonymity: transparent
   score: 1
@@ -938,40 +948,60 @@
   geolocation:
     country: KR
     city: Cheongju-si
-- proxy: http://152.67.221.233:8008
+- proxy: http://220.81.123.23:48678
   protocol: http
-  ip: 152.67.221.233
-  port: 8008
+  ip: 220.81.123.23
+  port: 48678
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: KR
-    city: Chuncheon
-- proxy: http://8.220.204.92:9091
+    city: Suseong-gu
+- proxy: http://8.220.205.172:9098
   protocol: http
-  ip: 8.220.204.92
-  port: 9091
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: KR
-    city: Seoul
-- proxy: http://8.220.204.92:18080
-  protocol: http
-  ip: 8.220.204.92
-  port: 18080
+  ip: 8.220.205.172
+  port: 9098
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: KR
     city: Seoul
-- proxy: http://8.220.216.57:3128
+- proxy: http://112.186.12.163:3128
   protocol: http
-  ip: 8.220.216.57
+  ip: 112.186.12.163
   port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: KR
+    city: Hwaseong-si
+- proxy: http://8.220.205.172:9020
+  protocol: http
+  ip: 8.220.205.172
+  port: 9020
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: KR
+    city: Seoul
+- proxy: http://8.220.205.172:30001
+  protocol: http
+  ip: 8.220.205.172
+  port: 30001
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: KR
+    city: Seoul
+- proxy: http://8.220.204.215:12000
+  protocol: http
+  ip: 8.220.204.215
+  port: 12000
   https: false
   anonymity: transparent
   score: 1
@@ -988,30 +1018,10 @@
   geolocation:
     country: KR
     city: Icheon-si
-- proxy: http://8.220.204.215:8888
+- proxy: http://8.220.204.92:9091
   protocol: http
-  ip: 8.220.204.215
-  port: 8888
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: KR
-    city: Seoul
-- proxy: http://8.220.205.172:9020
-  protocol: http
-  ip: 8.220.205.172
-  port: 9020
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: KR
-    city: Seoul
-- proxy: http://8.220.205.172:5060
-  protocol: http
-  ip: 8.220.205.172
-  port: 5060
+  ip: 8.220.204.92
+  port: 9091
   https: false
   anonymity: transparent
   score: 1
@@ -1028,26 +1038,6 @@
   geolocation:
     country: KR
     city: Gwangjin-gu
-- proxy: http://8.220.204.215:31433
-  protocol: http
-  ip: 8.220.204.215
-  port: 31433
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: KR
-    city: Seoul
-- proxy: http://8.220.205.172:4002
-  protocol: http
-  ip: 8.220.205.172
-  port: 4002
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: KR
-    city: Seoul
 - proxy: http://8.220.204.92:12000
   protocol: http
   ip: 8.220.204.92
@@ -1098,16 +1088,6 @@
   geolocation:
     country: KR
     city: Seoul
-- proxy: http://8.220.204.215:443
-  protocol: http
-  ip: 8.220.204.215
-  port: 443
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: KR
-    city: Seoul
 - proxy: http://210.95.145.226:3128
   protocol: http
   ip: 210.95.145.226
@@ -1148,6 +1128,16 @@
   geolocation:
     country: KR
     city: Siheung-si
+- proxy: http://61.111.251.68:80
+  protocol: http
+  ip: 61.111.251.68
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: KR
+    city: Unknown
 - proxy: http://106.249.44.10:3128
   protocol: http
   ip: 106.249.44.10
