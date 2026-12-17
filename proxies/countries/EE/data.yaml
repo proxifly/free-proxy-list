@@ -8,26 +8,16 @@
   geolocation:
     country: EE
     city: Kanepi
-- proxy: https://95.153.32.2:9443
-  protocol: https
-  ip: 95.153.32.2
-  port: 9443
-  https: true
+- proxy: http://188.127.227.240:3129
+  protocol: http
+  ip: 188.127.227.240
+  port: 3129
+  https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: EE
-    city: Tapa
-- proxy: https://95.153.32.2:443
-  protocol: https
-  ip: 95.153.32.2
-  port: 443
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: EE
-    city: Tapa
+    city: Unknown
 - proxy: socks5://94.198.55.64:1080
   protocol: socks5
   ip: 94.198.55.64
@@ -158,10 +148,10 @@
   geolocation:
     country: EE
     city: Jõhvi
-- proxy: http://188.127.227.240:3129
+- proxy: http://188.127.227.240:3128
   protocol: http
   ip: 188.127.227.240
-  port: 3129
+  port: 3128
   https: false
   anonymity: transparent
   score: 1
