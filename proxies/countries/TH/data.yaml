@@ -8,9 +8,29 @@
   geolocation:
     country: TH
     city: Unknown
+- proxy: socks5://114.131.76.65:1080
+  protocol: socks5
+  ip: 114.131.76.65
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Unknown
 - proxy: socks5://1.1.176.212:1080
   protocol: socks5
   ip: 1.1.176.212
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Nonthaburi
+- proxy: socks5://1.1.180.176:1080
+  protocol: socks5
+  ip: 1.1.180.176
   port: 1080
   https: false
   anonymity: transparent
@@ -88,30 +108,70 @@
   geolocation:
     country: TH
     city: Chiang Mai
-- proxy: socks5://123.253.63.4:1212
+- proxy: socks5://118.174.196.205:1080
   protocol: socks5
-  ip: 123.253.63.4
-  port: 1212
+  ip: 118.174.196.205
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Rawai
+- proxy: socks5://171.100.45.73:1080
+  protocol: socks5
+  ip: 171.100.45.73
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bangkok
+- proxy: socks5://61.91.180.10:1080
+  protocol: socks5
+  ip: 61.91.180.10
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bangkok
+- proxy: socks5://123.253.63.43:1149
+  protocol: socks5
+  ip: 123.253.63.43
+  port: 1149
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: TH
     city: Unknown
-- proxy: socks5://123.253.63.60:1150
+- proxy: socks5://123.253.63.219:1238
   protocol: socks5
-  ip: 123.253.63.60
-  port: 1150
+  ip: 123.253.63.219
+  port: 1238
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: TH
     city: Unknown
-- proxy: socks5://123.253.63.144:1297
+- proxy: socks5://123.253.63.62:1221
   protocol: socks5
-  ip: 123.253.63.144
-  port: 1297
+  ip: 123.253.63.62
+  port: 1221
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Unknown
+- proxy: socks5://123.253.63.217:1211
+  protocol: socks5
+  ip: 123.253.63.217
+  port: 1211
   https: false
   anonymity: transparent
   score: 1
@@ -228,6 +288,16 @@
   geolocation:
     country: TH
     city: Nonthaburi
+- proxy: socks4://203.172.120.179:1080
+  protocol: socks4
+  ip: 203.172.120.179
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bangkok
 - proxy: socks4://183.89.217.91:4153
   protocol: socks4
   ip: 183.89.217.91
@@ -238,6 +308,16 @@
   geolocation:
     country: TH
     city: Bangkok
+- proxy: socks4://159.192.97.129:5678
+  protocol: socks4
+  ip: 159.192.97.129
+  port: 5678
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Rayong
 - proxy: socks4://125.26.4.197:4145
   protocol: socks4
   ip: 125.26.4.197
@@ -318,6 +398,16 @@
   geolocation:
     country: TH
     city: Kap Choeng
+- proxy: socks4://49.229.36.213:4153
+  protocol: socks4
+  ip: 49.229.36.213
+  port: 4153
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Kap Choeng
 - proxy: socks4://49.229.36.210:4153
   protocol: socks4
   ip: 49.229.36.210
@@ -348,16 +438,6 @@
   geolocation:
     country: TH
     city: Bangkok
-- proxy: socks4://1.20.235.153:5678
-  protocol: socks4
-  ip: 1.20.235.153
-  port: 5678
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Yala
 - proxy: socks4://49.229.36.212:4153
   protocol: socks4
   ip: 49.229.36.212
@@ -388,6 +468,16 @@
   geolocation:
     country: TH
     city: Bangkok
+- proxy: socks4://49.229.36.211:4153
+  protocol: socks4
+  ip: 49.229.36.211
+  port: 4153
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Kap Choeng
 - proxy: socks4://49.0.85.207:1080
   protocol: socks4
   ip: 49.0.85.207
@@ -478,26 +568,16 @@
   geolocation:
     country: TH
     city: Phang Nga
-- proxy: https://141.98.19.221:443
+- proxy: https://103.22.182.254:443
   protocol: https
-  ip: 141.98.19.221
+  ip: 103.22.182.254
   port: 443
   https: true
   anonymity: transparent
   score: 1
   geolocation:
     country: TH
-    city: Nonthaburi
-- proxy: https://141.98.19.221:9443
-  protocol: https
-  ip: 141.98.19.221
-  port: 9443
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Nonthaburi
+    city: Narathiwat
 - proxy: https://103.22.182.254:9443
   protocol: https
   ip: 103.22.182.254
@@ -508,20 +588,950 @@
   geolocation:
     country: TH
     city: Narathiwat
-- proxy: http://58.82.167.174:3128
+- proxy: http://182.52.149.67:80
   protocol: http
-  ip: 58.82.167.174
-  port: 3128
+  ip: 182.52.149.67
+  port: 80
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: TH
     city: Bangkok
-- proxy: http://161.246.52.56:3128
+- proxy: http://203.150.128.214:8080
   protocol: http
-  ip: 161.246.52.56
-  port: 3128
+  ip: 203.150.128.214
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Unknown
+- proxy: http://223.205.177.16:8080
+  protocol: http
+  ip: 223.205.177.16
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Ratchaburi
+- proxy: http://1.20.101.32:8080
+  protocol: http
+  ip: 1.20.101.32
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bangkok
+- proxy: socks5://8.213.215.187:8001
+  protocol: socks5
+  ip: 8.213.215.187
+  port: 8001
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bangkok
+- proxy: socks5://8.213.215.187:8888
+  protocol: socks5
+  ip: 8.213.215.187
+  port: 8888
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bangkok
+- proxy: socks5://8.213.215.187:18080
+  protocol: socks5
+  ip: 8.213.215.187
+  port: 18080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bangkok
+- proxy: http://101.109.119.24:8080
+  protocol: http
+  ip: 101.109.119.24
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Mueang Samut Prakan
+- proxy: socks5://123.253.63.34:1231
+  protocol: socks5
+  ip: 123.253.63.34
+  port: 1231
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Unknown
+- proxy: socks5://123.253.63.76:1108
+  protocol: socks5
+  ip: 123.253.63.76
+  port: 1108
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Unknown
+- proxy: http://180.180.156.117:443
+  protocol: http
+  ip: 180.180.156.117
+  port: 443
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Songkhla
+- proxy: socks5://123.253.63.104:1097
+  protocol: socks5
+  ip: 123.253.63.104
+  port: 1097
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Unknown
+- proxy: http://182.52.113.54:8080
+  protocol: http
+  ip: 182.52.113.54
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bacho
+- proxy: http://113.53.29.142:80
+  protocol: http
+  ip: 113.53.29.142
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Nakhon Sawan
+- proxy: http://125.27.192.162:8081
+  protocol: http
+  ip: 125.27.192.162
+  port: 8081
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Nakhon Pathom
+- proxy: socks5://123.253.63.212:1283
+  protocol: socks5
+  ip: 123.253.63.212
+  port: 1283
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Unknown
+- proxy: http://180.180.156.117:80
+  protocol: http
+  ip: 180.180.156.117
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Songkhla
+- proxy: http://203.172.201.226:8080
+  protocol: http
+  ip: 203.172.201.226
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Unknown
+- proxy: http://125.25.167.187:8080
+  protocol: http
+  ip: 125.25.167.187
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Lampang
+- proxy: socks5://123.253.63.251:1155
+  protocol: socks5
+  ip: 123.253.63.251
+  port: 1155
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Unknown
+- proxy: http://1.4.141.80:8080
+  protocol: http
+  ip: 1.4.141.80
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Phra Nakhon Si Ayutthaya
+- proxy: socks5://123.253.63.62:1303
+  protocol: socks5
+  ip: 123.253.63.62
+  port: 1303
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Unknown
+- proxy: socks5://123.253.63.238:1096
+  protocol: socks5
+  ip: 123.253.63.238
+  port: 1096
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Unknown
+- proxy: socks5://123.253.63.104:1203
+  protocol: socks5
+  ip: 123.253.63.104
+  port: 1203
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Unknown
+- proxy: socks5://123.253.63.153:1098
+  protocol: socks5
+  ip: 123.253.63.153
+  port: 1098
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Unknown
+- proxy: http://110.49.53.69:8081
+  protocol: http
+  ip: 110.49.53.69
+  port: 8081
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Chon Buri
+- proxy: http://203.172.136.211:8080
+  protocol: http
+  ip: 203.172.136.211
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Unknown
+- proxy: socks5://123.253.63.155:1206
+  protocol: socks5
+  ip: 123.253.63.155
+  port: 1206
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Unknown
+- proxy: http://182.52.136.43:80
+  protocol: http
+  ip: 182.52.136.43
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Phayao
+- proxy: http://180.180.156.68:8080
+  protocol: http
+  ip: 180.180.156.68
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Songkhla
+- proxy: socks5://123.253.63.43:1249
+  protocol: socks5
+  ip: 123.253.63.43
+  port: 1249
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Unknown
+- proxy: socks5://123.253.63.76:1165
+  protocol: socks5
+  ip: 123.253.63.76
+  port: 1165
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Unknown
+- proxy: socks5://123.253.63.158:1145
+  protocol: socks5
+  ip: 123.253.63.158
+  port: 1145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Unknown
+- proxy: socks5://123.253.63.85:1217
+  protocol: socks5
+  ip: 123.253.63.85
+  port: 1217
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Unknown
+- proxy: socks5://123.253.63.43:1227
+  protocol: socks5
+  ip: 123.253.63.43
+  port: 1227
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Unknown
+- proxy: socks5://123.253.63.104:1111
+  protocol: socks5
+  ip: 123.253.63.104
+  port: 1111
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Unknown
+- proxy: socks5://123.253.63.174:1235
+  protocol: socks5
+  ip: 123.253.63.174
+  port: 1235
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Unknown
+- proxy: http://180.180.156.69:8080
+  protocol: http
+  ip: 180.180.156.69
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Songkhla
+- proxy: http://101.51.121.149:80
+  protocol: http
+  ip: 101.51.121.149
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Ubon Ratchathani
+- proxy: http://182.52.149.42:8080
+  protocol: http
+  ip: 182.52.149.42
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bangkok
+- proxy: http://182.52.136.62:8080
+  protocol: http
+  ip: 182.52.136.62
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Phayao
+- proxy: http://1.20.101.33:8080
+  protocol: http
+  ip: 1.20.101.33
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bangkok
+- proxy: socks5://123.253.63.38:1179
+  protocol: socks5
+  ip: 123.253.63.38
+  port: 1179
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Unknown
+- proxy: http://49.0.79.138:8080
+  protocol: http
+  ip: 49.0.79.138
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Tha Sae
+- proxy: http://182.52.113.101:80
+  protocol: http
+  ip: 182.52.113.101
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bacho
+- proxy: http://1.20.178.201:8080
+  protocol: http
+  ip: 1.20.178.201
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bangkok
+- proxy: http://182.53.202.218:80
+  protocol: http
+  ip: 182.53.202.218
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bangkok
+- proxy: socks5://123.253.63.35:1192
+  protocol: socks5
+  ip: 123.253.63.35
+  port: 1192
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Unknown
+- proxy: http://182.52.136.76:8080
+  protocol: http
+  ip: 182.52.136.76
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Phayao
+- proxy: http://1.4.141.44:80
+  protocol: http
+  ip: 1.4.141.44
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Phra Nakhon Si Ayutthaya
+- proxy: http://58.136.6.231:8080
+  protocol: http
+  ip: 58.136.6.231
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bangkok
+- proxy: http://182.53.202.217:8080
+  protocol: http
+  ip: 182.53.202.217
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bangkok
+- proxy: http://182.52.136.68:8080
+  protocol: http
+  ip: 182.52.136.68
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Phayao
+- proxy: socks5://123.253.63.219:1214
+  protocol: socks5
+  ip: 123.253.63.219
+  port: 1214
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Unknown
+- proxy: http://125.25.167.202:80
+  protocol: http
+  ip: 125.25.167.202
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Lampang
+- proxy: http://182.52.113.61:80
+  protocol: http
+  ip: 182.52.113.61
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bacho
+- proxy: http://1.4.141.40:80
+  protocol: http
+  ip: 1.4.141.40
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Phra Nakhon Si Ayutthaya
+- proxy: socks5://123.253.63.144:1297
+  protocol: socks5
+  ip: 123.253.63.144
+  port: 1297
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Unknown
+- proxy: socks5://123.253.63.85:1243
+  protocol: socks5
+  ip: 123.253.63.85
+  port: 1243
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Unknown
+- proxy: socks5://123.253.63.216:1296
+  protocol: socks5
+  ip: 123.253.63.216
+  port: 1296
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Unknown
+- proxy: http://125.25.167.124:8080
+  protocol: http
+  ip: 125.25.167.124
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Lampang
+- proxy: http://1.4.141.34:80
+  protocol: http
+  ip: 1.4.141.34
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Phra Nakhon Si Ayutthaya
+- proxy: http://1.20.101.23:80
+  protocol: http
+  ip: 1.20.101.23
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bangkok
+- proxy: http://182.52.136.70:80
+  protocol: http
+  ip: 182.52.136.70
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Phayao
+- proxy: socks5://123.253.63.76:1119
+  protocol: socks5
+  ip: 123.253.63.76
+  port: 1119
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Unknown
+- proxy: http://1.2.248.41:80
+  protocol: http
+  ip: 1.2.248.41
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bangkok
+- proxy: http://180.180.156.96:8080
+  protocol: http
+  ip: 180.180.156.96
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Songkhla
+- proxy: http://1.10.248.195:80
+  protocol: http
+  ip: 1.10.248.195
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Nakhon Pathom
+- proxy: socks5://123.253.63.90:1246
+  protocol: socks5
+  ip: 123.253.63.90
+  port: 1246
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Unknown
+- proxy: socks5://123.253.63.85:1188
+  protocol: socks5
+  ip: 123.253.63.85
+  port: 1188
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Unknown
+- proxy: socks5://123.253.63.148:1161
+  protocol: socks5
+  ip: 123.253.63.148
+  port: 1161
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Unknown
+- proxy: http://125.25.167.135:8080
+  protocol: http
+  ip: 125.25.167.135
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Lampang
+- proxy: http://49.48.88.132:8080
+  protocol: http
+  ip: 49.48.88.132
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Buriram
+- proxy: http://171.4.67.22:8080
+  protocol: http
+  ip: 171.4.67.22
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Lampang
+- proxy: http://1.20.101.27:8080
+  protocol: http
+  ip: 1.20.101.27
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bangkok
+- proxy: http://203.150.172.151:8080
+  protocol: http
+  ip: 203.150.172.151
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Khlong Luang
+- proxy: http://1.20.101.20:80
+  protocol: http
+  ip: 1.20.101.20
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bangkok
+- proxy: http://180.180.156.126:8080
+  protocol: http
+  ip: 180.180.156.126
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Songkhla
+- proxy: http://183.88.218.225:8080
+  protocol: http
+  ip: 183.88.218.225
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Nakhon Pathom
+- proxy: socks5://123.253.63.44:1323
+  protocol: socks5
+  ip: 123.253.63.44
+  port: 1323
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Unknown
+- proxy: http://1.20.178.212:80
+  protocol: http
+  ip: 1.20.178.212
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bangkok
+- proxy: http://1.20.101.25:8080
+  protocol: http
+  ip: 1.20.101.25
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bangkok
+- proxy: socks5://123.253.63.4:1212
+  protocol: socks5
+  ip: 123.253.63.4
+  port: 1212
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Unknown
+- proxy: socks5://123.253.63.219:1135
+  protocol: socks5
+  ip: 123.253.63.219
+  port: 1135
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Unknown
+- proxy: http://180.180.156.74:8080
+  protocol: http
+  ip: 180.180.156.74
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Songkhla
+- proxy: http://113.53.29.159:80
+  protocol: http
+  ip: 113.53.29.159
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Nakhon Sawan
+- proxy: socks5://123.253.63.80:1141
+  protocol: socks5
+  ip: 123.253.63.80
+  port: 1141
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Unknown
+- proxy: http://113.53.29.143:80
+  protocol: http
+  ip: 113.53.29.143
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Nakhon Sawan
+- proxy: http://184.82.164.82:8080
+  protocol: http
+  ip: 184.82.164.82
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Nakhon Ratchasima
+- proxy: http://101.51.121.149:8080
+  protocol: http
+  ip: 101.51.121.149
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Ubon Ratchathani
+- proxy: http://125.25.167.187:80
+  protocol: http
+  ip: 125.25.167.187
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Lampang
+- proxy: http://1.10.248.239:8080
+  protocol: http
+  ip: 1.10.248.239
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Nakhon Pathom
+- proxy: http://1.20.101.19:8080
+  protocol: http
+  ip: 1.20.101.19
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bangkok
+- proxy: http://1.20.101.17:8080
+  protocol: http
+  ip: 1.20.101.17
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bangkok
+- proxy: socks5://123.253.63.60:1150
+  protocol: socks5
+  ip: 123.253.63.60
+  port: 1150
   https: false
   anonymity: transparent
   score: 1
@@ -558,16 +1568,6 @@
   geolocation:
     country: TH
     city: Bangkok
-- proxy: http://113.53.29.212:80
-  protocol: http
-  ip: 113.53.29.212
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Nakhon Sawan
 - proxy: socks5://123.253.63.62:1304
   protocol: socks5
   ip: 123.253.63.62
@@ -578,16 +1578,6 @@
   geolocation:
     country: TH
     city: Unknown
-- proxy: http://182.52.136.44:80
-  protocol: http
-  ip: 182.52.136.44
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Phayao
 - proxy: socks5://123.253.63.155:1269
   protocol: socks5
   ip: 123.253.63.155
@@ -618,30 +1608,10 @@
   geolocation:
     country: TH
     city: Unknown
-- proxy: socks5://123.253.63.104:1274
-  protocol: socks5
-  ip: 123.253.63.104
-  port: 1274
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Unknown
 - proxy: socks5://123.253.63.38:1083
   protocol: socks5
   ip: 123.253.63.38
   port: 1083
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Unknown
-- proxy: socks5://123.253.63.219:1175
-  protocol: socks5
-  ip: 123.253.63.219
-  port: 1175
   https: false
   anonymity: transparent
   score: 1
@@ -658,16 +1628,6 @@
   geolocation:
     country: TH
     city: Unknown
-- proxy: socks5://123.253.63.251:1155
-  protocol: socks5
-  ip: 123.253.63.251
-  port: 1155
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Unknown
 - proxy: socks5://123.253.63.42:1088
   protocol: socks5
   ip: 123.253.63.42
@@ -678,36 +1638,6 @@
   geolocation:
     country: TH
     city: Unknown
-- proxy: socks5://123.253.63.85:1188
-  protocol: socks5
-  ip: 123.253.63.85
-  port: 1188
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Unknown
-- proxy: http://114.131.74.26:8080
-  protocol: http
-  ip: 114.131.74.26
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Unknown
-- proxy: http://1.0.171.213:8080
-  protocol: http
-  ip: 1.0.171.213
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Phra Phutthabat
 - proxy: socks5://123.253.63.42:1081
   protocol: socks5
   ip: 123.253.63.42
@@ -738,16 +1668,6 @@
   geolocation:
     country: TH
     city: Unknown
-- proxy: http://180.180.156.126:80
-  protocol: http
-  ip: 180.180.156.126
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Songkhla
 - proxy: socks5://123.253.63.158:1261
   protocol: socks5
   ip: 123.253.63.158
@@ -758,16 +1678,6 @@
   geolocation:
     country: TH
     city: Unknown
-- proxy: http://182.53.202.229:80
-  protocol: http
-  ip: 182.53.202.229
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Bangkok
 - proxy: socks5://8.213.222.247:9091
   protocol: socks5
   ip: 8.213.222.247
@@ -788,26 +1698,6 @@
   geolocation:
     country: TH
     city: Bangkok
-- proxy: socks5://123.253.63.43:1283
-  protocol: socks5
-  ip: 123.253.63.43
-  port: 1283
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Unknown
-- proxy: http://1.4.141.44:8080
-  protocol: http
-  ip: 1.4.141.44
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Phra Nakhon Si Ayutthaya
 - proxy: socks5://8.213.222.247:8118
   protocol: socks5
   ip: 8.213.222.247
@@ -828,16 +1718,6 @@
   geolocation:
     country: TH
     city: Unknown
-- proxy: http://1.10.248.235:8080
-  protocol: http
-  ip: 1.10.248.235
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Nakhon Pathom
 - proxy: socks5://123.253.63.35:1193
   protocol: socks5
   ip: 123.253.63.35
@@ -848,16 +1728,6 @@
   geolocation:
     country: TH
     city: Unknown
-- proxy: http://182.52.136.41:8080
-  protocol: http
-  ip: 182.52.136.41
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Phayao
 - proxy: socks5://123.253.63.238:1228
   protocol: socks5
   ip: 123.253.63.238
@@ -888,16 +1758,6 @@
   geolocation:
     country: TH
     city: Unknown
-- proxy: http://1.10.248.240:8080
-  protocol: http
-  ip: 1.10.248.240
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Nakhon Pathom
 - proxy: socks5://123.253.63.144:1312
   protocol: socks5
   ip: 123.253.63.144
@@ -918,70 +1778,10 @@
   geolocation:
     country: TH
     city: Unknown
-- proxy: http://182.53.141.43:8081
-  protocol: http
-  ip: 182.53.141.43
-  port: 8081
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Ranong
-- proxy: http://1.20.101.18:8080
-  protocol: http
-  ip: 1.20.101.18
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Bangkok
-- proxy: http://180.180.156.69:80
-  protocol: http
-  ip: 180.180.156.69
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Songkhla
-- proxy: http://180.180.217.53:80
-  protocol: http
-  ip: 180.180.217.53
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Bangkok
-- proxy: http://182.52.136.59:443
-  protocol: http
-  ip: 182.52.136.59
-  port: 443
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Phayao
 - proxy: socks5://123.253.63.179:1101
   protocol: socks5
   ip: 123.253.63.179
   port: 1101
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Unknown
-- proxy: socks5://123.253.63.85:1185
-  protocol: socks5
-  ip: 123.253.63.85
-  port: 1185
   https: false
   anonymity: transparent
   score: 1
@@ -998,26 +1798,6 @@
   geolocation:
     country: TH
     city: Unknown
-- proxy: http://1.10.248.237:8080
-  protocol: http
-  ip: 1.10.248.237
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Nakhon Pathom
-- proxy: http://113.53.29.68:80
-  protocol: http
-  ip: 113.53.29.68
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Nakhon Sawan
 - proxy: socks5://123.253.63.185:1301
   protocol: socks5
   ip: 123.253.63.185
@@ -1028,26 +1808,6 @@
   geolocation:
     country: TH
     city: Unknown
-- proxy: http://182.52.136.32:8080
-  protocol: http
-  ip: 182.52.136.32
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Phayao
-- proxy: http://180.180.217.52:80
-  protocol: http
-  ip: 180.180.217.52
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Bangkok
 - proxy: socks5://123.253.63.4:1115
   protocol: socks5
   ip: 123.253.63.4
@@ -1068,76 +1828,6 @@
   geolocation:
     country: TH
     city: Unknown
-- proxy: http://1.20.101.24:80
-  protocol: http
-  ip: 1.20.101.24
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Bangkok
-- proxy: socks5://123.253.63.76:1162
-  protocol: socks5
-  ip: 123.253.63.76
-  port: 1162
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Unknown
-- proxy: http://1.20.178.212:8080
-  protocol: http
-  ip: 1.20.178.212
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Bangkok
-- proxy: http://1.20.101.16:8080
-  protocol: http
-  ip: 1.20.101.16
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Bangkok
-- proxy: http://180.180.156.74:8080
-  protocol: http
-  ip: 180.180.156.74
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Songkhla
-- proxy: http://103.10.228.119:8080
-  protocol: http
-  ip: 103.10.228.119
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Bangkok
-- proxy: http://1.10.248.240:80
-  protocol: http
-  ip: 1.10.248.240
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Nakhon Pathom
 - proxy: socks5://123.253.63.212:1103
   protocol: socks5
   ip: 123.253.63.212
@@ -1148,36 +1838,6 @@
   geolocation:
     country: TH
     city: Unknown
-- proxy: socks5://123.253.63.62:1275
-  protocol: socks5
-  ip: 123.253.63.62
-  port: 1275
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Unknown
-- proxy: socks5://114.131.76.65:1080
-  protocol: socks5
-  ip: 114.131.76.65
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Unknown
-- proxy: http://183.88.213.178:8080
-  protocol: http
-  ip: 183.88.213.178
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Rayong
 - proxy: socks5://123.253.63.211:1262
   protocol: socks5
   ip: 123.253.63.211
@@ -1188,26 +1848,6 @@
   geolocation:
     country: TH
     city: Unknown
-- proxy: http://1.10.248.237:80
-  protocol: http
-  ip: 1.10.248.237
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Nakhon Pathom
-- proxy: http://180.180.156.69:8080
-  protocol: http
-  ip: 180.180.156.69
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Songkhla
 - proxy: socks5://123.253.63.148:1236
   protocol: socks5
   ip: 123.253.63.148
@@ -1218,76 +1858,6 @@
   geolocation:
     country: TH
     city: Unknown
-- proxy: http://1.20.101.26:80
-  protocol: http
-  ip: 1.20.101.26
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Bangkok
-- proxy: http://1.10.248.249:80
-  protocol: http
-  ip: 1.10.248.249
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Nakhon Pathom
-- proxy: http://113.53.29.135:80
-  protocol: http
-  ip: 113.53.29.135
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Nakhon Sawan
-- proxy: http://1.1.189.58:8080
-  protocol: http
-  ip: 1.1.189.58
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Sakon Nakhon
-- proxy: http://125.25.167.199:443
-  protocol: http
-  ip: 125.25.167.199
-  port: 443
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Lampang
-- proxy: http://113.53.29.159:8080
-  protocol: http
-  ip: 113.53.29.159
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Nakhon Sawan
-- proxy: socks5://1.1.180.176:1080
-  protocol: socks5
-  ip: 1.1.180.176
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Nonthaburi
 - proxy: socks5://1.10.186.131:1080
   protocol: socks5
   ip: 1.10.186.131
@@ -1298,50 +1868,10 @@
   geolocation:
     country: TH
     city: Lopburi
-- proxy: socks5://118.174.196.205:1080
-  protocol: socks5
-  ip: 118.174.196.205
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Rawai
-- proxy: socks5://171.100.45.73:1080
-  protocol: socks5
-  ip: 171.100.45.73
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Bangkok
-- proxy: socks5://61.91.180.10:1080
-  protocol: socks5
-  ip: 61.91.180.10
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Bangkok
 - proxy: socks5://123.253.63.153:1142
   protocol: socks5
   ip: 123.253.63.153
   port: 1142
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Unknown
-- proxy: socks5://123.253.63.85:1255
-  protocol: socks5
-  ip: 123.253.63.85
-  port: 1255
   https: false
   anonymity: transparent
   score: 1
@@ -1408,16 +1938,6 @@
   geolocation:
     country: TH
     city: Unknown
-- proxy: socks5://123.253.63.148:1161
-  protocol: socks5
-  ip: 123.253.63.148
-  port: 1161
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Unknown
 - proxy: socks5://123.253.63.77:1084
   protocol: socks5
   ip: 123.253.63.77
@@ -1428,30 +1948,10 @@
   geolocation:
     country: TH
     city: Unknown
-- proxy: socks5://123.253.63.104:1083
-  protocol: socks5
-  ip: 123.253.63.104
-  port: 1083
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Unknown
 - proxy: socks5://123.253.63.80:1184
   protocol: socks5
   ip: 123.253.63.80
   port: 1184
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Unknown
-- proxy: socks5://123.253.63.104:1325
-  protocol: socks5
-  ip: 123.253.63.104
-  port: 1325
   https: false
   anonymity: transparent
   score: 1
@@ -1482,16 +1982,6 @@
   protocol: socks5
   ip: 123.253.63.251
   port: 1279
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Unknown
-- proxy: socks5://123.253.63.38:1179
-  protocol: socks5
-  ip: 123.253.63.38
-  port: 1179
   https: false
   anonymity: transparent
   score: 1
@@ -1598,30 +2088,10 @@
   geolocation:
     country: TH
     city: Unknown
-- proxy: socks5://123.253.63.238:1096
-  protocol: socks5
-  ip: 123.253.63.238
-  port: 1096
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Unknown
 - proxy: socks5://123.253.63.155:1095
   protocol: socks5
   ip: 123.253.63.155
   port: 1095
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Unknown
-- proxy: socks5://123.253.63.80:1141
-  protocol: socks5
-  ip: 123.253.63.80
-  port: 1141
   https: false
   anonymity: transparent
   score: 1
@@ -1698,16 +2168,6 @@
   geolocation:
     country: TH
     city: Unknown
-- proxy: socks5://123.253.63.212:1287
-  protocol: socks5
-  ip: 123.253.63.212
-  port: 1287
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Unknown
 - proxy: socks5://123.253.63.148:1278
   protocol: socks5
   ip: 123.253.63.148
@@ -1722,16 +2182,6 @@
   protocol: socks5
   ip: 123.253.63.35
   port: 1197
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Unknown
-- proxy: socks5://123.253.63.34:1231
-  protocol: socks5
-  ip: 123.253.63.34
-  port: 1231
   https: false
   anonymity: transparent
   score: 1
@@ -1758,30 +2208,10 @@
   geolocation:
     country: TH
     city: Unknown
-- proxy: socks5://123.253.63.155:1138
-  protocol: socks5
-  ip: 123.253.63.155
-  port: 1138
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Unknown
 - proxy: socks5://123.253.63.58:1198
   protocol: socks5
   ip: 123.253.63.58
   port: 1198
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Unknown
-- proxy: socks5://123.253.63.174:1104
-  protocol: socks5
-  ip: 123.253.63.174
-  port: 1104
   https: false
   anonymity: transparent
   score: 1
@@ -1868,60 +2298,10 @@
   geolocation:
     country: TH
     city: Unknown
-- proxy: socks5://123.253.63.43:1313
-  protocol: socks5
-  ip: 123.253.63.43
-  port: 1313
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Unknown
-- proxy: socks5://8.213.215.187:6666
-  protocol: socks5
-  ip: 8.213.215.187
-  port: 6666
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Bangkok
-- proxy: socks5://8.213.215.187:194
-  protocol: socks5
-  ip: 8.213.215.187
-  port: 194
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Bangkok
-- proxy: socks5://8.213.215.187:8081
-  protocol: socks5
-  ip: 8.213.215.187
-  port: 8081
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Bangkok
 - proxy: socks5://123.253.63.178:1090
   protocol: socks5
   ip: 123.253.63.178
   port: 1090
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Unknown
-- proxy: socks5://123.253.63.76:1130
-  protocol: socks5
-  ip: 123.253.63.76
-  port: 1130
   https: false
   anonymity: transparent
   score: 1
@@ -1958,26 +2338,6 @@
   geolocation:
     country: TH
     city: Unknown
-- proxy: socks5://123.253.63.62:1240
-  protocol: socks5
-  ip: 123.253.63.62
-  port: 1240
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Unknown
-- proxy: socks5://123.253.63.76:1147
-  protocol: socks5
-  ip: 123.253.63.76
-  port: 1147
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Unknown
 - proxy: socks5://123.253.63.217:1102
   protocol: socks5
   ip: 123.253.63.217
@@ -2008,16 +2368,6 @@
   geolocation:
     country: TH
     city: Unknown
-- proxy: socks5://123.253.63.153:1110
-  protocol: socks5
-  ip: 123.253.63.153
-  port: 1110
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Unknown
 - proxy: socks5://123.253.63.243:1093
   protocol: socks5
   ip: 123.253.63.243
@@ -2042,16 +2392,6 @@
   protocol: socks5
   ip: 123.253.63.177
   port: 1082
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Unknown
-- proxy: socks5://123.253.63.35:1111
-  protocol: socks5
-  ip: 123.253.63.35
-  port: 1111
   https: false
   anonymity: transparent
   score: 1
@@ -2188,16 +2528,6 @@
   geolocation:
     country: TH
     city: Unknown
-- proxy: socks5://123.253.63.43:1310
-  protocol: socks5
-  ip: 123.253.63.43
-  port: 1310
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Unknown
 - proxy: socks5://123.253.63.29:1172
   protocol: socks5
   ip: 123.253.63.29
@@ -2321,26 +2651,6 @@
 - proxy: socks5://123.253.63.177:1235
   protocol: socks5
   ip: 123.253.63.177
-  port: 1235
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Unknown
-- proxy: socks5://123.253.63.216:1235
-  protocol: socks5
-  ip: 123.253.63.216
-  port: 1235
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Unknown
-- proxy: socks5://123.253.63.219:1235
-  protocol: socks5
-  ip: 123.253.63.219
   port: 1235
   https: false
   anonymity: transparent
@@ -2508,206 +2818,6 @@
   geolocation:
     country: TH
     city: Bangkok
-- proxy: http://171.4.67.22:8080
-  protocol: http
-  ip: 171.4.67.22
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Lampang
-- proxy: http://182.52.136.46:80
-  protocol: http
-  ip: 182.52.136.46
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Phayao
-- proxy: http://125.25.167.124:80
-  protocol: http
-  ip: 125.25.167.124
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Lampang
-- proxy: http://125.25.167.208:80
-  protocol: http
-  ip: 125.25.167.208
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Lampang
-- proxy: http://118.172.184.25:8180
-  protocol: http
-  ip: 118.172.184.25
-  port: 8180
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Si Racha
-- proxy: http://101.51.55.153:8080
-  protocol: http
-  ip: 101.51.55.153
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Bangkok
-- proxy: http://1.4.141.66:8080
-  protocol: http
-  ip: 1.4.141.66
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Phra Nakhon Si Ayutthaya
-- proxy: http://125.25.167.196:8080
-  protocol: http
-  ip: 125.25.167.196
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Lampang
-- proxy: http://125.27.192.162:8081
-  protocol: http
-  ip: 125.27.192.162
-  port: 8081
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Nakhon Pathom
-- proxy: http://125.25.167.132:8080
-  protocol: http
-  ip: 125.25.167.132
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Lampang
-- proxy: http://1.20.101.18:80
-  protocol: http
-  ip: 1.20.101.18
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Bangkok
-- proxy: http://203.150.166.170:8080
-  protocol: http
-  ip: 203.150.166.170
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Bangkok
-- proxy: http://182.53.197.41:3128
-  protocol: http
-  ip: 182.53.197.41
-  port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Bang Racham
-- proxy: http://1.10.185.111:443
-  protocol: http
-  ip: 1.10.185.111
-  port: 443
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Lopburi
-- proxy: http://180.180.156.117:80
-  protocol: http
-  ip: 180.180.156.117
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Songkhla
-- proxy: http://210.86.172.190:8080
-  protocol: http
-  ip: 210.86.172.190
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Bangkok
-- proxy: http://1.4.141.40:80
-  protocol: http
-  ip: 1.4.141.40
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Phra Nakhon Si Ayutthaya
-- proxy: http://182.52.113.105:80
-  protocol: http
-  ip: 182.52.113.105
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Bacho
-- proxy: http://125.25.167.129:80
-  protocol: http
-  ip: 125.25.167.129
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Lampang
-- proxy: http://125.25.167.199:80
-  protocol: http
-  ip: 125.25.167.199
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Lampang
 - proxy: http://182.52.136.76:80
   protocol: http
   ip: 182.52.136.76
@@ -2718,49 +2828,29 @@
   geolocation:
     country: TH
     city: Phayao
-- proxy: http://1.4.141.66:80
+- proxy: http://1.20.178.201:80
   protocol: http
-  ip: 1.4.141.66
+  ip: 1.20.178.201
   port: 80
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: TH
-    city: Phra Nakhon Si Ayutthaya
-- proxy: http://113.53.29.222:80
+    city: Bangkok
+- proxy: http://1.0.171.213:8080
   protocol: http
-  ip: 113.53.29.222
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Nakhon Sawan
-- proxy: http://203.150.128.7:8080
-  protocol: http
-  ip: 203.150.128.7
+  ip: 1.0.171.213
   port: 8080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: TH
-    city: Unknown
-- proxy: http://182.52.113.74:80
+    city: Phra Phutthabat
+- proxy: http://180.180.156.126:80
   protocol: http
-  ip: 182.52.113.74
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Bacho
-- proxy: http://180.180.156.53:80
-  protocol: http
-  ip: 180.180.156.53
+  ip: 180.180.156.126
   port: 80
   https: false
   anonymity: transparent
@@ -2768,69 +2858,9 @@
   geolocation:
     country: TH
     city: Songkhla
-- proxy: http://182.52.149.42:80
+- proxy: http://180.180.156.96:80
   protocol: http
-  ip: 182.52.149.42
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Bangkok
-- proxy: http://113.53.29.143:8080
-  protocol: http
-  ip: 113.53.29.143
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Nakhon Sawan
-- proxy: http://1.10.248.242:80
-  protocol: http
-  ip: 1.10.248.242
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Nakhon Pathom
-- proxy: http://203.150.128.214:8080
-  protocol: http
-  ip: 203.150.128.214
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Unknown
-- proxy: http://58.8.255.138:8080
-  protocol: http
-  ip: 58.8.255.138
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Bangkok
-- proxy: http://1.10.248.238:80
-  protocol: http
-  ip: 1.10.248.238
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Nakhon Pathom
-- proxy: http://180.180.156.95:80
-  protocol: http
-  ip: 180.180.156.95
+  ip: 180.180.156.96
   port: 80
   https: false
   anonymity: transparent
@@ -2838,116 +2868,16 @@
   geolocation:
     country: TH
     city: Songkhla
-- proxy: http://124.121.6.222:8080
+- proxy: http://1.10.185.111:443
   protocol: http
-  ip: 124.121.6.222
-  port: 8080
+  ip: 1.10.185.111
+  port: 443
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: TH
-    city: Buriram
-- proxy: http://182.53.202.220:8080
-  protocol: http
-  ip: 182.53.202.220
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Bangkok
-- proxy: http://58.136.6.231:8080
-  protocol: http
-  ip: 58.136.6.231
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Bangkok
-- proxy: http://125.25.167.128:80
-  protocol: http
-  ip: 125.25.167.128
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Lampang
-- proxy: http://1.20.101.17:80
-  protocol: http
-  ip: 1.20.101.17
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Bangkok
-- proxy: http://1.10.248.248:80
-  protocol: http
-  ip: 1.10.248.248
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Nakhon Pathom
-- proxy: http://113.53.29.204:80
-  protocol: http
-  ip: 113.53.29.204
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Nakhon Sawan
-- proxy: http://118.172.43.253:80
-  protocol: http
-  ip: 118.172.43.253
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Bangkok
-- proxy: http://110.49.53.69:8081
-  protocol: http
-  ip: 110.49.53.69
-  port: 8081
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Chon Buri
-- proxy: http://203.150.172.151:8080
-  protocol: http
-  ip: 203.150.172.151
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Khlong Luang
-- proxy: http://113.53.29.245:80
-  protocol: http
-  ip: 113.53.29.245
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Nakhon Sawan
+    city: Lopburi
 - proxy: http://125.25.33.137:8080
   protocol: http
   ip: 125.25.33.137
@@ -2958,29 +2888,9 @@
   geolocation:
     country: TH
     city: Lamphun
-- proxy: http://1.4.141.34:80
+- proxy: http://1.20.101.17:80
   protocol: http
-  ip: 1.4.141.34
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Phra Nakhon Si Ayutthaya
-- proxy: http://125.25.43.202:8080
-  protocol: http
-  ip: 125.25.43.202
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Chon Buri
-- proxy: http://182.53.202.217:80
-  protocol: http
-  ip: 182.53.202.217
+  ip: 1.20.101.17
   port: 80
   https: false
   anonymity: transparent
@@ -2988,6 +2898,326 @@
   geolocation:
     country: TH
     city: Bangkok
+- proxy: http://125.25.167.208:80
+  protocol: http
+  ip: 125.25.167.208
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Lampang
+- proxy: http://83.118.60.147:8213
+  protocol: http
+  ip: 83.118.60.147
+  port: 8213
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bangkok
+- proxy: http://1.10.248.235:80
+  protocol: http
+  ip: 1.10.248.235
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Nakhon Pathom
+- proxy: http://182.52.149.42:80
+  protocol: http
+  ip: 182.52.149.42
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bangkok
+- proxy: http://182.52.113.74:80
+  protocol: http
+  ip: 182.52.113.74
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bacho
+- proxy: http://161.246.52.56:3128
+  protocol: http
+  ip: 161.246.52.56
+  port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Unknown
+- proxy: http://1.20.101.15:80
+  protocol: http
+  ip: 1.20.101.15
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bangkok
+- proxy: http://180.180.217.53:80
+  protocol: http
+  ip: 180.180.217.53
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bangkok
+- proxy: http://1.1.189.58:8080
+  protocol: http
+  ip: 1.1.189.58
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Sakon Nakhon
+- proxy: http://1.4.141.66:80
+  protocol: http
+  ip: 1.4.141.66
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Phra Nakhon Si Ayutthaya
+- proxy: http://110.164.128.124:8080
+  protocol: http
+  ip: 110.164.128.124
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Chiang Mai
+- proxy: http://180.180.156.69:80
+  protocol: http
+  ip: 180.180.156.69
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Songkhla
+- proxy: http://125.25.167.199:443
+  protocol: http
+  ip: 125.25.167.199
+  port: 443
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Lampang
+- proxy: http://1.20.101.20:8080
+  protocol: http
+  ip: 1.20.101.20
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bangkok
+- proxy: http://180.180.156.74:80
+  protocol: http
+  ip: 180.180.156.74
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Songkhla
+- proxy: http://182.52.113.106:8080
+  protocol: http
+  ip: 182.52.113.106
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bacho
+- proxy: http://182.52.136.41:80
+  protocol: http
+  ip: 182.52.136.41
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Phayao
+- proxy: http://1.20.178.212:443
+  protocol: http
+  ip: 1.20.178.212
+  port: 443
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bangkok
+- proxy: http://182.52.113.61:443
+  protocol: http
+  ip: 182.52.113.61
+  port: 443
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bacho
+- proxy: http://180.180.217.52:80
+  protocol: http
+  ip: 180.180.217.52
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bangkok
+- proxy: http://113.53.29.48:80
+  protocol: http
+  ip: 113.53.29.48
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Nakhon Sawan
+- proxy: http://1.10.248.237:80
+  protocol: http
+  ip: 1.10.248.237
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Nakhon Pathom
+- proxy: http://182.52.229.165:8080
+  protocol: http
+  ip: 182.52.229.165
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bangkok
+- proxy: http://125.25.167.188:80
+  protocol: http
+  ip: 125.25.167.188
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Lampang
+- proxy: http://180.180.156.111:80
+  protocol: http
+  ip: 180.180.156.111
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Songkhla
+- proxy: http://113.53.29.143:8080
+  protocol: http
+  ip: 113.53.29.143
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Nakhon Sawan
+- proxy: http://125.25.167.199:80
+  protocol: http
+  ip: 125.25.167.199
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Lampang
+- proxy: http://113.53.29.245:8080
+  protocol: http
+  ip: 113.53.29.245
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Nakhon Sawan
+- proxy: http://43.251.205.146:8080
+  protocol: http
+  ip: 43.251.205.146
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bangkok
+- proxy: http://1.20.178.200:8080
+  protocol: http
+  ip: 1.20.178.200
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bangkok
+- proxy: http://118.172.43.253:80
+  protocol: http
+  ip: 118.172.43.253
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bangkok
+- proxy: http://125.25.167.128:443
+  protocol: http
+  ip: 125.25.167.128
+  port: 443
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Lampang
 - proxy: http://118.173.233.203:80
   protocol: http
   ip: 118.173.233.203
@@ -2998,16 +3228,256 @@
   geolocation:
     country: TH
     city: Bangkok
-- proxy: http://171.103.248.147:1080
+- proxy: http://171.5.20.30:8080
   protocol: http
-  ip: 171.103.248.147
-  port: 1080
+  ip: 171.5.20.30
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Phuket
+- proxy: http://182.52.113.71:80
+  protocol: http
+  ip: 182.52.113.71
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bacho
+- proxy: http://180.180.156.68:80
+  protocol: http
+  ip: 180.180.156.68
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Songkhla
+- proxy: http://1.4.141.80:80
+  protocol: http
+  ip: 1.4.141.80
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Phra Nakhon Si Ayutthaya
+- proxy: http://180.180.123.40:8080
+  protocol: http
+  ip: 180.180.123.40
+  port: 8080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: TH
     city: Bangkok
+- proxy: http://203.150.166.174:8080
+  protocol: http
+  ip: 203.150.166.174
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bangkok
+- proxy: http://125.25.167.128:8080
+  protocol: http
+  ip: 125.25.167.128
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Lampang
+- proxy: http://101.51.55.153:8080
+  protocol: http
+  ip: 101.51.55.153
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bangkok
+- proxy: http://125.25.167.208:8080
+  protocol: http
+  ip: 125.25.167.208
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Lampang
+- proxy: http://1.4.141.42:80
+  protocol: http
+  ip: 1.4.141.42
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Phra Nakhon Si Ayutthaya
+- proxy: http://1.10.248.239:80
+  protocol: http
+  ip: 1.10.248.239
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Nakhon Pathom
+- proxy: http://171.103.19.126:8080
+  protocol: http
+  ip: 171.103.19.126
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Nakhon Ratchasima
+- proxy: http://1.4.141.40:8080
+  protocol: http
+  ip: 1.4.141.40
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Phra Nakhon Si Ayutthaya
+- proxy: http://223.207.102.130:8080
+  protocol: http
+  ip: 223.207.102.130
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Loei
+- proxy: http://113.53.29.142:8080
+  protocol: http
+  ip: 113.53.29.142
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Nakhon Sawan
+- proxy: http://182.52.113.109:80
+  protocol: http
+  ip: 182.52.113.109
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bacho
+- proxy: http://1.4.195.14:8080
+  protocol: http
+  ip: 1.4.195.14
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Sing Buri
+- proxy: http://113.53.29.222:80
+  protocol: http
+  ip: 113.53.29.222
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Nakhon Sawan
+- proxy: http://58.8.255.138:8080
+  protocol: http
+  ip: 58.8.255.138
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bangkok
+- proxy: http://101.51.131.47:8080
+  protocol: http
+  ip: 101.51.131.47
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bangkok
+- proxy: http://203.150.128.7:8080
+  protocol: http
+  ip: 203.150.128.7
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Unknown
+- proxy: http://49.48.84.198:8080
+  protocol: http
+  ip: 49.48.84.198
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Huai Thalaeng
+- proxy: http://103.10.228.119:8080
+  protocol: http
+  ip: 103.10.228.119
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bangkok
+- proxy: http://1.20.101.19:443
+  protocol: http
+  ip: 1.20.101.19
+  port: 443
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bangkok
+- proxy: http://180.180.156.92:8080
+  protocol: http
+  ip: 180.180.156.92
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Songkhla
 - proxy: http://49.48.83.45:8080
   protocol: http
   ip: 49.48.83.45
@@ -3018,36 +3488,66 @@
   geolocation:
     country: TH
     city: Nakhon Ratchasima
-- proxy: http://182.52.136.68:8080
+- proxy: http://180.180.217.52:8080
   protocol: http
-  ip: 182.52.136.68
+  ip: 180.180.217.52
   port: 8080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: TH
-    city: Phayao
-- proxy: http://118.174.65.27:8080
+    city: Bangkok
+- proxy: http://1.179.148.9:55636
   protocol: http
-  ip: 118.174.65.27
-  port: 8080
+  ip: 1.179.148.9
+  port: 55636
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: TH
-    city: Ban Min Buri
-- proxy: http://182.52.136.39:80
+    city: Changwat Sara Buri
+- proxy: http://180.180.156.70:80
   protocol: http
-  ip: 182.52.136.39
+  ip: 180.180.156.70
   port: 80
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: TH
-    city: Phayao
+    city: Songkhla
+- proxy: http://61.7.143.134:1080
+  protocol: http
+  ip: 61.7.143.134
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bangkok
+- proxy: http://110.49.11.50:8080
+  protocol: http
+  ip: 110.49.11.50
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bangkok
+- proxy: http://184.82.130.44:8080
+  protocol: http
+  ip: 184.82.130.44
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bangkok
 - proxy: http://147.50.227.121:18081
   protocol: http
   ip: 147.50.227.121
@@ -3058,49 +3558,59 @@
   geolocation:
     country: TH
     city: Unknown
-- proxy: http://223.205.177.16:8080
+- proxy: http://1.10.186.131:1080
   protocol: http
-  ip: 223.205.177.16
-  port: 8080
+  ip: 1.10.186.131
+  port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: TH
-    city: Ratchaburi
-- proxy: http://183.88.184.48:8080
+    city: Lopburi
+- proxy: http://171.103.248.147:1080
   protocol: http
-  ip: 183.88.184.48
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Bangkok
-- proxy: http://1.20.101.25:443
-  protocol: http
-  ip: 1.20.101.25
-  port: 443
+  ip: 171.103.248.147
+  port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: TH
     city: Bangkok
-- proxy: http://119.63.95.3:4153
+- proxy: http://183.89.102.70:8080
   protocol: http
-  ip: 119.63.95.3
-  port: 4153
+  ip: 183.89.102.70
+  port: 8080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: TH
-    city: Chanthaburi
-- proxy: http://1.20.178.208:80
+    city: Pak Kret
+- proxy: http://182.53.197.41:3128
   protocol: http
-  ip: 1.20.178.208
+  ip: 182.53.197.41
+  port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bang Racham
+- proxy: http://103.30.127.22:18081
+  protocol: http
+  ip: 103.30.127.22
+  port: 18081
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Unknown
+- proxy: http://1.20.178.221:80
+  protocol: http
+  ip: 1.20.178.221
   port: 80
   https: false
   anonymity: transparent
@@ -3108,6 +3618,136 @@
   geolocation:
     country: TH
     city: Bangkok
+- proxy: http://61.7.137.128:8080
+  protocol: http
+  ip: 61.7.137.128
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Ratchaburi
+- proxy: http://1.4.141.1:80
+  protocol: http
+  ip: 1.4.141.1
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Phra Nakhon Si Ayutthaya
+- proxy: http://182.53.202.229:80
+  protocol: http
+  ip: 182.53.202.229
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bangkok
+- proxy: http://1.10.248.226:80
+  protocol: http
+  ip: 1.10.248.226
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Nakhon Pathom
+- proxy: http://113.53.29.115:80
+  protocol: http
+  ip: 113.53.29.115
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Nakhon Sawan
+- proxy: http://125.25.167.129:80
+  protocol: http
+  ip: 125.25.167.129
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Lampang
+- proxy: http://159.192.138.170:8080
+  protocol: http
+  ip: 159.192.138.170
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bangkok
+- proxy: http://125.25.32.228:8080
+  protocol: http
+  ip: 125.25.32.228
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Lamphun
+- proxy: http://1.10.248.238:80
+  protocol: http
+  ip: 1.10.248.238
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Nakhon Pathom
+- proxy: http://1.4.214.178:8080
+  protocol: http
+  ip: 1.4.214.178
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bangkok
+- proxy: http://125.25.40.41:32650
+  protocol: http
+  ip: 125.25.40.41
+  port: 32650
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bangkok
+- proxy: http://1.20.101.34:8080
+  protocol: http
+  ip: 1.20.101.34
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bangkok
+- proxy: http://58.136.169.184:8080
+  protocol: http
+  ip: 58.136.169.184
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Udon Thani
 - proxy: http://223.205.110.208:8080
   protocol: http
   ip: 223.205.110.208
@@ -3128,379 +3768,9 @@
   geolocation:
     country: TH
     city: Bangkok
-- proxy: http://1.0.171.167:1080
+- proxy: http://1.1.176.87:1080
   protocol: http
-  ip: 1.0.171.167
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Phra Phutthabat
-- proxy: http://110.49.11.50:8080
-  protocol: http
-  ip: 110.49.11.50
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Bangkok
-- proxy: http://125.25.167.132:80
-  protocol: http
-  ip: 125.25.167.132
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Lampang
-- proxy: http://125.25.32.228:8080
-  protocol: http
-  ip: 125.25.32.228
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Lamphun
-- proxy: http://183.88.218.225:8080
-  protocol: http
-  ip: 183.88.218.225
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Nakhon Pathom
-- proxy: http://180.180.156.96:443
-  protocol: http
-  ip: 180.180.156.96
-  port: 443
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Songkhla
-- proxy: http://180.180.156.70:80
-  protocol: http
-  ip: 180.180.156.70
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Songkhla
-- proxy: http://1.4.141.10:80
-  protocol: http
-  ip: 1.4.141.10
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Phra Nakhon Si Ayutthaya
-- proxy: http://1.179.148.9:55636
-  protocol: http
-  ip: 1.179.148.9
-  port: 55636
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Changwat Sara Buri
-- proxy: http://125.25.167.164:80
-  protocol: http
-  ip: 125.25.167.164
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Lampang
-- proxy: http://1.20.178.251:80
-  protocol: http
-  ip: 1.20.178.251
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Bangkok
-- proxy: http://1.20.101.31:80
-  protocol: http
-  ip: 1.20.101.31
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Bangkok
-- proxy: http://103.30.127.22:18081
-  protocol: http
-  ip: 103.30.127.22
-  port: 18081
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Unknown
-- proxy: http://49.0.88.27:8080
-  protocol: http
-  ip: 49.0.88.27
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Phitsanulok
-- proxy: http://183.88.231.188:34599
-  protocol: http
-  ip: 183.88.231.188
-  port: 34599
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Bangkok
-- proxy: http://49.229.36.171:4153
-  protocol: http
-  ip: 49.229.36.171
-  port: 4153
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Kap Choeng
-- proxy: http://125.25.40.41:32650
-  protocol: http
-  ip: 125.25.40.41
-  port: 32650
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Bangkok
-- proxy: http://184.82.130.44:8080
-  protocol: http
-  ip: 184.82.130.44
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Bangkok
-- proxy: http://58.136.169.184:8080
-  protocol: http
-  ip: 58.136.169.184
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Udon Thani
-- proxy: http://49.229.36.213:4153
-  protocol: http
-  ip: 49.229.36.213
-  port: 4153
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Kap Choeng
-- proxy: http://1.20.101.35:8080
-  protocol: http
-  ip: 1.20.101.35
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Bangkok
-- proxy: http://113.53.29.143:80
-  protocol: http
-  ip: 113.53.29.143
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Nakhon Sawan
-- proxy: http://183.89.102.70:8080
-  protocol: http
-  ip: 183.89.102.70
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Pak Kret
-- proxy: http://1.20.178.251:8080
-  protocol: http
-  ip: 1.20.178.251
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Bangkok
-- proxy: http://1.20.101.25:80
-  protocol: http
-  ip: 1.20.101.25
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Bangkok
-- proxy: http://61.7.137.128:8080
-  protocol: http
-  ip: 61.7.137.128
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Ratchaburi
-- proxy: http://1.10.141.115:8080
-  protocol: http
-  ip: 1.10.141.115
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Lat Bua Luang
-- proxy: http://182.52.113.54:80
-  protocol: http
-  ip: 182.52.113.54
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Bacho
-- proxy: http://182.52.136.59:80
-  protocol: http
-  ip: 182.52.136.59
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Phayao
-- proxy: http://114.131.74.90:1080
-  protocol: http
-  ip: 114.131.74.90
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Unknown
-- proxy: http://1.20.178.200:8080
-  protocol: http
-  ip: 1.20.178.200
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Bangkok
-- proxy: http://171.5.20.30:8080
-  protocol: http
-  ip: 171.5.20.30
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Phuket
-- proxy: http://182.52.113.61:80
-  protocol: http
-  ip: 182.52.113.61
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Bacho
-- proxy: http://1.4.141.44:80
-  protocol: http
-  ip: 1.4.141.44
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Phra Nakhon Si Ayutthaya
-- proxy: http://1.10.248.241:443
-  protocol: http
-  ip: 1.10.248.241
-  port: 443
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Nakhon Pathom
-- proxy: http://113.53.29.74:80
-  protocol: http
-  ip: 113.53.29.74
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Nakhon Sawan
-- proxy: http://1.10.248.236:80
-  protocol: http
-  ip: 1.10.248.236
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Nakhon Pathom
-- proxy: http://1.1.176.212:1080
-  protocol: http
-  ip: 1.1.176.212
+  ip: 1.1.176.87
   port: 1080
   https: false
   anonymity: transparent
@@ -3508,36 +3778,6 @@
   geolocation:
     country: TH
     city: Nonthaburi
-- proxy: http://159.192.138.170:8080
-  protocol: http
-  ip: 159.192.138.170
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Bangkok
-- proxy: http://1.2.248.41:80
-  protocol: http
-  ip: 1.2.248.41
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Bangkok
-- proxy: http://1.4.214.178:8080
-  protocol: http
-  ip: 1.4.214.178
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Bangkok
 - proxy: http://182.52.136.68:80
   protocol: http
   ip: 182.52.136.68
@@ -3548,16 +3788,106 @@
   geolocation:
     country: TH
     city: Phayao
-- proxy: http://180.180.156.74:80
+- proxy: http://183.88.240.139:4153
   protocol: http
-  ip: 180.180.156.74
+  ip: 183.88.240.139
+  port: 4153
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Chon Buri
+- proxy: http://1.20.101.34:80
+  protocol: http
+  ip: 1.20.101.34
   port: 80
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: TH
-    city: Songkhla
+    city: Bangkok
+- proxy: http://125.25.167.124:80
+  protocol: http
+  ip: 125.25.167.124
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Lampang
+- proxy: http://118.174.65.27:8080
+  protocol: http
+  ip: 118.174.65.27
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Ban Min Buri
+- proxy: http://125.25.167.196:80
+  protocol: http
+  ip: 125.25.167.196
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Lampang
+- proxy: http://49.0.88.27:8080
+  protocol: http
+  ip: 49.0.88.27
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Phitsanulok
+- proxy: http://113.53.29.133:80
+  protocol: http
+  ip: 113.53.29.133
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Nakhon Sawan
+- proxy: http://203.170.146.146:4153
+  protocol: http
+  ip: 203.170.146.146
+  port: 4153
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bangkok
+- proxy: http://125.25.167.128:80
+  protocol: http
+  ip: 125.25.167.128
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Lampang
+- proxy: http://113.53.29.176:80
+  protocol: http
+  ip: 113.53.29.176
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Nakhon Sawan
 - proxy: http://124.120.107.206:8080
   protocol: http
   ip: 124.120.107.206
@@ -3568,16 +3898,76 @@
   geolocation:
     country: TH
     city: Bangkok
-- proxy: http://118.174.219.6:4153
+- proxy: http://180.180.156.53:8080
   protocol: http
-  ip: 118.174.219.6
-  port: 4153
+  ip: 180.180.156.53
+  port: 8080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: TH
-    city: Phang Nga
+    city: Songkhla
+- proxy: http://183.88.184.48:8080
+  protocol: http
+  ip: 183.88.184.48
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bangkok
+- proxy: http://182.52.149.68:80
+  protocol: http
+  ip: 182.52.149.68
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bangkok
+- proxy: http://125.25.43.202:8080
+  protocol: http
+  ip: 125.25.43.202
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Chon Buri
+- proxy: http://182.53.202.228:80
+  protocol: http
+  ip: 182.53.202.228
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Bangkok
+- proxy: http://1.10.141.115:8080
+  protocol: http
+  ip: 1.10.141.115
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Lat Bua Luang
+- proxy: http://161.82.141.220:8080
+  protocol: http
+  ip: 161.82.141.220
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Unknown
 - proxy: http://113.53.91.21:8080
   protocol: http
   ip: 113.53.91.21
@@ -3598,26 +3988,6 @@
   geolocation:
     country: TH
     city: Kut Bak
-- proxy: http://125.26.165.245:443
-  protocol: http
-  ip: 125.26.165.245
-  port: 443
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Wang Noi
-- proxy: http://61.19.145.66:8080
-  protocol: http
-  ip: 61.19.145.66
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Chiang Mai
 - proxy: http://1.20.101.24:51681
   protocol: http
   ip: 1.20.101.24
@@ -3628,59 +3998,29 @@
   geolocation:
     country: TH
     city: Bangkok
-- proxy: http://180.180.123.40:8080
+- proxy: http://1.20.178.200:80
   protocol: http
-  ip: 180.180.123.40
-  port: 8080
+  ip: 1.20.178.200
+  port: 80
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: TH
     city: Bangkok
-- proxy: http://183.88.219.206:41564
+- proxy: http://1.4.141.34:8080
   protocol: http
-  ip: 183.88.219.206
-  port: 41564
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Nakhon Pathom
-- proxy: http://113.53.29.133:8080
-  protocol: http
-  ip: 113.53.29.133
+  ip: 1.4.141.34
   port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Nakhon Sawan
-- proxy: http://1.4.141.42:80
-  protocol: http
-  ip: 1.4.141.42
-  port: 80
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: TH
     city: Phra Nakhon Si Ayutthaya
-- proxy: http://182.52.136.70:80
+- proxy: http://1.20.101.33:80
   protocol: http
-  ip: 182.52.136.70
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Phayao
-- proxy: http://1.20.101.21:80
-  protocol: http
-  ip: 1.20.101.21
+  ip: 1.20.101.33
   port: 80
   https: false
   anonymity: transparent
@@ -3688,19 +4028,9 @@
   geolocation:
     country: TH
     city: Bangkok
-- proxy: http://49.48.88.132:8080
+- proxy: http://1.20.101.25:80
   protocol: http
-  ip: 49.48.88.132
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Buriram
-- proxy: http://1.20.101.20:80
-  protocol: http
-  ip: 1.20.101.20
+  ip: 1.20.101.25
   port: 80
   https: false
   anonymity: transparent
@@ -3708,19 +4038,9 @@
   geolocation:
     country: TH
     city: Bangkok
-- proxy: http://182.52.113.84:443
+- proxy: http://106.0.168.138:8080
   protocol: http
-  ip: 182.52.113.84
-  port: 443
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Bacho
-- proxy: http://203.150.128.37:8080
-  protocol: http
-  ip: 203.150.128.37
+  ip: 106.0.168.138
   port: 8080
   https: false
   anonymity: transparent
@@ -3728,29 +4048,39 @@
   geolocation:
     country: TH
     city: Unknown
-- proxy: http://113.53.29.133:80
+- proxy: http://125.25.167.135:80
   protocol: http
-  ip: 113.53.29.133
+  ip: 125.25.167.135
   port: 80
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: TH
-    city: Nakhon Sawan
-- proxy: http://180.180.156.111:80
+    city: Lampang
+- proxy: http://161.246.52.56:3129
   protocol: http
-  ip: 180.180.156.111
+  ip: 161.246.52.56
+  port: 3129
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Unknown
+- proxy: http://125.25.167.176:80
+  protocol: http
+  ip: 125.25.167.176
   port: 80
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: TH
-    city: Songkhla
-- proxy: http://118.172.23.40:8080
+    city: Lampang
+- proxy: http://1.20.101.23:8080
   protocol: http
-  ip: 118.172.23.40
+  ip: 1.20.101.23
   port: 8080
   https: false
   anonymity: transparent
@@ -3758,59 +4088,59 @@
   geolocation:
     country: TH
     city: Bangkok
-- proxy: http://182.52.136.70:8080
+- proxy: http://182.52.66.89:8080
   protocol: http
-  ip: 182.52.136.70
+  ip: 182.52.66.89
   port: 8080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: TH
-    city: Phayao
-- proxy: http://184.82.164.82:8080
+    city: Bang Sue
+- proxy: http://180.180.156.53:80
   protocol: http
-  ip: 184.82.164.82
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
-    city: Nakhon Ratchasima
-- proxy: http://182.52.136.41:80
-  protocol: http
-  ip: 182.52.136.41
+  ip: 180.180.156.53
   port: 80
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: TH
-    city: Phayao
-- proxy: http://180.180.156.92:443
-  protocol: http
-  ip: 180.180.156.92
-  port: 443
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TH
     city: Songkhla
-- proxy: http://182.52.136.76:8080
+- proxy: http://182.52.236.119:8080
   protocol: http
-  ip: 182.52.136.76
+  ip: 182.52.236.119
   port: 8080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: TH
-    city: Phayao
-- proxy: http://182.53.202.220:80
+    city: Unknown
+- proxy: http://1.10.248.240:80
   protocol: http
-  ip: 182.53.202.220
+  ip: 1.10.248.240
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Nakhon Pathom
+- proxy: http://125.25.167.164:80
+  protocol: http
+  ip: 125.25.167.164
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TH
+    city: Lampang
+- proxy: http://1.20.101.31:80
+  protocol: http
+  ip: 1.20.101.31
   port: 80
   https: false
   anonymity: transparent
