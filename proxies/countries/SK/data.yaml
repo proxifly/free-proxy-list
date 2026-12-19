@@ -1,13 +1,3 @@
-- proxy: socks4://185.98.208.98:28000
-  protocol: socks4
-  ip: 185.98.208.98
-  port: 28000
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: SK
-    city: Cifer
 - proxy: https://195.146.134.204:443
   protocol: https
   ip: 195.146.134.204
@@ -28,6 +18,16 @@
   geolocation:
     country: SK
     city: Trenčín
+- proxy: http://92.240.243.117:81
+  protocol: http
+  ip: 92.240.243.117
+  port: 81
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SK
+    city: Unknown
 - proxy: socks5://193.93.72.47:1080
   protocol: socks5
   ip: 193.93.72.47
@@ -48,13 +48,3 @@
   geolocation:
     country: SK
     city: Bratislava
-- proxy: http://92.240.243.117:81
-  protocol: http
-  ip: 92.240.243.117
-  port: 81
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: SK
-    city: Unknown
