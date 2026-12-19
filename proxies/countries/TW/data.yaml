@@ -1,23 +1,13 @@
-- proxy: socks4://220.132.41.160:1088
-  protocol: socks4
-  ip: 220.132.41.160
-  port: 1088
+- proxy: socks5://220.135.195.152:10801
+  protocol: socks5
+  ip: 220.135.195.152
+  port: 10801
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: TW
-    city: Chiayi City
-- proxy: socks4://211.22.151.163:60909
-  protocol: socks4
-  ip: 211.22.151.163
-  port: 60909
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TW
-    city: Taichung
+    city: New Taipei
 - proxy: https://107.167.191.95:8443
   protocol: https
   ip: 107.167.191.95
@@ -68,46 +58,16 @@
   geolocation:
     country: TW
     city: Taipei
-- proxy: http://210.61.216.63:60808
-  protocol: http
-  ip: 210.61.216.63
-  port: 60808
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TW
-    city: New Taipei
-- proxy: http://211.22.151.163:60808
-  protocol: http
+- proxy: socks4://211.22.151.163:60909
+  protocol: socks4
   ip: 211.22.151.163
-  port: 60808
+  port: 60909
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: TW
     city: Taichung
-- proxy: http://106.104.177.158:60808
-  protocol: http
-  ip: 106.104.177.158
-  port: 60808
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TW
-    city: Taichung City
-- proxy: http://203.73.62.104:60808
-  protocol: http
-  ip: 203.73.62.104
-  port: 60808
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TW
-    city: Xizhi District
 - proxy: socks5://37.128.252.5:1080
   protocol: socks5
   ip: 37.128.252.5
@@ -118,16 +78,6 @@
   geolocation:
     country: TW
     city: Taipei
-- proxy: socks5://220.135.195.152:10801
-  protocol: socks5
-  ip: 220.135.195.152
-  port: 10801
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TW
-    city: New Taipei
 - proxy: socks5://109.111.52.38:1080
   protocol: socks5
   ip: 109.111.52.38
@@ -338,40 +288,20 @@
   geolocation:
     country: TW
     city: Tainan City
-- proxy: http://34.81.160.132:80
+- proxy: http://114.34.145.135:8080
   protocol: http
-  ip: 34.81.160.132
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TW
-    city: Taipei
-- proxy: http://210.201.86.72:8080
-  protocol: http
-  ip: 210.201.86.72
+  ip: 114.34.145.135
   port: 8080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: TW
-    city: Chang-hua
-- proxy: http://182.155.254.159:80
+    city: Taoyuan District
+- proxy: http://27.147.28.73:8080
   protocol: http
-  ip: 182.155.254.159
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TW
-    city: Taichung
-- proxy: http://122.116.125.115:8888
-  protocol: http
-  ip: 122.116.125.115
-  port: 8888
+  ip: 27.147.28.73
+  port: 8080
   https: false
   anonymity: transparent
   score: 1
@@ -388,30 +318,20 @@
   geolocation:
     country: TW
     city: Taipei
-- proxy: http://125.228.143.207:4145
+- proxy: http://220.128.223.136:8085
   protocol: http
-  ip: 125.228.143.207
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TW
-    city: New Taipei
-- proxy: http://104.199.219.13:3128
-  protocol: http
-  ip: 104.199.219.13
-  port: 3128
+  ip: 220.128.223.136
+  port: 8085
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: TW
     city: Taipei
-- proxy: http://35.194.228.247:3128
+- proxy: http://220.128.223.136:8084
   protocol: http
-  ip: 35.194.228.247
-  port: 3128
+  ip: 220.128.223.136
+  port: 8084
   https: false
   anonymity: transparent
   score: 1
@@ -428,33 +348,53 @@
   geolocation:
     country: TW
     city: Taipei
-- proxy: http://37.128.252.5:1080
+- proxy: http://220.128.223.136:8083
   protocol: http
-  ip: 37.128.252.5
-  port: 1080
+  ip: 220.128.223.136
+  port: 8083
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: TW
     city: Taipei
-- proxy: http://211.22.151.163:60909
+- proxy: http://35.194.228.247:3128
   protocol: http
-  ip: 211.22.151.163
-  port: 60909
+  ip: 35.194.228.247
+  port: 3128
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: TW
-    city: Taichung
-- proxy: http://114.34.145.135:8080
+    city: Taipei
+- proxy: http://210.201.86.72:8080
   protocol: http
-  ip: 114.34.145.135
+  ip: 210.201.86.72
   port: 8080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: TW
-    city: Taoyuan District
+    city: Chang-hua
+- proxy: http://104.199.219.13:3128
+  protocol: http
+  ip: 104.199.219.13
+  port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TW
+    city: Taipei
+- proxy: http://210.61.216.63:60808
+  protocol: http
+  ip: 210.61.216.63
+  port: 60808
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TW
+    city: New Taipei

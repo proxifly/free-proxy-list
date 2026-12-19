@@ -1,5 +1,18 @@
 [
   {
+    "proxy": "socks5://86.101.56.237:1080",
+    "protocol": "socks5",
+    "ip": "86.101.56.237",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "HU",
+      "city": "Kutaso"
+    }
+  },
+  {
     "proxy": "socks5://94.21.0.246:1080",
     "protocol": "socks5",
     "ip": "94.21.0.246",
@@ -13,29 +26,16 @@
     }
   },
   {
-    "proxy": "socks5://185.174.17.62:1080",
-    "protocol": "socks5",
-    "ip": "185.174.17.62",
-    "port": 1080,
+    "proxy": "socks4://89.132.170.211:4145",
+    "protocol": "socks4",
+    "ip": "89.132.170.211",
+    "port": 4145,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "HU",
-      "city": "Csenye"
-    }
-  },
-  {
-    "proxy": "socks5://89.135.23.198:1080",
-    "protocol": "socks5",
-    "ip": "89.135.23.198",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "HU",
-      "city": "Veszprém"
+      "city": "Budapest"
     }
   },
   {
@@ -104,55 +104,16 @@
     }
   },
   {
-    "proxy": "https://193.226.205.54:443",
-    "protocol": "https",
-    "ip": "193.226.205.54",
-    "port": 443,
-    "https": true,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "HU",
-      "city": "Budapest"
-    }
-  },
-  {
-    "proxy": "socks5://185.152.180.248:1080",
+    "proxy": "socks5://78.131.12.138:1080",
     "protocol": "socks5",
-    "ip": "185.152.180.248",
+    "ip": "78.131.12.138",
     "port": 1080,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "HU",
-      "city": "Szolnok"
-    }
-  },
-  {
-    "proxy": "socks5://185.47.162.118:1080",
-    "protocol": "socks5",
-    "ip": "185.47.162.118",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "HU",
-      "city": "Baja"
-    }
-  },
-  {
-    "proxy": "socks5://89.43.133.56:1080",
-    "protocol": "socks5",
-    "ip": "89.43.133.56",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "HU",
-      "city": "Unknown"
+      "city": "Pecel"
     }
   },
   {
@@ -195,16 +156,107 @@
     }
   },
   {
-    "proxy": "socks4://89.134.180.28:1080",
-    "protocol": "socks4",
-    "ip": "89.134.180.28",
+    "proxy": "http://128.0.7.126:8080",
+    "protocol": "http",
+    "ip": "128.0.7.126",
+    "port": 8080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "HU",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "socks5://185.47.162.118:1080",
+    "protocol": "socks5",
+    "ip": "185.47.162.118",
     "port": 1080,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "HU",
-      "city": "Kiskunmajsa"
+      "city": "Baja"
+    }
+  },
+  {
+    "proxy": "http://89.43.133.229:8080",
+    "protocol": "http",
+    "ip": "89.43.133.229",
+    "port": 8080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "HU",
+      "city": "Unknown"
+    }
+  },
+  {
+    "proxy": "socks4://91.82.46.156:56665",
+    "protocol": "socks4",
+    "ip": "91.82.46.156",
+    "port": 56665,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "HU",
+      "city": "Rackeve"
+    }
+  },
+  {
+    "proxy": "socks5://185.174.17.62:1080",
+    "protocol": "socks5",
+    "ip": "185.174.17.62",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "HU",
+      "city": "Csenye"
+    }
+  },
+  {
+    "proxy": "socks5://89.135.23.198:1080",
+    "protocol": "socks5",
+    "ip": "89.135.23.198",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "HU",
+      "city": "Veszprém"
+    }
+  },
+  {
+    "proxy": "socks5://185.152.180.248:1080",
+    "protocol": "socks5",
+    "ip": "185.152.180.248",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "HU",
+      "city": "Szolnok"
+    }
+  },
+  {
+    "proxy": "socks5://89.43.133.56:1080",
+    "protocol": "socks5",
+    "ip": "89.43.133.56",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "HU",
+      "city": "Unknown"
     }
   },
   {
@@ -221,19 +273,6 @@
     }
   },
   {
-    "proxy": "socks5://86.101.56.237:1080",
-    "protocol": "socks5",
-    "ip": "86.101.56.237",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "HU",
-      "city": "Kutaso"
-    }
-  },
-  {
     "proxy": "socks5://80.98.239.126:1080",
     "protocol": "socks5",
     "ip": "80.98.239.126",
@@ -244,19 +283,6 @@
     "geolocation": {
       "country": "HU",
       "city": "Budapest"
-    }
-  },
-  {
-    "proxy": "socks5://78.131.12.138:1080",
-    "protocol": "socks5",
-    "ip": "78.131.12.138",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "HU",
-      "city": "Pecel"
     }
   },
   {
@@ -377,6 +403,19 @@
     }
   },
   {
+    "proxy": "http://89.43.135.9:8080",
+    "protocol": "http",
+    "ip": "89.43.135.9",
+    "port": 8080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "HU",
+      "city": "Unknown"
+    }
+  },
+  {
     "proxy": "http://89.43.134.88:8080",
     "protocol": "http",
     "ip": "89.43.134.88",
@@ -387,97 +426,6 @@
     "geolocation": {
       "country": "HU",
       "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "http://128.0.7.180:8080",
-    "protocol": "http",
-    "ip": "128.0.7.180",
-    "port": 8080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "HU",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "http://89.43.133.229:8080",
-    "protocol": "http",
-    "ip": "89.43.133.229",
-    "port": 8080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "HU",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "http://89.43.133.122:8080",
-    "protocol": "http",
-    "ip": "89.43.133.122",
-    "port": 8080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "HU",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "http://89.43.133.200:8080",
-    "protocol": "http",
-    "ip": "89.43.133.200",
-    "port": 8080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "HU",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "http://89.43.135.42:8080",
-    "protocol": "http",
-    "ip": "89.43.135.42",
-    "port": 8080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "HU",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "http://89.186.119.140:8080",
-    "protocol": "http",
-    "ip": "89.186.119.140",
-    "port": 8080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "HU",
-      "city": "Budapest"
-    }
-  },
-  {
-    "proxy": "http://91.82.46.156:56665",
-    "protocol": "http",
-    "ip": "91.82.46.156",
-    "port": 56665,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "HU",
-      "city": "Rackeve"
     }
   },
   {
@@ -494,6 +442,32 @@
     }
   },
   {
+    "proxy": "http://185.152.180.248:1080",
+    "protocol": "http",
+    "ip": "185.152.180.248",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "HU",
+      "city": "Szolnok"
+    }
+  },
+  {
+    "proxy": "http://94.21.0.246:1080",
+    "protocol": "http",
+    "ip": "94.21.0.246",
+    "port": 1080,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "HU",
+      "city": "Budapest"
+    }
+  },
+  {
     "proxy": "http://85.238.74.91:8080",
     "protocol": "http",
     "ip": "85.238.74.91",
@@ -507,61 +481,9 @@
     }
   },
   {
-    "proxy": "http://89.43.135.9:8080",
+    "proxy": "http://89.43.133.116:8080",
     "protocol": "http",
-    "ip": "89.43.135.9",
-    "port": 8080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "HU",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "http://86.101.56.237:1080",
-    "protocol": "http",
-    "ip": "86.101.56.237",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "HU",
-      "city": "Kutaso"
-    }
-  },
-  {
-    "proxy": "http://89.43.133.169:1080",
-    "protocol": "http",
-    "ip": "89.43.133.169",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "HU",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "http://89.43.132.239:8080",
-    "protocol": "http",
-    "ip": "89.43.132.239",
-    "port": 8080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "HU",
-      "city": "Unknown"
-    }
-  },
-  {
-    "proxy": "http://128.0.7.126:8080",
-    "protocol": "http",
-    "ip": "128.0.7.126",
+    "ip": "89.43.133.116",
     "port": 8080,
     "https": false,
     "anonymity": "transparent",
