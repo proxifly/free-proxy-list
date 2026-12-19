@@ -1,16 +1,16 @@
-- proxy: socks4://170.254.173.6:1080
-  protocol: socks4
-  ip: 170.254.173.6
+- proxy: socks5://190.94.212.255:1080
+  protocol: socks5
+  ip: 190.94.212.255
   port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: VE
-    city: Maturín
-- proxy: socks4://200.8.235.10:4145
+    city: Caracas
+- proxy: socks4://190.120.248.33:4145
   protocol: socks4
-  ip: 200.8.235.10
+  ip: 190.120.248.33
   port: 4145
   https: false
   anonymity: transparent
@@ -38,16 +38,6 @@
   geolocation:
     country: VE
     city: Caracas
-- proxy: socks4://190.120.249.129:4145
-  protocol: socks4
-  ip: 190.120.249.129
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VE
-    city: Caracas
 - proxy: socks4://190.103.29.245:4145
   protocol: socks4
   ip: 190.103.29.245
@@ -58,29 +48,29 @@
   geolocation:
     country: VE
     city: Caracas
-- proxy: socks4://161.22.39.127:1080
+- proxy: socks4://190.120.248.65:4145
   protocol: socks4
-  ip: 161.22.39.127
-  port: 1080
+  ip: 190.120.248.65
+  port: 4145
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: VE
-    city: Unknown
-- proxy: socks4://190.97.250.118:1080
-  protocol: socks4
-  ip: 190.97.250.118
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VE
-    city: Vigia
-- proxy: http://170.244.91.33:999
+    city: Caracas
+- proxy: http://143.255.85.193:999
   protocol: http
-  ip: 170.244.91.33
+  ip: 143.255.85.193
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: VE
+    city: San Cristóbal
+- proxy: http://161.22.34.57:999
+  protocol: http
+  ip: 161.22.34.57
   port: 999
   https: false
   anonymity: transparent
@@ -88,19 +78,9 @@
   geolocation:
     country: VE
     city: Unknown
-- proxy: http://161.22.33.195:999
+- proxy: http://143.255.87.206:999
   protocol: http
-  ip: 161.22.33.195
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VE
-    city: Unknown
-- proxy: http://190.97.253.235:999
-  protocol: http
-  ip: 190.97.253.235
+  ip: 143.255.87.206
   port: 999
   https: false
   anonymity: transparent
@@ -108,86 +88,16 @@
   geolocation:
     country: VE
     city: Vigia
-- proxy: http://190.94.212.228:999
-  protocol: http
-  ip: 190.94.212.228
-  port: 999
+- proxy: socks4://190.120.249.149:4145
+  protocol: socks4
+  ip: 190.120.249.149
+  port: 4145
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: VE
     city: Caracas
-- proxy: http://191.97.16.13:999
-  protocol: http
-  ip: 191.97.16.13
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VE
-    city: Unknown
-- proxy: http://200.59.191.146:999
-  protocol: http
-  ip: 200.59.191.146
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VE
-    city: Betijoque
-- proxy: http://38.51.220.111:999
-  protocol: http
-  ip: 38.51.220.111
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VE
-    city: Maracaibo
-- proxy: http://190.94.232.3:999
-  protocol: http
-  ip: 190.94.232.3
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VE
-    city: Caracas
-- proxy: http://190.97.227.9:999
-  protocol: http
-  ip: 190.97.227.9
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VE
-    city: Maracaibo
-- proxy: http://38.41.0.60:11201
-  protocol: http
-  ip: 38.41.0.60
-  port: 11201
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VE
-    city: Unknown
-- proxy: http://167.250.50.86:999
-  protocol: http
-  ip: 167.250.50.86
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VE
-    city: La Guaira
 - proxy: http://38.255.25.36:999
   protocol: http
   ip: 38.255.25.36
@@ -198,40 +108,20 @@
   geolocation:
     country: VE
     city: San Diego
-- proxy: http://190.97.238.22:999
-  protocol: http
-  ip: 190.97.238.22
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VE
-    city: Maracaibo
-- proxy: http://38.171.255.232:999
-  protocol: http
-  ip: 38.171.255.232
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VE
-    city: Maracaibo
-- proxy: http://167.250.50.53:999
-  protocol: http
-  ip: 167.250.50.53
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VE
-    city: La Guaira
-- proxy: socks5://190.94.212.255:1080
-  protocol: socks5
-  ip: 190.94.212.255
+- proxy: socks4://190.97.250.118:1080
+  protocol: socks4
+  ip: 190.97.250.118
   port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: VE
+    city: Vigia
+- proxy: socks4://200.8.235.10:4145
+  protocol: socks4
+  ip: 200.8.235.10
+  port: 4145
   https: false
   anonymity: transparent
   score: 1
@@ -248,69 +138,9 @@
   geolocation:
     country: VE
     city: Maturín
-- proxy: http://161.22.33.152:999
+- proxy: http://190.97.247.34:999
   protocol: http
-  ip: 161.22.33.152
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VE
-    city: Unknown
-- proxy: http://38.137.232.153:999
-  protocol: http
-  ip: 38.137.232.153
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VE
-    city: Caracas
-- proxy: http://190.97.253.233:999
-  protocol: http
-  ip: 190.97.253.233
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VE
-    city: Vigia
-- proxy: http://38.137.232.134:999
-  protocol: http
-  ip: 38.137.232.134
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VE
-    city: Caracas
-- proxy: http://38.41.0.62:11201
-  protocol: http
-  ip: 38.41.0.62
-  port: 11201
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VE
-    city: Unknown
-- proxy: http://190.94.212.244:999
-  protocol: http
-  ip: 190.94.212.244
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VE
-    city: Caracas
-- proxy: http://190.97.226.226:999
-  protocol: http
-  ip: 190.97.226.226
+  ip: 190.97.247.34
   port: 999
   https: false
   anonymity: transparent
@@ -328,19 +158,9 @@
   geolocation:
     country: VE
     city: Unknown
-- proxy: http://190.97.231.0:999
+- proxy: http://38.171.255.232:999
   protocol: http
-  ip: 190.97.231.0
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VE
-    city: Vigia
-- proxy: http://190.97.238.21:999
-  protocol: http
-  ip: 190.97.238.21
+  ip: 38.171.255.232
   port: 999
   https: false
   anonymity: transparent
@@ -348,26 +168,16 @@
   geolocation:
     country: VE
     city: Maracaibo
-- proxy: http://38.252.110.183:999
+- proxy: http://38.41.27.150:11201
   protocol: http
-  ip: 38.252.110.183
-  port: 999
+  ip: 38.41.27.150
+  port: 11201
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: VE
-    city: Maracay
-- proxy: http://190.97.226.232:999
-  protocol: http
-  ip: 190.97.226.232
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VE
-    city: Vigia
+    city: Unknown
 - proxy: http://190.8.164.64:999
   protocol: http
   ip: 190.8.164.64
@@ -378,19 +188,9 @@
   geolocation:
     country: VE
     city: Maiquetia
-- proxy: http://143.255.85.193:999
+- proxy: http://191.97.19.82:999
   protocol: http
-  ip: 143.255.85.193
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VE
-    city: San Cristóbal
-- proxy: http://161.22.33.20:999
-  protocol: http
-  ip: 161.22.33.20
+  ip: 191.97.19.82
   port: 999
   https: false
   anonymity: transparent
@@ -398,9 +198,19 @@
   geolocation:
     country: VE
     city: Unknown
-- proxy: http://161.22.33.94:999
+- proxy: http://38.41.0.62:11201
   protocol: http
-  ip: 161.22.33.94
+  ip: 38.41.0.62
+  port: 11201
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: VE
+    city: Unknown
+- proxy: http://161.22.33.195:999
+  protocol: http
+  ip: 161.22.33.195
   port: 999
   https: false
   anonymity: transparent
@@ -408,29 +218,29 @@
   geolocation:
     country: VE
     city: Unknown
-- proxy: http://190.8.164.71:999
+- proxy: http://38.41.0.60:11201
   protocol: http
-  ip: 190.8.164.71
+  ip: 38.41.0.60
+  port: 11201
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: VE
+    city: Unknown
+- proxy: http://181.233.88.218:999
+  protocol: http
+  ip: 181.233.88.218
   port: 999
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: VE
-    city: Maiquetia
-- proxy: http://138.118.203.152:999
+    city: Cabimas
+- proxy: http://161.22.33.160:999
   protocol: http
-  ip: 138.118.203.152
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VE
-    city: San Francisco
-- proxy: http://161.22.33.213:999
-  protocol: http
-  ip: 161.22.33.213
+  ip: 161.22.33.160
   port: 999
   https: false
   anonymity: transparent
@@ -438,19 +248,9 @@
   geolocation:
     country: VE
     city: Unknown
-- proxy: http://190.97.254.235:999
+- proxy: http://190.94.213.132:999
   protocol: http
-  ip: 190.97.254.235
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VE
-    city: Vigia
-- proxy: http://190.94.213.20:999
-  protocol: http
-  ip: 190.94.213.20
+  ip: 190.94.213.132
   port: 999
   https: false
   anonymity: transparent
@@ -458,9 +258,19 @@
   geolocation:
     country: VE
     city: Caracas
-- proxy: http://161.22.37.20:999
+- proxy: http://190.97.239.40:999
   protocol: http
-  ip: 161.22.37.20
+  ip: 190.97.239.40
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: VE
+    city: Maracaibo
+- proxy: http://161.22.33.35:999
+  protocol: http
+  ip: 161.22.33.35
   port: 999
   https: false
   anonymity: transparent
@@ -478,19 +288,29 @@
   geolocation:
     country: VE
     city: Betijoque
-- proxy: http://190.94.218.59:999
+- proxy: http://161.22.33.25:999
   protocol: http
-  ip: 190.94.218.59
+  ip: 161.22.33.25
   port: 999
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: VE
-    city: Caracas
-- proxy: http://143.255.86.106:999
+    city: Unknown
+- proxy: http://161.22.33.72:999
   protocol: http
-  ip: 143.255.86.106
+  ip: 161.22.33.72
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: VE
+    city: Unknown
+- proxy: http://190.97.226.226:999
+  protocol: http
+  ip: 190.97.226.226
   port: 999
   https: false
   anonymity: transparent
@@ -498,46 +318,6 @@
   geolocation:
     country: VE
     city: Vigia
-- proxy: http://45.190.85.5:999
-  protocol: http
-  ip: 45.190.85.5
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VE
-    city: Unknown
-- proxy: http://161.22.33.160:999
-  protocol: http
-  ip: 161.22.33.160
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VE
-    city: Unknown
-- proxy: http://45.175.39.115:999
-  protocol: http
-  ip: 45.175.39.115
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VE
-    city: Unknown
-- proxy: http://161.22.33.35:999
-  protocol: http
-  ip: 161.22.33.35
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VE
-    city: Unknown
 - proxy: http://190.94.213.244:999
   protocol: http
   ip: 190.94.213.244
@@ -548,76 +328,26 @@
   geolocation:
     country: VE
     city: Caracas
-- proxy: http://161.22.33.185:999
+- proxy: http://181.233.89.119:999
   protocol: http
-  ip: 161.22.33.185
+  ip: 181.233.89.119
   port: 999
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: VE
-    city: Unknown
-- proxy: http://181.225.32.12:999
+    city: Cabimas
+- proxy: http://143.255.85.225:999
   protocol: http
-  ip: 181.225.32.12
+  ip: 143.255.85.225
   port: 999
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: VE
-    city: Unknown
-- proxy: http://161.22.39.127:999
-  protocol: http
-  ip: 161.22.39.127
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VE
-    city: Unknown
-- proxy: http://143.255.86.201:999
-  protocol: http
-  ip: 143.255.86.201
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VE
-    city: Vigia
-- proxy: http://45.175.39.95:999
-  protocol: http
-  ip: 45.175.39.95
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VE
-    city: Unknown
-- proxy: http://190.97.243.20:999
-  protocol: http
-  ip: 190.97.243.20
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VE
-    city: Punto Fijo
-- proxy: http://191.97.16.18:999
-  protocol: http
-  ip: 191.97.16.18
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VE
-    city: Unknown
+    city: San Cristóbal
 - proxy: http://138.59.11.48:999
   protocol: http
   ip: 138.59.11.48
@@ -628,156 +358,6 @@
   geolocation:
     country: VE
     city: Valencia
-- proxy: http://161.22.33.226:999
-  protocol: http
-  ip: 161.22.33.226
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VE
-    city: Unknown
-- proxy: http://161.22.37.17:999
-  protocol: http
-  ip: 161.22.37.17
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VE
-    city: Unknown
-- proxy: http://181.233.161.50:999
-  protocol: http
-  ip: 181.233.161.50
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VE
-    city: Unknown
-- proxy: http://45.184.103.184:999
-  protocol: http
-  ip: 45.184.103.184
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VE
-    city: Valencia
-- proxy: http://143.255.87.206:999
-  protocol: http
-  ip: 143.255.87.206
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VE
-    city: Vigia
-- proxy: http://45.175.39.72:999
-  protocol: http
-  ip: 45.175.39.72
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VE
-    city: Unknown
-- proxy: http://45.175.39.71:999
-  protocol: http
-  ip: 45.175.39.71
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VE
-    city: Unknown
-- proxy: http://190.94.212.64:999
-  protocol: http
-  ip: 190.94.212.64
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VE
-    city: Caracas
-- proxy: http://200.8.121.121:8080
-  protocol: http
-  ip: 200.8.121.121
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VE
-    city: Barquisimeto
-- proxy: http://170.244.91.1:999
-  protocol: http
-  ip: 170.244.91.1
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VE
-    city: Unknown
-- proxy: http://161.22.39.99:999
-  protocol: http
-  ip: 161.22.39.99
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VE
-    city: Unknown
-- proxy: http://161.22.33.109:999
-  protocol: http
-  ip: 161.22.33.109
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VE
-    city: Unknown
-- proxy: http://161.22.33.80:999
-  protocol: http
-  ip: 161.22.33.80
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VE
-    city: Unknown
-- proxy: http://190.97.234.180:999
-  protocol: http
-  ip: 190.97.234.180
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VE
-    city: Vigia
-- proxy: http://200.59.191.137:999
-  protocol: http
-  ip: 200.59.191.137
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VE
-    city: Betijoque
 - proxy: http://45.230.170.30:999
   protocol: http
   ip: 45.230.170.30
@@ -788,9 +368,109 @@
   geolocation:
     country: VE
     city: Caracas
-- proxy: http://191.97.16.15:999
+- proxy: http://161.22.37.17:999
   protocol: http
-  ip: 191.97.16.15
+  ip: 161.22.37.17
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: VE
+    city: Unknown
+- proxy: http://161.22.39.125:999
+  protocol: http
+  ip: 161.22.39.125
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: VE
+    city: Unknown
+- proxy: http://190.121.239.195:999
+  protocol: http
+  ip: 190.121.239.195
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: VE
+    city: El Tigre
+- proxy: http://200.59.191.146:999
+  protocol: http
+  ip: 200.59.191.146
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: VE
+    city: Betijoque
+- proxy: http://190.94.199.241:999
+  protocol: http
+  ip: 190.94.199.241
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: VE
+    city: Caracas
+- proxy: http://161.22.33.152:999
+  protocol: http
+  ip: 161.22.33.152
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: VE
+    city: Unknown
+- proxy: http://200.5.26.3:8087
+  protocol: http
+  ip: 200.5.26.3
+  port: 8087
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: VE
+    city: Unknown
+- proxy: http://161.22.37.18:999
+  protocol: http
+  ip: 161.22.37.18
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: VE
+    city: Unknown
+- proxy: http://190.97.226.232:999
+  protocol: http
+  ip: 190.97.226.232
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: VE
+    city: Vigia
+- proxy: http://190.97.243.20:999
+  protocol: http
+  ip: 190.97.243.20
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: VE
+    city: Punto Fijo
+- proxy: http://161.22.33.94:999
+  protocol: http
+  ip: 161.22.33.94
   port: 999
   https: false
   anonymity: transparent
@@ -808,9 +488,79 @@
   geolocation:
     country: VE
     city: Barquisimeto
+- proxy: http://38.51.206.73:999
+  protocol: http
+  ip: 38.51.206.73
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: VE
+    city: Maracaibo
+- proxy: http://190.97.231.0:999
+  protocol: http
+  ip: 190.97.231.0
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: VE
+    city: Vigia
 - proxy: http://38.41.4.60:999
   protocol: http
   ip: 38.41.4.60
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: VE
+    city: Unknown
+- proxy: http://201.71.2.41:999
+  protocol: http
+  ip: 201.71.2.41
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: VE
+    city: Caracas
+- proxy: http://138.59.11.192:999
+  protocol: http
+  ip: 138.59.11.192
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: VE
+    city: Valencia
+- proxy: http://45.190.85.1:999
+  protocol: http
+  ip: 45.190.85.1
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: VE
+    city: Unknown
+- proxy: http://190.97.254.154:8080
+  protocol: http
+  ip: 190.97.254.154
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: VE
+    city: Vigia
+- proxy: http://181.225.63.0:999
+  protocol: http
+  ip: 181.225.63.0
   port: 999
   https: false
   anonymity: transparent
@@ -828,20 +578,10 @@
   geolocation:
     country: VE
     city: Unknown
-- proxy: http://38.41.27.150:11201
+- proxy: http://170.244.91.1:999
   protocol: http
-  ip: 38.41.27.150
-  port: 11201
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VE
-    city: Unknown
-- proxy: http://161.22.32.31:8080
-  protocol: http
-  ip: 161.22.32.31
-  port: 8080
+  ip: 170.244.91.1
+  port: 999
   https: false
   anonymity: transparent
   score: 1
@@ -858,39 +598,9 @@
   geolocation:
     country: VE
     city: Caracas
-- proxy: http://138.59.11.192:999
+- proxy: http://190.97.253.235:999
   protocol: http
-  ip: 138.59.11.192
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VE
-    city: Valencia
-- proxy: http://201.71.2.41:999
-  protocol: http
-  ip: 201.71.2.41
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VE
-    city: Caracas
-- proxy: http://181.225.63.0:999
-  protocol: http
-  ip: 181.225.63.0
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VE
-    city: Unknown
-- proxy: http://190.97.250.230:999
-  protocol: http
-  ip: 190.97.250.230
+  ip: 190.97.253.235
   port: 999
   https: false
   anonymity: transparent
@@ -898,19 +608,9 @@
   geolocation:
     country: VE
     city: Vigia
-- proxy: http://190.94.213.80:999
+- proxy: http://161.22.33.80:999
   protocol: http
-  ip: 190.94.213.80
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: VE
-    city: Caracas
-- proxy: http://38.41.0.116:999
-  protocol: http
-  ip: 38.41.0.116
+  ip: 161.22.33.80
   port: 999
   https: false
   anonymity: transparent
@@ -918,13 +618,93 @@
   geolocation:
     country: VE
     city: Unknown
-- proxy: http://181.233.89.119:999
+- proxy: http://161.22.32.31:8080
   protocol: http
-  ip: 181.233.89.119
+  ip: 161.22.32.31
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: VE
+    city: Unknown
+- proxy: http://191.97.16.15:999
+  protocol: http
+  ip: 191.97.16.15
   port: 999
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: VE
-    city: Cabimas
+    city: Unknown
+- proxy: http://190.103.29.245:4145
+  protocol: http
+  ip: 190.103.29.245
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: VE
+    city: Caracas
+- proxy: http://200.8.121.121:8080
+  protocol: http
+  ip: 200.8.121.121
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: VE
+    city: Barquisimeto
+- proxy: http://190.97.253.234:999
+  protocol: http
+  ip: 190.97.253.234
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: VE
+    city: Vigia
+- proxy: http://190.8.164.71:999
+  protocol: http
+  ip: 190.8.164.71
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: VE
+    city: Maiquetia
+- proxy: http://191.97.16.18:999
+  protocol: http
+  ip: 191.97.16.18
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: VE
+    city: Unknown
+- proxy: http://167.250.50.86:999
+  protocol: http
+  ip: 167.250.50.86
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: VE
+    city: La Guaira
+- proxy: http://190.94.232.3:999
+  protocol: http
+  ip: 190.94.232.3
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: VE
+    city: Caracas
