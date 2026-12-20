@@ -8,46 +8,16 @@
   geolocation:
     country: RO
     city: Galati
-- proxy: socks5://46.97.201.138:1080
-  protocol: socks5
-  ip: 46.97.201.138
-  port: 1080
+- proxy: socks4://109.166.207.162:3629
+  protocol: socks4
+  ip: 109.166.207.162
+  port: 3629
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: RO
-    city: Ploieşti
-- proxy: socks5://46.214.152.30:1080
-  protocol: socks5
-  ip: 46.214.152.30
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RO
-    city: Radauti
-- proxy: socks5://89.121.205.186:1080
-  protocol: socks5
-  ip: 89.121.205.186
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RO
-    city: Focşani
-- proxy: socks5://86.122.55.7:1080
-  protocol: socks5
-  ip: 86.122.55.7
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RO
-    city: Constanța
+    city: Bucharest
 - proxy: https://193.176.84.34:9002
   protocol: https
   ip: 193.176.84.34
@@ -292,6 +262,16 @@
   protocol: https
   ip: 77.81.71.62
   port: 443
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RO
+    city: Unknown
+- proxy: https://146.70.253.130:9443
+  protocol: https
+  ip: 146.70.253.130
+  port: 9443
   https: true
   anonymity: transparent
   score: 1
@@ -648,16 +628,46 @@
   geolocation:
     country: RO
     city: Unknown
-- proxy: socks4://89.33.93.134:30000
-  protocol: socks4
-  ip: 89.33.93.134
-  port: 30000
+- proxy: socks5://89.121.205.186:1080
+  protocol: socks5
+  ip: 89.121.205.186
+  port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: RO
-    city: Năvodari
+    city: Focşani
+- proxy: socks5://46.97.201.138:1080
+  protocol: socks5
+  ip: 46.97.201.138
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RO
+    city: Ploieşti
+- proxy: socks5://46.214.152.30:1080
+  protocol: socks5
+  ip: 46.214.152.30
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RO
+    city: Radauti
+- proxy: socks5://86.122.55.7:1080
+  protocol: socks5
+  ip: 86.122.55.7
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RO
+    city: Constanța
 - proxy: socks5://31.14.20.246:1080
   protocol: socks5
   ip: 31.14.20.246
@@ -1008,56 +1018,26 @@
   geolocation:
     country: RO
     city: Hârlău
-- proxy: http://91.132.224.113:6789
-  protocol: http
-  ip: 91.132.224.113
-  port: 6789
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RO
-    city: Unknown
-- proxy: http://92.86.207.198:8080
-  protocol: http
-  ip: 92.86.207.198
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RO
-    city: Giroc
-- proxy: http://86.122.55.7:1080
-  protocol: http
-  ip: 86.122.55.7
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RO
-    city: Constanța
-- proxy: http://81.18.90.43:4153
-  protocol: http
-  ip: 81.18.90.43
-  port: 4153
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RO
-    city: Ploieşti
-- proxy: http://89.33.93.134:30000
+- proxy: http://89.33.93.134:20000
   protocol: http
   ip: 89.33.93.134
-  port: 30000
+  port: 20000
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: RO
     city: Năvodari
+- proxy: http://85.120.255.185:8899
+  protocol: http
+  ip: 85.120.255.185
+  port: 8899
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RO
+    city: Unknown
 - proxy: http://194.180.158.62:1080
   protocol: http
   ip: 194.180.158.62
@@ -1068,13 +1048,13 @@
   geolocation:
     country: RO
     city: Iasi
-- proxy: http://45.80.151.33:3129
+- proxy: http://89.121.205.186:1080
   protocol: http
-  ip: 45.80.151.33
-  port: 3129
+  ip: 89.121.205.186
+  port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: RO
-    city: Unknown
+    city: Focşani

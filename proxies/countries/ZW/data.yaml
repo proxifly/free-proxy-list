@@ -8,16 +8,6 @@
   geolocation:
     country: ZW
     city: Kadoma
-- proxy: socks5://197.211.242.45:1080
-  protocol: socks5
-  ip: 197.211.242.45
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ZW
-    city: Harare
 - proxy: socks5://197.211.192.146:1080
   protocol: socks5
   ip: 197.211.192.146
@@ -28,9 +18,19 @@
   geolocation:
     country: ZW
     city: Harare
-- proxy: http://197.221.249.196:80
+- proxy: socks5://197.211.242.45:1080
+  protocol: socks5
+  ip: 197.211.242.45
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ZW
+    city: Harare
+- proxy: http://41.220.16.219:80
   protocol: http
-  ip: 197.221.249.196
+  ip: 41.220.16.219
   port: 80
   https: false
   anonymity: transparent
@@ -48,46 +48,6 @@
   geolocation:
     country: ZW
     city: Harare
-- proxy: http://41.220.16.219:80
-  protocol: http
-  ip: 41.220.16.219
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ZW
-    city: Harare
-- proxy: http://41.220.22.6:80
-  protocol: http
-  ip: 41.220.22.6
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ZW
-    city: Harare
-- proxy: http://41.220.16.223:80
-  protocol: http
-  ip: 41.220.16.223
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ZW
-    city: Harare
-- proxy: http://197.221.240.178:80
-  protocol: http
-  ip: 197.221.240.178
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ZW
-    city: Harare
 - proxy: http://41.220.22.7:80
   protocol: http
   ip: 41.220.22.7
@@ -98,9 +58,39 @@
   geolocation:
     country: ZW
     city: Harare
-- proxy: http://41.220.16.211:80
+- proxy: http://197.221.249.196:80
   protocol: http
-  ip: 41.220.16.211
+  ip: 197.221.249.196
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ZW
+    city: Harare
+- proxy: http://197.221.234.149:80
+  protocol: http
+  ip: 197.221.234.149
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ZW
+    city: Harare
+- proxy: http://197.211.242.45:1080
+  protocol: http
+  ip: 197.211.242.45
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ZW
+    city: Harare
+- proxy: http://197.221.240.178:80
+  protocol: http
+  ip: 197.221.240.178
   port: 80
   https: false
   anonymity: transparent
@@ -118,9 +108,29 @@
   geolocation:
     country: ZW
     city: Harare
-- proxy: http://197.221.234.149:80
+- proxy: http://41.220.16.211:80
   protocol: http
-  ip: 197.221.234.149
+  ip: 41.220.16.211
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ZW
+    city: Harare
+- proxy: http://41.220.16.223:80
+  protocol: http
+  ip: 41.220.16.223
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ZW
+    city: Harare
+- proxy: http://41.220.22.6:80
+  protocol: http
+  ip: 41.220.22.6
   port: 80
   https: false
   anonymity: transparent
