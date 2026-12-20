@@ -1,3 +1,13 @@
+- proxy: https://188.42.46.2:443
+  protocol: https
+  ip: 188.42.46.2
+  port: 443
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: LU
+    city: Unknown
 - proxy: socks5://85.90.205.156:1080
   protocol: socks5
   ip: 85.90.205.156
@@ -312,6 +322,16 @@
   protocol: socks5
   ip: 45.74.31.23
   port: 4232
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: LU
+    city: Luxembourg
+- proxy: http://104.244.78.150:5555
+  protocol: http
+  ip: 104.244.78.150
+  port: 5555
   https: false
   anonymity: transparent
   score: 1
