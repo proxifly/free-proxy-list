@@ -1,17 +1,7 @@
-- proxy: socks5://103.197.241.209:1080
+- proxy: socks5://103.206.68.241:1080
   protocol: socks5
-  ip: 103.197.241.209
+  ip: 103.206.68.241
   port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: MN
-    city: Unknown
-- proxy: http://103.11.193.67:8080
-  protocol: http
-  ip: 103.11.193.67
-  port: 8080
   https: false
   anonymity: transparent
   score: 1
@@ -28,9 +18,9 @@
   geolocation:
     country: MN
     city: Unknown
-- proxy: socks5://103.206.68.241:1080
+- proxy: socks5://103.197.241.209:1080
   protocol: socks5
-  ip: 103.206.68.241
+  ip: 103.197.241.209
   port: 1080
   https: false
   anonymity: transparent
@@ -68,39 +58,9 @@
   geolocation:
     country: MN
     city: Unknown
-- proxy: http://202.21.101.37:8088
-  protocol: http
-  ip: 202.21.101.37
-  port: 8088
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: MN
-    city: Ulan Bator
-- proxy: http://202.21.106.35:8080
-  protocol: http
-  ip: 202.21.106.35
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: MN
-    city: Ulan Bator
 - proxy: http://202.21.115.178:8080
   protocol: http
   ip: 202.21.115.178
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: MN
-    city: Ulan Bator
-- proxy: http://43.242.241.47:8080
-  protocol: http
-  ip: 43.242.241.47
   port: 8080
   https: false
   anonymity: transparent
@@ -112,6 +72,26 @@
   protocol: http
   ip: 202.131.246.250
   port: 5678
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: MN
+    city: Ulan Bator
+- proxy: http://202.131.235.138:4153
+  protocol: http
+  ip: 202.131.235.138
+  port: 4153
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: MN
+    city: Unknown
+- proxy: http://43.242.241.47:8080
+  protocol: http
+  ip: 43.242.241.47
+  port: 8080
   https: false
   anonymity: transparent
   score: 1
