@@ -1,3 +1,13 @@
+- proxy: https://195.22.25.125:443
+  protocol: https
+  ip: 195.22.25.125
+  port: 443
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: PT
+    city: Lisbon
 - proxy: http://176.61.151.123:80
   protocol: http
   ip: 176.61.151.123
@@ -8,16 +18,6 @@
   geolocation:
     country: PT
     city: Unknown
-- proxy: socks4://185.228.160.145:1080
-  protocol: socks4
-  ip: 185.228.160.145
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: PT
-    city: Lisbon
 - proxy: http://94.60.14.97:3128
   protocol: http
   ip: 94.60.14.97
