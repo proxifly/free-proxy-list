@@ -1,3 +1,13 @@
+- proxy: https://195.146.134.204:443
+  protocol: https
+  ip: 195.146.134.204
+  port: 443
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SK
+    city: Martin
 - proxy: https://195.80.165.154:443
   protocol: https
   ip: 195.80.165.154
@@ -28,16 +38,6 @@
   geolocation:
     country: SK
     city: Bratislava
-- proxy: http://92.240.243.117:81
-  protocol: http
-  ip: 92.240.243.117
-  port: 81
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: SK
-    city: Unknown
 - proxy: http://188.121.168.60:8080
   protocol: http
   ip: 188.121.168.60
@@ -48,3 +48,13 @@
   geolocation:
     country: SK
     city: Myjava
+- proxy: http://92.240.243.117:81
+  protocol: http
+  ip: 92.240.243.117
+  port: 81
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SK
+    city: Unknown

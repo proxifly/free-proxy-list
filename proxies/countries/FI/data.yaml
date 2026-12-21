@@ -1,7 +1,17 @@
-- proxy: socks5://65.21.252.66:10813
+- proxy: socks5://65.21.252.66:10808
   protocol: socks5
   ip: 65.21.252.66
-  port: 10813
+  port: 10808
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: FI
+    city: Helsinki
+- proxy: socks5://65.21.252.66:10814
+  protocol: socks5
+  ip: 65.21.252.66
+  port: 10814
   https: false
   anonymity: transparent
   score: 1
@@ -18,26 +28,6 @@
   geolocation:
     country: FI
     city: Helsinki
-- proxy: socks5://65.21.252.66:10805
-  protocol: socks5
-  ip: 65.21.252.66
-  port: 10805
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: FI
-    city: Helsinki
-- proxy: https://35.228.73.198:443
-  protocol: https
-  ip: 35.228.73.198
-  port: 443
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: FI
-    city: Lappeenranta
 - proxy: https://5.22.212.106:443
   protocol: https
   ip: 5.22.212.106
@@ -88,10 +78,20 @@
   geolocation:
     country: FI
     city: Helsinki
-- proxy: socks4://95.216.117.50:9050
-  protocol: socks4
-  ip: 95.216.117.50
-  port: 9050
+- proxy: socks5://95.217.167.252:11115
+  protocol: socks5
+  ip: 95.217.167.252
+  port: 11115
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: FI
+    city: Helsinki
+- proxy: socks5://95.217.167.252:11119
+  protocol: socks5
+  ip: 95.217.167.252
+  port: 11119
   https: false
   anonymity: transparent
   score: 1
@@ -102,16 +102,6 @@
   protocol: socks5
   ip: 95.217.167.252
   port: 11113
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: FI
-    city: Helsinki
-- proxy: socks5://95.217.167.252:11110
-  protocol: socks5
-  ip: 95.217.167.252
-  port: 11110
   https: false
   anonymity: transparent
   score: 1

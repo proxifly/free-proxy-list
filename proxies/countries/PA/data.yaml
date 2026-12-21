@@ -1,6 +1,6 @@
-- proxy: socks5://190.218.162.253:1080
+- proxy: socks5://190.218.74.74:1080
   protocol: socks5
-  ip: 190.218.162.253
+  ip: 190.218.74.74
   port: 1080
   https: false
   anonymity: transparent
@@ -8,9 +8,9 @@
   geolocation:
     country: PA
     city: Panama City
-- proxy: socks5://190.218.74.74:1080
+- proxy: socks5://190.218.162.253:1080
   protocol: socks5
-  ip: 190.218.74.74
+  ip: 190.218.162.253
   port: 1080
   https: false
   anonymity: transparent
@@ -38,16 +38,36 @@
   geolocation:
     country: PA
     city: Unknown
-- proxy: http://186.73.227.202:999
+- proxy: http://181.78.174.14:8080
   protocol: http
-  ip: 186.73.227.202
+  ip: 181.78.174.14
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: PA
+    city: Unknown
+- proxy: http://181.78.172.141:999
+  protocol: http
+  ip: 181.78.172.141
   port: 999
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: PA
-    city: Colón
+    city: Unknown
+- proxy: http://181.78.169.130:999
+  protocol: http
+  ip: 181.78.169.130
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: PA
+    city: Unknown
 - proxy: http://190.218.162.253:1080
   protocol: http
   ip: 190.218.162.253
@@ -58,13 +78,3 @@
   geolocation:
     country: PA
     city: Panama City
-- proxy: http://181.78.170.205:999
-  protocol: http
-  ip: 181.78.170.205
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: PA
-    city: Unknown
