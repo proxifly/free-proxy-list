@@ -1,43 +1,3 @@
-- proxy: socks5://80.225.224.2:10808
-  protocol: socks5
-  ip: 80.225.224.2
-  port: 10808
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: SE
-    city: Unknown
-- proxy: https://46.246.39.246:443
-  protocol: https
-  ip: 46.246.39.246
-  port: 443
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: SE
-    city: Stockholm
-- proxy: http://185.146.173.20:80
-  protocol: http
-  ip: 185.146.173.20
-  port: 80
-  https: false
-  anonymity: elite
-  score: 1
-  geolocation:
-    country: SE
-    city: Unknown
-- proxy: http://80.225.250.95:8888
-  protocol: http
-  ip: 80.225.250.95
-  port: 8888
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: SE
-    city: Unknown
 - proxy: socks5://79.136.112.244:1080
   protocol: socks5
   ip: 79.136.112.244
@@ -48,16 +8,36 @@
   geolocation:
     country: SE
     city: Stockholm
-- proxy: http://194.14.207.87:80
+- proxy: https://46.246.39.246:443
+  protocol: https
+  ip: 46.246.39.246
+  port: 443
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SE
+    city: Stockholm
+- proxy: http://80.225.250.95:8888
   protocol: http
-  ip: 194.14.207.87
-  port: 80
+  ip: 80.225.250.95
+  port: 8888
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: SE
-    city: Falun
+    city: Unknown
+- proxy: http://185.146.173.20:80
+  protocol: http
+  ip: 185.146.173.20
+  port: 80
+  https: false
+  anonymity: elite
+  score: 1
+  geolocation:
+    country: SE
+    city: Unknown
 - proxy: http://194.14.207.87:8001
   protocol: http
   ip: 194.14.207.87
@@ -68,16 +48,26 @@
   geolocation:
     country: SE
     city: Falun
-- proxy: http://46.59.120.87:81
+- proxy: http://84.8.216.34:80
   protocol: http
-  ip: 46.59.120.87
-  port: 81
+  ip: 84.8.216.34
+  port: 80
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: SE
-    city: Laholm
+    city: Unknown
+- proxy: socks5://80.225.224.2:10808
+  protocol: socks5
+  ip: 80.225.224.2
+  port: 10808
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SE
+    city: Unknown
 - proxy: socks5://90.226.82.203:1080
   protocol: socks5
   ip: 90.226.82.203
@@ -578,6 +568,16 @@
   geolocation:
     country: SE
     city: Unknown
+- proxy: http://193.181.35.139:8118
+  protocol: http
+  ip: 193.181.35.139
+  port: 8118
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SE
+    city: Stockholm
 - proxy: http://217.64.149.146:8118
   protocol: http
   ip: 217.64.149.146
@@ -588,13 +588,13 @@
   geolocation:
     country: SE
     city: Stockholm
-- proxy: http://84.8.248.36:3129
+- proxy: http://194.14.207.87:80
   protocol: http
-  ip: 84.8.248.36
-  port: 3129
+  ip: 194.14.207.87
+  port: 80
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: SE
-    city: Unknown
+    city: Falun

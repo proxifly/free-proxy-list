@@ -1,13 +1,23 @@
-- proxy: http://41.218.225.250:3128
-  protocol: http
-  ip: 41.218.225.250
-  port: 3128
-  https: false
+- proxy: https://164.160.240.37:443
+  protocol: https
+  ip: 164.160.240.37
+  port: 443
+  https: true
   anonymity: transparent
   score: 1
   geolocation:
     country: GH
     city: Accra
+- proxy: http://41.189.171.186:8080
+  protocol: http
+  ip: 41.189.171.186
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GH
+    city: Takwa
 - proxy: http://41.74.91.244:80
   protocol: http
   ip: 41.74.91.244

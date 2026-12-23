@@ -1,36 +1,6 @@
-- proxy: socks4://159.148.146.65:5678
-  protocol: socks4
-  ip: 159.148.146.65
-  port: 5678
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: LV
-    city: Unknown
-- proxy: socks4://31.170.19.5:4153
-  protocol: socks4
-  ip: 31.170.19.5
-  port: 4153
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: LV
-    city: Saldus
 - proxy: https://185.219.157.125:443
   protocol: https
   ip: 185.219.157.125
-  port: 443
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: LV
-    city: Unknown
-- proxy: https://89.111.27.218:443
-  protocol: https
-  ip: 89.111.27.218
   port: 443
   https: true
   anonymity: transparent
@@ -48,59 +18,9 @@
   geolocation:
     country: LV
     city: Riga
-- proxy: https://185.219.159.16:443
-  protocol: https
-  ip: 185.219.159.16
-  port: 443
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: LV
-    city: Unknown
-- proxy: https://185.219.159.15:443
-  protocol: https
-  ip: 185.219.159.15
-  port: 443
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: LV
-    city: Unknown
 - proxy: https://89.111.28.74:443
   protocol: https
   ip: 89.111.28.74
-  port: 443
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: LV
-    city: Unknown
-- proxy: https://185.219.159.112:443
-  protocol: https
-  ip: 185.219.159.112
-  port: 443
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: LV
-    city: Unknown
-- proxy: https://185.219.159.113:443
-  protocol: https
-  ip: 185.219.159.113
-  port: 443
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: LV
-    city: Unknown
-- proxy: https://185.219.159.114:443
-  protocol: https
-  ip: 185.219.159.114
   port: 443
   https: true
   anonymity: transparent
@@ -118,30 +38,30 @@
   geolocation:
     country: LV
     city: Unknown
-- proxy: socks4://195.13.182.212:443
+- proxy: socks4://159.148.146.65:5678
   protocol: socks4
-  ip: 195.13.182.212
-  port: 443
+  ip: 159.148.146.65
+  port: 5678
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: LV
-    city: Riga
-- proxy: socks4://195.13.182.211:443
+    city: Unknown
+- proxy: socks4://31.170.17.225:4153
   protocol: socks4
-  ip: 195.13.182.211
-  port: 443
+  ip: 31.170.17.225
+  port: 4153
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: LV
-    city: Riga
-- proxy: http://195.13.182.212:20612
-  protocol: http
-  ip: 195.13.182.212
-  port: 20612
+    city: Kuldīga
+- proxy: socks5://195.13.182.210:443
+  protocol: socks5
+  ip: 195.13.182.210
+  port: 443
   https: false
   anonymity: transparent
   score: 1
@@ -161,16 +81,6 @@
 - proxy: socks5://195.13.182.212:443
   protocol: socks5
   ip: 195.13.182.212
-  port: 443
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: LV
-    city: Riga
-- proxy: socks5://195.13.182.210:443
-  protocol: socks5
-  ip: 195.13.182.210
   port: 443
   https: false
   anonymity: transparent
@@ -278,16 +188,6 @@
   geolocation:
     country: LV
     city: Unknown
-- proxy: http://195.13.182.210:20612
-  protocol: http
-  ip: 195.13.182.210
-  port: 20612
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: LV
-    city: Riga
 - proxy: http://31.170.17.141:4153
   protocol: http
   ip: 31.170.17.141
@@ -298,6 +198,16 @@
   geolocation:
     country: LV
     city: Kuldīga
+- proxy: http://195.13.182.211:20612
+  protocol: http
+  ip: 195.13.182.211
+  port: 20612
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: LV
+    city: Riga
 - proxy: http://159.148.146.65:5678
   protocol: http
   ip: 159.148.146.65
