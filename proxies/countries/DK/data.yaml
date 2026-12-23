@@ -88,6 +88,16 @@
   geolocation:
     country: DK
     city: Copenhagen
+- proxy: socks4://159.195.72.64:1080
+  protocol: socks4
+  ip: 159.195.72.64
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: DK
+    city: Unknown
 - proxy: socks5://2.110.43.58:1080
   protocol: socks5
   ip: 2.110.43.58
@@ -238,20 +248,20 @@
   geolocation:
     country: DK
     city: Unknown
-- proxy: http://159.195.53.110:3128
+- proxy: http://159.195.72.64:1080
   protocol: http
-  ip: 159.195.53.110
-  port: 3128
+  ip: 159.195.72.64
+  port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: DK
     city: Unknown
-- proxy: http://159.195.72.64:1080
+- proxy: http://159.195.62.125:9050
   protocol: http
-  ip: 159.195.72.64
-  port: 1080
+  ip: 159.195.62.125
+  port: 9050
   https: false
   anonymity: transparent
   score: 1
