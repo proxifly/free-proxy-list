@@ -1,23 +1,3 @@
-- proxy: socks5://5.255.117.250:1080
-  protocol: socks5
-  ip: 5.255.117.250
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: NL
-    city: Unknown
-- proxy: socks5://5.255.97.22:1080
-  protocol: socks5
-  ip: 5.255.97.22
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: NL
-    city: Unknown
 - proxy: https://84.17.47.150:9002
   protocol: https
   ip: 84.17.47.150
@@ -138,39 +118,9 @@
   geolocation:
     country: NL
     city: Amsterdam
-- proxy: https://149.210.158.107:5001
-  protocol: https
-  ip: 149.210.158.107
-  port: 5001
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: NL
-    city: Nuenen
-- proxy: https://81.171.24.164:443
-  protocol: https
-  ip: 81.171.24.164
-  port: 443
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: NL
-    city: Unknown
 - proxy: https://141.148.230.225:443
   protocol: https
   ip: 141.148.230.225
-  port: 443
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: NL
-    city: Amsterdam
-- proxy: https://45.128.27.137:443
-  protocol: https
-  ip: 45.128.27.137
   port: 443
   https: true
   anonymity: transparent
@@ -208,46 +158,6 @@
   geolocation:
     country: NL
     city: Amsterdam
-- proxy: https://5.2.73.112:443
-  protocol: https
-  ip: 5.2.73.112
-  port: 443
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: NL
-    city: Unknown
-- proxy: https://45.152.209.206:443
-  protocol: https
-  ip: 45.152.209.206
-  port: 443
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: NL
-    city: Amsterdam
-- proxy: https://45.152.211.206:443
-  protocol: https
-  ip: 45.152.211.206
-  port: 443
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: NL
-    city: Amsterdam
-- proxy: https://77.90.188.177:443
-  protocol: https
-  ip: 77.90.188.177
-  port: 443
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: NL
-    city: Amsterdam
 - proxy: https://51.15.24.45:443
   protocol: https
   ip: 51.15.24.45
@@ -268,31 +178,41 @@
   geolocation:
     country: NL
     city: Zierikzee
-- proxy: https://193.8.1.107:443
+- proxy: https://77.90.188.185:443
   protocol: https
-  ip: 193.8.1.107
+  ip: 77.90.188.185
   port: 443
   https: true
   anonymity: transparent
   score: 1
   geolocation:
     country: NL
-    city: Haarlem
-- proxy: https://193.8.1.107:1443
+    city: Amsterdam
+- proxy: https://77.90.188.149:443
   protocol: https
-  ip: 193.8.1.107
-  port: 1443
+  ip: 77.90.188.149
+  port: 443
   https: true
   anonymity: transparent
   score: 1
   geolocation:
     country: NL
-    city: Haarlem
+    city: Amsterdam
 - proxy: https://77.90.188.60:443
   protocol: https
   ip: 77.90.188.60
   port: 443
   https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: NL
+    city: Amsterdam
+- proxy: http://134.209.92.170:2244
+  protocol: http
+  ip: 134.209.92.170
+  port: 2244
+  https: false
   anonymity: transparent
   score: 1
   geolocation:
@@ -313,7 +233,7 @@
   ip: 45.131.6.46
   port: 80
   https: false
-  anonymity: elite
+  anonymity: transparent
   score: 1
   geolocation:
     country: NL
@@ -353,7 +273,7 @@
   ip: 45.131.6.176
   port: 80
   https: false
-  anonymity: elite
+  anonymity: transparent
   score: 1
   geolocation:
     country: NL
@@ -433,7 +353,7 @@
   ip: 45.131.208.49
   port: 80
   https: false
-  anonymity: elite
+  anonymity: transparent
   score: 1
   geolocation:
     country: NL
@@ -443,7 +363,7 @@
   ip: 45.131.7.101
   port: 80
   https: false
-  anonymity: elite
+  anonymity: transparent
   score: 1
   geolocation:
     country: NL
@@ -478,6 +398,16 @@
   geolocation:
     country: NL
     city: Unknown
+- proxy: socks5://5.255.117.250:1080
+  protocol: socks5
+  ip: 5.255.117.250
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: NL
+    city: Unknown
 - proxy: socks5://5.255.113.177:1080
   protocol: socks5
   ip: 5.255.113.177
@@ -503,7 +433,7 @@
   ip: 45.131.208.46
   port: 80
   https: false
-  anonymity: elite
+  anonymity: transparent
   score: 1
   geolocation:
     country: NL
@@ -533,7 +463,7 @@
   ip: 45.131.4.170
   port: 80
   https: false
-  anonymity: elite
+  anonymity: transparent
   score: 1
   geolocation:
     country: NL
@@ -643,7 +573,7 @@
   ip: 45.131.7.191
   port: 80
   https: false
-  anonymity: elite
+  anonymity: transparent
   score: 1
   geolocation:
     country: NL
@@ -673,7 +603,7 @@
   ip: 45.131.5.243
   port: 80
   https: false
-  anonymity: elite
+  anonymity: transparent
   score: 1
   geolocation:
     country: NL
@@ -703,7 +633,7 @@
   ip: 45.131.7.203
   port: 80
   https: false
-  anonymity: elite
+  anonymity: transparent
   score: 1
   geolocation:
     country: NL
@@ -723,41 +653,11 @@
   ip: 45.131.7.103
   port: 80
   https: false
-  anonymity: elite
-  score: 1
-  geolocation:
-    country: NL
-    city: Unknown
-- proxy: socks4://78.40.198.4:8443
-  protocol: socks4
-  ip: 78.40.198.4
-  port: 8443
-  https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: NL
     city: Unknown
-- proxy: http://109.172.80.158:443
-  protocol: http
-  ip: 109.172.80.158
-  port: 443
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: NL
-    city: Amsterdam
-- proxy: socks5://45.76.42.37:50000
-  protocol: socks5
-  ip: 45.76.42.37
-  port: 50000
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: NL
-    city: Amsterdam
 - proxy: socks5://185.218.203.69:1080
   protocol: socks5
   ip: 185.218.203.69
@@ -768,30 +668,30 @@
   geolocation:
     country: NL
     city: Unknown
-- proxy: http://77.163.47.213:3128
-  protocol: http
-  ip: 77.163.47.213
-  port: 3128
+- proxy: socks5://5.255.97.22:1080
+  protocol: socks5
+  ip: 5.255.97.22
+  port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: NL
-    city: Schiedam
-- proxy: http://193.33.157.87:8080
-  protocol: http
-  ip: 193.33.157.87
-  port: 8080
+    city: Unknown
+- proxy: socks5://128.199.37.92:1080
+  protocol: socks5
+  ip: 128.199.37.92
+  port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: NL
     city: Amsterdam
-- proxy: socks5://128.199.37.92:1080
-  protocol: socks5
-  ip: 128.199.37.92
-  port: 1080
+- proxy: http://193.33.157.149:8085
+  protocol: http
+  ip: 193.33.157.149
+  port: 8085
   https: false
   anonymity: transparent
   score: 1
@@ -808,6 +708,16 @@
   geolocation:
     country: NL
     city: Unknown
+- proxy: socks5://45.76.42.37:50000
+  protocol: socks5
+  ip: 45.76.42.37
+  port: 50000
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: NL
+    city: Amsterdam
 - proxy: socks5://89.110.98.72:9050
   protocol: socks5
   ip: 89.110.98.72
@@ -2638,19 +2548,39 @@
   geolocation:
     country: NL
     city: Amsterdam
-- proxy: http://193.33.157.24:8080
+- proxy: http://83.98.145.103:8080
   protocol: http
-  ip: 193.33.157.24
+  ip: 83.98.145.103
   port: 8080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: NL
-    city: Amsterdam
-- proxy: http://178.62.224.145:3128
+    city: Unknown
+- proxy: http://109.172.80.158:443
   protocol: http
-  ip: 178.62.224.145
+  ip: 109.172.80.158
+  port: 443
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: NL
+    city: Amsterdam
+- proxy: http://77.163.47.213:3128
+  protocol: http
+  ip: 77.163.47.213
+  port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: NL
+    city: Schiedam
+- proxy: http://178.208.72.165:3128
+  protocol: http
+  ip: 178.208.72.165
   port: 3128
   https: false
   anonymity: transparent
@@ -2668,9 +2598,19 @@
   geolocation:
     country: NL
     city: Amsterdam
-- proxy: http://149.18.66.171:3128
+- proxy: http://178.62.227.83:8080
   protocol: http
-  ip: 149.18.66.171
+  ip: 178.62.227.83
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: NL
+    city: Amsterdam
+- proxy: http://178.62.227.83:3128
+  protocol: http
+  ip: 178.62.227.83
   port: 3128
   https: false
   anonymity: transparent
@@ -2678,46 +2618,56 @@
   geolocation:
     country: NL
     city: Amsterdam
-- proxy: http://31.44.6.176:1083
+- proxy: http://193.33.157.5:8080
   protocol: http
-  ip: 31.44.6.176
-  port: 1083
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: NL
-    city: Unknown
-- proxy: http://62.84.245.79:80
-  protocol: http
-  ip: 62.84.245.79
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: NL
-    city: Unknown
-- proxy: http://93.123.118.15:1080
-  protocol: http
-  ip: 93.123.118.15
-  port: 1080
+  ip: 193.33.157.5
+  port: 8080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: NL
     city: Amsterdam
-- proxy: http://145.220.227.2:3128
+- proxy: http://193.33.157.101:8080
   protocol: http
-  ip: 145.220.227.2
-  port: 3128
+  ip: 193.33.157.101
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: NL
+    city: Amsterdam
+- proxy: http://193.33.157.87:8080
+  protocol: http
+  ip: 193.33.157.87
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: NL
+    city: Amsterdam
+- proxy: http://83.98.145.109:8080
+  protocol: http
+  ip: 83.98.145.109
+  port: 8080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: NL
     city: Unknown
+- proxy: http://185.185.40.118:3128
+  protocol: http
+  ip: 185.185.40.118
+  port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: NL
+    city: Amsterdam
 - proxy: http://167.71.5.83:3128
   protocol: http
   ip: 167.71.5.83
@@ -2728,70 +2678,10 @@
   geolocation:
     country: NL
     city: Amsterdam
-- proxy: http://212.118.42.203:3128
+- proxy: http://45.131.208.36:80
   protocol: http
-  ip: 212.118.42.203
-  port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: NL
-    city: Unknown
-- proxy: http://193.33.157.149:8085
-  protocol: http
-  ip: 193.33.157.149
-  port: 8085
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: NL
-    city: Amsterdam
-- proxy: http://185.200.119.90:8443
-  protocol: http
-  ip: 185.200.119.90
-  port: 8443
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: NL
-    city: Amsterdam
-- proxy: http://46.30.42.200:3080
-  protocol: http
-  ip: 46.30.42.200
-  port: 3080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: NL
-    city: Amsterdam
-- proxy: http://95.211.198.233:3128
-  protocol: http
-  ip: 95.211.198.233
-  port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: NL
-    city: Unknown
-- proxy: http://77.61.172.158:8090
-  protocol: http
-  ip: 77.61.172.158
-  port: 8090
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: NL
-    city: '''s-Hertogenbosch'
-- proxy: http://5.255.99.71:3128
-  protocol: http
-  ip: 5.255.99.71
-  port: 3128
+  ip: 45.131.208.36
+  port: 80
   https: false
   anonymity: transparent
   score: 1
@@ -2808,13 +2698,93 @@
   geolocation:
     country: NL
     city: Amsterdam
-- proxy: http://134.209.92.170:2244
+- proxy: http://5.255.99.71:3128
   protocol: http
-  ip: 134.209.92.170
-  port: 2244
+  ip: 5.255.99.71
+  port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: NL
+    city: Unknown
+- proxy: http://78.40.198.4:8443
+  protocol: http
+  ip: 78.40.198.4
+  port: 8443
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: NL
+    city: Unknown
+- proxy: http://77.61.172.158:8090
+  protocol: http
+  ip: 77.61.172.158
+  port: 8090
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: NL
+    city: '''s-Hertogenbosch'
+- proxy: http://37.220.84.251:12062
+  protocol: http
+  ip: 37.220.84.251
+  port: 12062
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: NL
     city: Amsterdam
+- proxy: http://45.76.42.37:50000
+  protocol: http
+  ip: 45.76.42.37
+  port: 50000
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: NL
+    city: Amsterdam
+- proxy: http://204.168.225.55:8888
+  protocol: http
+  ip: 204.168.225.55
+  port: 8888
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: NL
+    city: Rossum
+- proxy: http://185.200.119.90:8443
+  protocol: http
+  ip: 185.200.119.90
+  port: 8443
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: NL
+    city: Amsterdam
+- proxy: http://45.131.211.248:80
+  protocol: http
+  ip: 45.131.211.248
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: NL
+    city: Unknown
+- proxy: http://77.163.47.213:3129
+  protocol: http
+  ip: 77.163.47.213
+  port: 3129
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: NL
+    city: Schiedam

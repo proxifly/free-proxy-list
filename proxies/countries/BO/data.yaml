@@ -1,13 +1,33 @@
-- proxy: socks4://181.115.207.114:1080
+- proxy: socks4://200.105.192.6:5678
   protocol: socks4
-  ip: 181.115.207.114
-  port: 1080
+  ip: 200.105.192.6
+  port: 5678
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: BO
-    city: Santa Cruz
+    city: La Paz
+- proxy: socks4://190.104.8.142:14888
+  protocol: socks4
+  ip: 190.104.8.142
+  port: 14888
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: BO
+    city: La Paz
+- proxy: http://190.181.28.186:999
+  protocol: http
+  ip: 190.181.28.186
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: BO
+    city: Unknown
 - proxy: socks4://190.104.26.227:33638
   protocol: socks4
   ip: 190.104.26.227
@@ -18,10 +38,20 @@
   geolocation:
     country: BO
     city: La Paz
-- proxy: http://190.104.8.142:14888
+- proxy: http://190.186.237.103:80
   protocol: http
-  ip: 190.104.8.142
-  port: 14888
+  ip: 190.186.237.103
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: BO
+    city: Santa Cruz
+- proxy: http://190.104.26.227:33638
+  protocol: http
+  ip: 190.104.26.227
+  port: 33638
   https: false
   anonymity: transparent
   score: 1
@@ -38,23 +68,3 @@
   geolocation:
     country: BO
     city: Santa Cruz
-- proxy: http://190.186.237.103:80
-  protocol: http
-  ip: 190.186.237.103
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: BO
-    city: Santa Cruz
-- proxy: http://190.181.26.194:80
-  protocol: http
-  ip: 190.181.26.194
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: BO
-    city: La Paz
