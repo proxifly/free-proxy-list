@@ -18,16 +18,6 @@
   geolocation:
     country: MY
     city: Unknown
-- proxy: socks4://103.58.16.106:4145
-  protocol: socks4
-  ip: 103.58.16.106
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: MY
-    city: Unknown
 - proxy: https://58.26.247.226:443
   protocol: https
   ip: 58.26.247.226
@@ -38,10 +28,20 @@
   geolocation:
     country: MY
     city: Kota Kinabalu
-- proxy: https://43.216.197.62:7006
+- proxy: https://47.254.229.162:443
+  protocol: https
+  ip: 47.254.229.162
+  port: 443
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: MY
+    city: Kuala Lumpur
+- proxy: https://43.216.197.62:13352
   protocol: https
   ip: 43.216.197.62
-  port: 7006
+  port: 13352
   https: true
   anonymity: transparent
   score: 1
@@ -68,40 +68,10 @@
   geolocation:
     country: MY
     city: Kota Kinabalu
-- proxy: socks4://47.250.51.110:8443
-  protocol: socks4
-  ip: 47.250.51.110
-  port: 8443
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: MY
-    city: Kuala Lumpur
-- proxy: http://219.93.101.60:80
-  protocol: http
-  ip: 219.93.101.60
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: MY
-    city: Kota Kinabalu
-- proxy: socks4://47.250.51.110:1081
-  protocol: socks4
-  ip: 47.250.51.110
+- proxy: socks5://47.250.11.111:1081
+  protocol: socks5
+  ip: 47.250.11.111
   port: 1081
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: MY
-    city: Kuala Lumpur
-- proxy: socks4://47.250.51.110:3129
-  protocol: socks4
-  ip: 47.250.51.110
-  port: 3129
   https: false
   anonymity: transparent
   score: 1
@@ -118,6 +88,36 @@
   geolocation:
     country: MY
     city: Unknown
+- proxy: socks4://47.250.159.65:1080
+  protocol: socks4
+  ip: 47.250.159.65
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: MY
+    city: Kuala Lumpur
+- proxy: socks4://47.250.159.65:6969
+  protocol: socks4
+  ip: 47.250.159.65
+  port: 6969
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: MY
+    city: Kuala Lumpur
+- proxy: socks4://47.250.159.65:8889
+  protocol: socks4
+  ip: 47.250.159.65
+  port: 8889
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: MY
+    city: Kuala Lumpur
 - proxy: http://219.93.101.62:80
   protocol: http
   ip: 219.93.101.62
@@ -128,36 +128,36 @@
   geolocation:
     country: MY
     city: Kota Kinabalu
-- proxy: http://180.74.105.95:8080
+- proxy: http://219.93.101.60:80
   protocol: http
-  ip: 180.74.105.95
+  ip: 219.93.101.60
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: MY
+    city: Kota Kinabalu
+- proxy: http://113.23.230.90:8080
+  protocol: http
+  ip: 113.23.230.90
   port: 8080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: MY
-    city: Unknown
-- proxy: socks4://47.250.11.111:10000
-  protocol: socks4
-  ip: 47.250.11.111
-  port: 10000
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: MY
-    city: Kuala Lumpur
-- proxy: http://113.23.202.21:9898
+    city: Sungai Petani
+- proxy: http://175.138.75.83:8080
   protocol: http
-  ip: 113.23.202.21
-  port: 9898
+  ip: 175.138.75.83
+  port: 8080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: MY
-    city: Semenyih
+    city: Petaling Jaya
 - proxy: socks5://47.250.11.111:81
   protocol: socks5
   ip: 47.250.11.111
@@ -172,26 +172,6 @@
   protocol: socks5
   ip: 47.250.11.111
   port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: MY
-    city: Kuala Lumpur
-- proxy: socks5://47.250.159.65:8001
-  protocol: socks5
-  ip: 47.250.159.65
-  port: 8001
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: MY
-    city: Kuala Lumpur
-- proxy: socks5://47.250.159.65:9098
-  protocol: socks5
-  ip: 47.250.159.65
-  port: 9098
   https: false
   anonymity: transparent
   score: 1
@@ -318,46 +298,36 @@
   geolocation:
     country: MY
     city: Kuala Lumpur
-- proxy: http://180.73.81.70:8080
+- proxy: http://113.23.202.21:9898
   protocol: http
-  ip: 180.73.81.70
+  ip: 113.23.202.21
+  port: 9898
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: MY
+    city: Semenyih
+- proxy: http://180.74.105.95:8080
+  protocol: http
+  ip: 180.74.105.95
   port: 8080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: MY
-    city: Setapak
-- proxy: http://175.142.220.61:8080
+    city: Unknown
+- proxy: http://113.23.200.86:8081
   protocol: http
-  ip: 175.142.220.61
-  port: 8080
+  ip: 113.23.200.86
+  port: 8081
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: MY
-    city: Subang Jaya
-- proxy: http://113.23.230.90:8080
-  protocol: http
-  ip: 113.23.230.90
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: MY
-    city: Sungai Petani
-- proxy: http://47.250.140.201:7000
-  protocol: http
-  ip: 47.250.140.201
-  port: 7000
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: MY
-    city: Kuala Lumpur
+    city: Semenyih
 - proxy: http://219.94.75.2:8080
   protocol: http
   ip: 219.94.75.2
@@ -368,19 +338,9 @@
   geolocation:
     country: MY
     city: Seremban
-- proxy: http://219.93.111.125:9412
+- proxy: http://45.195.249.146:8080
   protocol: http
-  ip: 219.93.111.125
-  port: 9412
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: MY
-    city: Kuala Lumpur
-- proxy: http://45.195.249.150:8080
-  protocol: http
-  ip: 45.195.249.150
+  ip: 45.195.249.146
   port: 8080
   https: false
   anonymity: transparent
@@ -398,66 +358,6 @@
   geolocation:
     country: MY
     city: Johor Bahru
-- proxy: http://175.138.75.83:8080
-  protocol: http
-  ip: 175.138.75.83
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: MY
-    city: Petaling Jaya
-- proxy: http://1.32.57.85:5678
-  protocol: http
-  ip: 1.32.57.85
-  port: 5678
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: MY
-    city: Ipoh
-- proxy: http://45.117.228.97:4145
-  protocol: http
-  ip: 45.117.228.97
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: MY
-    city: Unknown
-- proxy: http://47.250.159.65:9098
-  protocol: http
-  ip: 47.250.159.65
-  port: 9098
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: MY
-    city: Kuala Lumpur
-- proxy: http://47.254.198.237:3128
-  protocol: http
-  ip: 47.254.198.237
-  port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: MY
-    city: Kuala Lumpur
-- proxy: http://103.58.16.106:4145
-  protocol: http
-  ip: 103.58.16.106
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: MY
-    city: Unknown
 - proxy: http://115.133.22.97:6666
   protocol: http
   ip: 115.133.22.97
@@ -468,9 +368,9 @@
   geolocation:
     country: MY
     city: Petaling Jaya
-- proxy: http://45.151.69.56:3128
+- proxy: http://47.250.123.237:3128
   protocol: http
-  ip: 45.151.69.56
+  ip: 47.250.123.237
   port: 3128
   https: false
   anonymity: transparent
@@ -478,20 +378,30 @@
   geolocation:
     country: MY
     city: Kuala Lumpur
-- proxy: http://175.144.198.226:31694
+- proxy: http://45.117.228.97:4145
   protocol: http
-  ip: 175.144.198.226
-  port: 31694
+  ip: 45.117.228.97
+  port: 4145
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: MY
-    city: Kangar
-- proxy: http://43.216.75.140:42761
+    city: Unknown
+- proxy: http://47.254.198.237:3128
   protocol: http
-  ip: 43.216.75.140
-  port: 42761
+  ip: 47.254.198.237
+  port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: MY
+    city: Kuala Lumpur
+- proxy: http://47.250.155.254:111
+  protocol: http
+  ip: 47.250.155.254
+  port: 111
   https: false
   anonymity: transparent
   score: 1
