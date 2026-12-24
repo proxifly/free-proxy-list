@@ -1,33 +1,13 @@
-- proxy: https://45.131.254.246:443
-  protocol: https
-  ip: 45.131.254.246
-  port: 443
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CH
-    city: Richterswil
-- proxy: https://194.0.213.133:9443
-  protocol: https
-  ip: 194.0.213.133
-  port: 9443
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CH
-    city: Unknown
-- proxy: http://178.83.168.2:999
+- proxy: http://34.65.99.32:3128
   protocol: http
-  ip: 178.83.168.2
-  port: 999
+  ip: 34.65.99.32
+  port: 3128
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: CH
-    city: Vevey
+    city: Zurich
 - proxy: http://193.148.250.155:8090
   protocol: http
   ip: 193.148.250.155
@@ -38,16 +18,16 @@
   geolocation:
     country: CH
     city: Zurich
-- proxy: http://74.242.169.16:3128
+- proxy: http://178.83.168.2:999
   protocol: http
-  ip: 74.242.169.16
-  port: 3128
+  ip: 178.83.168.2
+  port: 999
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: CH
-    city: Zurich
+    city: Vevey
 - proxy: socks5://91.92.155.207:1080
   protocol: socks5
   ip: 91.92.155.207
@@ -218,26 +198,6 @@
   geolocation:
     country: CH
     city: Geneva
-- proxy: http://16.63.207.85:80
-  protocol: http
-  ip: 16.63.207.85
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CH
-    city: Zurich
-- proxy: http://91.92.155.207:1080
-  protocol: http
-  ip: 91.92.155.207
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CH
-    city: Unknown
 - proxy: http://51.103.137.65:80
   protocol: http
   ip: 51.103.137.65
@@ -248,23 +208,3 @@
   geolocation:
     country: CH
     city: Zurich
-- proxy: http://62.220.129.81:8080
-  protocol: http
-  ip: 62.220.129.81
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CH
-    city: La Tour-de-Peilz
-- proxy: http://185.18.250.251:80
-  protocol: http
-  ip: 185.18.250.251
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CH
-    city: Unknown
