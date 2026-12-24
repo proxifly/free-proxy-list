@@ -158,6 +158,16 @@
   geolocation:
     country: IE
     city: Unknown
+- proxy: https://108.131.152.118:39317
+  protocol: https
+  ip: 108.131.152.118
+  port: 39317
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: IE
+    city: Dublin
 - proxy: https://89.124.11.85:443
   protocol: https
   ip: 89.124.11.85
@@ -188,16 +198,16 @@
   geolocation:
     country: IE
     city: Athlone
-- proxy: http://87.192.243.177:8080
-  protocol: http
-  ip: 87.192.243.177
-  port: 8080
-  https: false
+- proxy: https://108.131.152.118:26603
+  protocol: https
+  ip: 108.131.152.118
+  port: 26603
+  https: true
   anonymity: transparent
   score: 1
   geolocation:
     country: IE
-    city: Ennis
+    city: Dublin
 - proxy: http://87.192.231.122:3128
   protocol: http
   ip: 87.192.231.122
@@ -352,6 +362,26 @@
   protocol: socks5
   ip: 89.124.71.32
   port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: IE
+    city: Unknown
+- proxy: http://87.192.243.177:8080
+  protocol: http
+  ip: 87.192.243.177
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: IE
+    city: Ennis
+- proxy: http://87.192.231.122:3129
+  protocol: http
+  ip: 87.192.231.122
+  port: 3129
   https: false
   anonymity: transparent
   score: 1

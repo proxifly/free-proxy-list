@@ -1,3 +1,33 @@
+- proxy: https://45.131.254.246:443
+  protocol: https
+  ip: 45.131.254.246
+  port: 443
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CH
+    city: Richterswil
+- proxy: http://178.83.168.2:999
+  protocol: http
+  ip: 178.83.168.2
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CH
+    city: Vevey
+- proxy: http://193.148.250.155:8090
+  protocol: http
+  ip: 193.148.250.155
+  port: 8090
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CH
+    city: Zurich
 - proxy: http://62.220.129.81:8080
   protocol: http
   ip: 62.220.129.81
@@ -178,16 +208,6 @@
   geolocation:
     country: CH
     city: Geneva
-- proxy: http://193.148.250.155:8090
-  protocol: http
-  ip: 193.148.250.155
-  port: 8090
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CH
-    city: Zurich
 - proxy: http://34.65.99.32:3128
   protocol: http
   ip: 34.65.99.32
