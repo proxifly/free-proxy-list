@@ -1,5 +1,5 @@
-- proxy: socks5://107.189.11.28:7443
-  protocol: socks5
+- proxy: http://107.189.11.28:7443
+  protocol: http
   ip: 107.189.11.28
   port: 7443
   https: false
@@ -8,8 +8,8 @@
   geolocation:
     country: LU
     city: Luxembourg
-- proxy: http://107.189.11.28:7443
-  protocol: http
+- proxy: socks5://107.189.11.28:7443
+  protocol: socks5
   ip: 107.189.11.28
   port: 7443
   https: false
