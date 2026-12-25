@@ -1,13 +1,3 @@
-- proxy: https://46.246.39.246:443
-  protocol: https
-  ip: 46.246.39.246
-  port: 443
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: SE
-    city: Stockholm
 - proxy: http://185.146.173.20:80
   protocol: http
   ip: 185.146.173.20
@@ -18,36 +8,6 @@
   geolocation:
     country: SE
     city: Unknown
-- proxy: http://80.225.250.95:8888
-  protocol: http
-  ip: 80.225.250.95
-  port: 8888
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: SE
-    city: Unknown
-- proxy: http://84.8.248.36:3128
-  protocol: http
-  ip: 84.8.248.36
-  port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: SE
-    city: Unknown
-- proxy: http://194.14.207.87:80
-  protocol: http
-  ip: 194.14.207.87
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: SE
-    city: Falun
 - proxy: socks5://79.136.112.244:1080
   protocol: socks5
   ip: 79.136.112.244
@@ -558,16 +518,36 @@
   geolocation:
     country: SE
     city: Limhamn
-- proxy: http://194.14.207.87:8001
+- proxy: http://80.225.250.95:8888
   protocol: http
-  ip: 194.14.207.87
-  port: 8001
+  ip: 80.225.250.95
+  port: 8888
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: SE
-    city: Falun
+    city: Unknown
+- proxy: http://193.181.35.71:8118
+  protocol: http
+  ip: 193.181.35.71
+  port: 8118
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SE
+    city: Stockholm
+- proxy: http://84.8.248.36:3128
+  protocol: http
+  ip: 84.8.248.36
+  port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SE
+    city: Unknown
 - proxy: http://193.181.35.125:8118
   protocol: http
   ip: 193.181.35.125
@@ -578,3 +558,23 @@
   geolocation:
     country: SE
     city: Stockholm
+- proxy: http://194.14.207.87:8001
+  protocol: http
+  ip: 194.14.207.87
+  port: 8001
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SE
+    city: Falun
+- proxy: http://194.14.207.87:80
+  protocol: http
+  ip: 194.14.207.87
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SE
+    city: Falun

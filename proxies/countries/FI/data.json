@@ -39,19 +39,6 @@
     }
   },
   {
-    "proxy": "https://185.42.163.156:8443",
-    "protocol": "https",
-    "ip": "185.42.163.156",
-    "port": 8443,
-    "https": true,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "FI",
-      "city": "Unknown"
-    }
-  },
-  {
     "proxy": "https://37.27.36.211:8443",
     "protocol": "https",
     "ip": "37.27.36.211",
@@ -91,6 +78,19 @@
     }
   },
   {
+    "proxy": "http://65.109.189.103:443",
+    "protocol": "http",
+    "ip": "65.109.189.103",
+    "port": 443,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "FI",
+      "city": "Helsinki"
+    }
+  },
+  {
     "proxy": "socks5://65.109.189.103:443",
     "protocol": "socks5",
     "ip": "65.109.189.103",
@@ -104,10 +104,23 @@
     }
   },
   {
-    "proxy": "http://65.109.189.103:443",
-    "protocol": "http",
-    "ip": "65.109.189.103",
-    "port": 443,
+    "proxy": "socks4://95.216.117.50:9050",
+    "protocol": "socks4",
+    "ip": "95.216.117.50",
+    "port": 9050,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "FI",
+      "city": "Helsinki"
+    }
+  },
+  {
+    "proxy": "socks5://95.217.167.252:11110",
+    "protocol": "socks5",
+    "ip": "95.217.167.252",
+    "port": 11110,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
@@ -186,19 +199,6 @@
     "protocol": "socks5",
     "ip": "95.217.167.252",
     "port": 11117,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "FI",
-      "city": "Helsinki"
-    }
-  },
-  {
-    "proxy": "socks5://95.217.167.252:11114",
-    "protocol": "socks5",
-    "ip": "95.217.167.252",
-    "port": 11114,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
