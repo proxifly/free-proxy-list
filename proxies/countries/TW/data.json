@@ -13,11 +13,37 @@
     }
   },
   {
-    "proxy": "https://107.167.191.95:8443",
-    "protocol": "https",
-    "ip": "107.167.191.95",
-    "port": 8443,
-    "https": true,
+    "proxy": "socks4://211.22.151.163:60909",
+    "protocol": "socks4",
+    "ip": "211.22.151.163",
+    "port": 60909,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "TW",
+      "city": "Taichung"
+    }
+  },
+  {
+    "proxy": "socks4://125.228.94.153:4145",
+    "protocol": "socks4",
+    "ip": "125.228.94.153",
+    "port": 4145,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "TW",
+      "city": "Taipei"
+    }
+  },
+  {
+    "proxy": "socks4://125.228.94.199:4145",
+    "protocol": "socks4",
+    "ip": "125.228.94.199",
+    "port": 4145,
+    "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
@@ -52,42 +78,42 @@
     }
   },
   {
-    "proxy": "socks4://125.228.94.153:4145",
-    "protocol": "socks4",
-    "ip": "125.228.94.153",
-    "port": 4145,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "TW",
-      "city": "Taipei"
-    }
-  },
-  {
-    "proxy": "socks4://125.228.94.199:4145",
-    "protocol": "socks4",
-    "ip": "125.228.94.199",
-    "port": 4145,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "TW",
-      "city": "Taipei"
-    }
-  },
-  {
-    "proxy": "http://210.61.216.63:60808",
+    "proxy": "http://34.81.160.132:80",
     "protocol": "http",
-    "ip": "210.61.216.63",
+    "ip": "34.81.160.132",
+    "port": 80,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "TW",
+      "city": "Taipei"
+    }
+  },
+  {
+    "proxy": "http://60.251.191.5:80",
+    "protocol": "http",
+    "ip": "60.251.191.5",
+    "port": 80,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "TW",
+      "city": "Zhongli District"
+    }
+  },
+  {
+    "proxy": "http://203.73.62.104:60808",
+    "protocol": "http",
+    "ip": "203.73.62.104",
     "port": 60808,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "TW",
-      "city": "New Taipei"
+      "city": "Xizhi District"
     }
   },
   {
@@ -390,48 +416,9 @@
     }
   },
   {
-    "proxy": "http://60.251.191.5:80",
+    "proxy": "http://210.61.216.63:60808",
     "protocol": "http",
-    "ip": "60.251.191.5",
-    "port": 80,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "TW",
-      "city": "Zhongli District"
-    }
-  },
-  {
-    "proxy": "http://122.116.180.77:8080",
-    "protocol": "http",
-    "ip": "122.116.180.77",
-    "port": 8080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "TW",
-      "city": "Taoyuan District"
-    }
-  },
-  {
-    "proxy": "http://60.250.205.181:80",
-    "protocol": "http",
-    "ip": "60.250.205.181",
-    "port": 80,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "TW",
-      "city": "Zhubei"
-    }
-  },
-  {
-    "proxy": "http://61.216.156.222:60808",
-    "protocol": "http",
-    "ip": "61.216.156.222",
+    "ip": "210.61.216.63",
     "port": 60808,
     "https": false,
     "anonymity": "transparent",
@@ -442,16 +429,29 @@
     }
   },
   {
-    "proxy": "http://34.80.202.6:3128",
+    "proxy": "http://27.147.28.73:8080",
     "protocol": "http",
-    "ip": "34.80.202.6",
-    "port": 3128,
+    "ip": "27.147.28.73",
+    "port": 8080,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "TW",
-      "city": "Taipei"
+      "city": "New Taipei"
+    }
+  },
+  {
+    "proxy": "http://211.22.151.163:60808",
+    "protocol": "http",
+    "ip": "211.22.151.163",
+    "port": 60808,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "TW",
+      "city": "Taichung"
     }
   },
   {
@@ -468,16 +468,29 @@
     }
   },
   {
-    "proxy": "http://27.147.28.73:8080",
+    "proxy": "http://34.80.202.6:3128",
     "protocol": "http",
-    "ip": "27.147.28.73",
+    "ip": "34.80.202.6",
+    "port": 3128,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "TW",
+      "city": "Taipei"
+    }
+  },
+  {
+    "proxy": "http://210.201.86.72:8080",
+    "protocol": "http",
+    "ip": "210.201.86.72",
     "port": 8080,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "TW",
-      "city": "New Taipei"
+      "city": "Chang-hua"
     }
   },
   {
@@ -507,32 +520,6 @@
     }
   },
   {
-    "proxy": "http://35.189.183.169:3128",
-    "protocol": "http",
-    "ip": "35.189.183.169",
-    "port": 3128,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "TW",
-      "city": "Taipei"
-    }
-  },
-  {
-    "proxy": "http://34.81.160.132:80",
-    "protocol": "http",
-    "ip": "34.81.160.132",
-    "port": 80,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "TW",
-      "city": "Taipei"
-    }
-  },
-  {
     "proxy": "http://122.116.125.115:8888",
     "protocol": "http",
     "ip": "122.116.125.115",
@@ -546,42 +533,16 @@
     }
   },
   {
-    "proxy": "http://220.132.41.160:1088",
+    "proxy": "http://35.189.183.169:3128",
     "protocol": "http",
-    "ip": "220.132.41.160",
-    "port": 1088,
+    "ip": "35.189.183.169",
+    "port": 3128,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "TW",
-      "city": "Chiayi City"
-    }
-  },
-  {
-    "proxy": "http://210.201.86.72:8080",
-    "protocol": "http",
-    "ip": "210.201.86.72",
-    "port": 8080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "TW",
-      "city": "Chang-hua"
-    }
-  },
-  {
-    "proxy": "http://114.34.205.21:1080",
-    "protocol": "http",
-    "ip": "114.34.205.21",
-    "port": 1080,
-    "https": false,
-    "anonymity": "transparent",
-    "score": 1,
-    "geolocation": {
-      "country": "TW",
-      "city": "Taoyuan District"
+      "city": "Taipei"
     }
   },
   {
@@ -598,16 +559,29 @@
     }
   },
   {
-    "proxy": "http://60.248.101.198:80",
+    "proxy": "http://125.228.94.153:4145",
     "protocol": "http",
-    "ip": "60.248.101.198",
-    "port": 80,
+    "ip": "125.228.94.153",
+    "port": 4145,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
     "geolocation": {
       "country": "TW",
       "city": "Taipei"
+    }
+  },
+  {
+    "proxy": "http://61.216.156.222:60808",
+    "protocol": "http",
+    "ip": "61.216.156.222",
+    "port": 60808,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "TW",
+      "city": "New Taipei"
     }
   }
 ]

@@ -8,20 +8,30 @@
   geolocation:
     country: AE
     city: Unknown
-- proxy: http://47.91.109.17:45
-  protocol: http
-  ip: 47.91.109.17
-  port: 45
+- proxy: socks5://47.91.121.127:6379
+  protocol: socks5
+  ip: 47.91.121.127
+  port: 6379
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: AE
     city: Dubai
-- proxy: http://47.91.120.190:9098
-  protocol: http
-  ip: 47.91.120.190
-  port: 9098
+- proxy: socks5://47.91.121.127:8083
+  protocol: socks5
+  ip: 47.91.121.127
+  port: 8083
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: AE
+    city: Dubai
+- proxy: socks5://47.91.121.127:8081
+  protocol: socks5
+  ip: 47.91.121.127
+  port: 8081
   https: false
   anonymity: transparent
   score: 1
@@ -72,16 +82,6 @@
   protocol: socks5
   ip: 47.91.110.148
   port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: AE
-    city: Dubai
-- proxy: socks5://47.91.121.127:20000
-  protocol: socks5
-  ip: 47.91.121.127
-  port: 20000
   https: false
   anonymity: transparent
   score: 1
@@ -308,53 +308,33 @@
   geolocation:
     country: AE
     city: Dubai
-- proxy: http://3.28.135.6:443
+- proxy: http://47.91.120.190:3128
   protocol: http
-  ip: 3.28.135.6
-  port: 443
+  ip: 47.91.120.190
+  port: 3128
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: AE
     city: Dubai
-- proxy: http://47.91.109.17:1081
+- proxy: http://84.235.244.198:3128
   protocol: http
-  ip: 47.91.109.17
-  port: 1081
+  ip: 84.235.244.198
+  port: 3128
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: AE
     city: Dubai
-- proxy: http://129.151.130.247:1111
+- proxy: http://181.214.1.60:80
   protocol: http
-  ip: 129.151.130.247
-  port: 1111
+  ip: 181.214.1.60
+  port: 80
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: AE
     city: Unknown
-- proxy: http://47.91.110.148:8008
-  protocol: http
-  ip: 47.91.110.148
-  port: 8008
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: AE
-    city: Dubai
-- proxy: http://47.91.110.148:13
-  protocol: http
-  ip: 47.91.110.148
-  port: 13
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: AE
-    city: Dubai

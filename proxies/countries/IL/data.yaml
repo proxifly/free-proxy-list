@@ -1,7 +1,17 @@
-- proxy: https://51.17.99.135:9002
+- proxy: https://62.90.77.30:443
   protocol: https
-  ip: 51.17.99.135
-  port: 9002
+  ip: 62.90.77.30
+  port: 443
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: IL
+    city: Ramat Gan
+- proxy: https://51.16.4.39:42804
+  protocol: https
+  ip: 51.16.4.39
+  port: 42804
   https: true
   anonymity: transparent
   score: 1
@@ -18,6 +28,56 @@
   geolocation:
     country: IL
     city: Tel Aviv
+- proxy: https://51.17.99.116:58504
+  protocol: https
+  ip: 51.17.99.116
+  port: 58504
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: IL
+    city: Tel Aviv
+- proxy: https://51.17.99.135:40050
+  protocol: https
+  ip: 51.17.99.135
+  port: 40050
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: IL
+    city: Tel Aviv
+- proxy: https://51.16.4.39:56787
+  protocol: https
+  ip: 51.16.4.39
+  port: 56787
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: IL
+    city: Tel Aviv
+- proxy: https://51.16.4.39:27416
+  protocol: https
+  ip: 51.16.4.39
+  port: 27416
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: IL
+    city: Tel Aviv
+- proxy: http://147.236.181.86:50009
+  protocol: http
+  ip: 147.236.181.86
+  port: 50009
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: IL
+    city: '''Ezer'
 - proxy: socks5://80.65.211.149:8888
   protocol: socks5
   ip: 80.65.211.149
@@ -138,16 +198,6 @@
   geolocation:
     country: IL
     city: Jerusalem
-- proxy: http://51.16.4.39:26375
-  protocol: http
-  ip: 51.16.4.39
-  port: 26375
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: IL
-    city: Tel Aviv
 - proxy: http://51.17.99.116:212
   protocol: http
   ip: 51.17.99.116
@@ -158,6 +208,16 @@
   geolocation:
     country: IL
     city: Tel Aviv
+- proxy: http://193.202.8.26:8085
+  protocol: http
+  ip: 193.202.8.26
+  port: 8085
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: IL
+    city: Unknown
 - proxy: http://77.91.74.77:80
   protocol: http
   ip: 77.91.74.77
