@@ -1,3 +1,13 @@
+- proxy: socks4://188.150.229.60:5678
+  protocol: socks4
+  ip: 188.150.229.60
+  port: 5678
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SE
+    city: Lund
 - proxy: http://185.146.173.20:80
   protocol: http
   ip: 185.146.173.20
@@ -8,6 +18,36 @@
   geolocation:
     country: SE
     city: Unknown
+- proxy: http://194.14.207.87:8001
+  protocol: http
+  ip: 194.14.207.87
+  port: 8001
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SE
+    city: Falun
+- proxy: http://80.225.250.95:8888
+  protocol: http
+  ip: 80.225.250.95
+  port: 8888
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SE
+    city: Unknown
+- proxy: http://194.14.207.87:80
+  protocol: http
+  ip: 194.14.207.87
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SE
+    city: Falun
 - proxy: socks5://79.136.112.244:1080
   protocol: socks5
   ip: 79.136.112.244
@@ -518,19 +558,39 @@
   geolocation:
     country: SE
     city: Limhamn
-- proxy: http://80.225.250.95:8888
+- proxy: http://46.59.120.87:81
   protocol: http
-  ip: 80.225.250.95
-  port: 8888
+  ip: 46.59.120.87
+  port: 81
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: SE
-    city: Unknown
-- proxy: http://193.181.35.71:8118
+    city: Laholm
+- proxy: http://193.181.35.159:8118
   protocol: http
-  ip: 193.181.35.71
+  ip: 193.181.35.159
+  port: 8118
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SE
+    city: Stockholm
+- proxy: http://193.181.35.125:8118
+  protocol: http
+  ip: 193.181.35.125
+  port: 8118
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: SE
+    city: Stockholm
+- proxy: http://193.181.35.215:8118
+  protocol: http
+  ip: 193.181.35.215
   port: 8118
   https: false
   anonymity: transparent
@@ -548,9 +608,9 @@
   geolocation:
     country: SE
     city: Unknown
-- proxy: http://193.181.35.125:8118
+- proxy: http://193.181.35.171:8118
   protocol: http
-  ip: 193.181.35.125
+  ip: 193.181.35.171
   port: 8118
   https: false
   anonymity: transparent
@@ -558,23 +618,13 @@
   geolocation:
     country: SE
     city: Stockholm
-- proxy: http://194.14.207.87:8001
+- proxy: http://81.228.44.187:65530
   protocol: http
-  ip: 194.14.207.87
-  port: 8001
+  ip: 81.228.44.187
+  port: 65530
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: SE
-    city: Falun
-- proxy: http://194.14.207.87:80
-  protocol: http
-  ip: 194.14.207.87
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: SE
-    city: Falun
+    city: Kinna

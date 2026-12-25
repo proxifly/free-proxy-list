@@ -1,3 +1,33 @@
+- proxy: socks4://179.189.219.98:4145
+  protocol: socks4
+  ip: 179.189.219.98
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: PY
+    city: Asunción
+- proxy: socks4://190.104.143.94:4153
+  protocol: socks4
+  ip: 190.104.143.94
+  port: 4153
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: PY
+    city: Asunción
+- proxy: https://181.126.49.38:443
+  protocol: https
+  ip: 181.126.49.38
+  port: 443
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: PY
+    city: Ita
 - proxy: socks5://181.94.197.37:13049
   protocol: socks5
   ip: 181.94.197.37
@@ -18,19 +48,39 @@
   geolocation:
     country: PY
     city: Asunción
-- proxy: http://170.83.243.40:9991
+- proxy: http://181.78.94.238:999
   protocol: http
-  ip: 170.83.243.40
+  ip: 181.78.94.238
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: PY
+    city: Asunción
+- proxy: http://181.78.94.23:9991
+  protocol: http
+  ip: 181.78.94.23
   port: 9991
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: PY
-    city: Unknown
-- proxy: http://45.177.16.129:999
+    city: Asunción
+- proxy: http://181.78.27.38:999
   protocol: http
-  ip: 45.177.16.129
+  ip: 181.78.27.38
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: PY
+    city: Asunción
+- proxy: http://45.177.16.131:999
+  protocol: http
+  ip: 45.177.16.131
   port: 999
   https: false
   anonymity: transparent
@@ -38,26 +88,36 @@
   geolocation:
     country: PY
     city: Ciudad del Este
-- proxy: http://170.83.242.77:999
+- proxy: http://45.177.16.134:999
   protocol: http
-  ip: 170.83.242.77
+  ip: 45.177.16.134
   port: 999
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: PY
-    city: Unknown
-- proxy: http://170.245.132.85:999
+    city: Ciudad del Este
+- proxy: http://45.184.111.69:999
   protocol: http
-  ip: 170.245.132.85
+  ip: 45.184.111.69
   port: 999
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: PY
-    city: Carapegua
+    city: Asunción
+- proxy: http://181.78.27.39:999
+  protocol: http
+  ip: 181.78.27.39
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: PY
+    city: Asunción
 - proxy: http://45.177.16.133:999
   protocol: http
   ip: 45.177.16.133
@@ -68,9 +128,9 @@
   geolocation:
     country: PY
     city: Ciudad del Este
-- proxy: http://45.177.16.130:999
+- proxy: http://45.177.16.136:999
   protocol: http
-  ip: 45.177.16.130
+  ip: 45.177.16.136
   port: 999
   https: false
   anonymity: transparent
@@ -78,36 +138,36 @@
   geolocation:
     country: PY
     city: Ciudad del Este
-- proxy: http://190.128.228.182:80
+- proxy: http://170.245.132.81:999
   protocol: http
-  ip: 190.128.228.182
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: PY
-    city: Asunción
-- proxy: http://138.186.63.138:80
-  protocol: http
-  ip: 138.186.63.138
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: PY
-    city: Asunción
-- proxy: http://170.83.243.40:999
-  protocol: http
-  ip: 170.83.243.40
+  ip: 170.245.132.81
   port: 999
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: PY
-    city: Unknown
+    city: Carapegua
+- proxy: http://45.177.16.137:999
+  protocol: http
+  ip: 45.177.16.137
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: PY
+    city: Ciudad del Este
+- proxy: http://45.184.111.70:999
+  protocol: http
+  ip: 45.184.111.70
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: PY
+    city: Asunción
 - proxy: http://190.128.131.126:8080
   protocol: http
   ip: 190.128.131.126
@@ -118,6 +178,16 @@
   geolocation:
     country: PY
     city: Villa Elisa
+- proxy: http://190.128.228.182:80
+  protocol: http
+  ip: 190.128.228.182
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: PY
+    city: Asunción
 - proxy: http://170.83.242.250:999
   protocol: http
   ip: 170.83.242.250
@@ -138,20 +208,20 @@
   geolocation:
     country: PY
     city: Asunción
-- proxy: http://181.78.27.39:999
+- proxy: http://138.186.63.138:80
   protocol: http
-  ip: 181.78.27.39
-  port: 999
+  ip: 138.186.63.138
+  port: 80
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: PY
     city: Asunción
-- proxy: http://181.78.95.73:999
+- proxy: http://179.189.219.98:4145
   protocol: http
-  ip: 181.78.95.73
-  port: 999
+  ip: 179.189.219.98
+  port: 4145
   https: false
   anonymity: transparent
   score: 1

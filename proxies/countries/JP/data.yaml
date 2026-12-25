@@ -8,16 +8,16 @@
   geolocation:
     country: JP
     city: Tokyo
-- proxy: socks5://101.36.104.46:10808
+- proxy: socks5://132.226.7.23:30277
   protocol: socks5
-  ip: 101.36.104.46
-  port: 10808
+  ip: 132.226.7.23
+  port: 30277
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: JP
-    city: Tokyo
+    city: Unknown
 - proxy: socks5://3.112.2.13:10808
   protocol: socks5
   ip: 3.112.2.13
@@ -28,30 +28,20 @@
   geolocation:
     country: JP
     city: Tokyo
-- proxy: https://64.176.51.83:8443
-  protocol: https
-  ip: 64.176.51.83
-  port: 8443
-  https: true
+- proxy: socks5://212.87.223.222:1080
+  protocol: socks5
+  ip: 212.87.223.222
+  port: 1080
+  https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: JP
-    city: Osaka
+    city: Tokyo
 - proxy: https://14.137.237.91:443
   protocol: https
   ip: 14.137.237.91
   port: 443
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: JP
-    city: Unknown
-- proxy: https://140.238.50.134:1234
-  protocol: https
-  ip: 140.238.50.134
-  port: 1234
   https: true
   anonymity: transparent
   score: 1
@@ -78,6 +68,16 @@
   geolocation:
     country: JP
     city: Tokyo
+- proxy: https://52.195.147.51:20136
+  protocol: https
+  ip: 52.195.147.51
+  port: 20136
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: JP
+    city: Tokyo
 - proxy: https://64.110.115.217:443
   protocol: https
   ip: 64.110.115.217
@@ -88,40 +88,20 @@
   geolocation:
     country: JP
     city: Osaka
-- proxy: https://52.195.147.51:14533
-  protocol: https
-  ip: 52.195.147.51
-  port: 14533
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: JP
-    city: Tokyo
-- proxy: https://40.192.70.191:24073
+- proxy: https://40.192.70.191:21204
   protocol: https
   ip: 40.192.70.191
-  port: 24073
+  port: 21204
   https: true
   anonymity: transparent
   score: 1
   geolocation:
     country: JP
     city: Osaka
-- proxy: https://13.208.246.143:10912
+- proxy: https://40.192.70.191:9850
   protocol: https
-  ip: 13.208.246.143
-  port: 10912
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: JP
-    city: Osaka
-- proxy: https://13.208.246.143:20525
-  protocol: https
-  ip: 13.208.246.143
-  port: 20525
+  ip: 40.192.70.191
+  port: 9850
   https: true
   anonymity: transparent
   score: 1
@@ -138,66 +118,46 @@
   geolocation:
     country: JP
     city: Osaka
-- proxy: https://43.207.113.167:13264
-  protocol: https
-  ip: 43.207.113.167
-  port: 13264
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: JP
-    city: Tokyo
-- proxy: https://52.195.147.51:15245
-  protocol: https
-  ip: 52.195.147.51
-  port: 15245
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: JP
-    city: Tokyo
-- proxy: https://40.192.70.191:18581
+- proxy: https://40.192.70.191:56597
   protocol: https
   ip: 40.192.70.191
-  port: 18581
+  port: 56597
   https: true
   anonymity: transparent
   score: 1
   geolocation:
     country: JP
     city: Osaka
-- proxy: https://13.208.246.143:7970
+- proxy: https://13.208.246.143:56820
   protocol: https
   ip: 13.208.246.143
-  port: 7970
+  port: 56820
   https: true
   anonymity: transparent
   score: 1
   geolocation:
     country: JP
     city: Osaka
-- proxy: http://116.80.49.152:6000
-  protocol: http
-  ip: 116.80.49.152
-  port: 6000
-  https: false
+- proxy: https://13.208.246.143:47596
+  protocol: https
+  ip: 13.208.246.143
+  port: 47596
+  https: true
   anonymity: transparent
   score: 1
   geolocation:
     country: JP
-    city: Unknown
-- proxy: http://116.80.49.179:6000
-  protocol: http
-  ip: 116.80.49.179
-  port: 6000
-  https: false
+    city: Osaka
+- proxy: https://15.152.38.117:4671
+  protocol: https
+  ip: 15.152.38.117
+  port: 4671
+  https: true
   anonymity: transparent
   score: 1
   geolocation:
     country: JP
-    city: Unknown
+    city: Osaka
 - proxy: http://178.130.47.129:1082
   protocol: http
   ip: 178.130.47.129
@@ -268,6 +228,26 @@
   geolocation:
     country: JP
     city: Unknown
+- proxy: socks5://212.87.220.155:1080
+  protocol: socks5
+  ip: 212.87.220.155
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: JP
+    city: Tokyo
+- proxy: socks5://101.36.104.46:10808
+  protocol: socks5
+  ip: 101.36.104.46
+  port: 10808
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: JP
+    city: Tokyo
 - proxy: http://20.46.182.95:8080
   protocol: http
   ip: 20.46.182.95
@@ -278,19 +258,169 @@
   geolocation:
     country: JP
     city: Tokyo
-- proxy: socks4://47.91.29.151:9091
+- proxy: socks4://212.87.220.155:1080
   protocol: socks4
-  ip: 47.91.29.151
-  port: 9091
+  ip: 212.87.220.155
+  port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: JP
     city: Tokyo
+- proxy: http://126.209.53.120:8082
+  protocol: http
+  ip: 126.209.53.120
+  port: 8082
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: JP
+    city: Unknown
+- proxy: socks5://8.221.141.88:3129
+  protocol: socks5
+  ip: 8.221.141.88
+  port: 3129
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: JP
+    city: Tokyo
+- proxy: socks5://8.221.139.222:6666
+  protocol: socks5
+  ip: 8.221.139.222
+  port: 6666
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: JP
+    city: Tokyo
+- proxy: socks5://8.221.139.222:9992
+  protocol: socks5
+  ip: 8.221.139.222
+  port: 9992
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: JP
+    city: Tokyo
+- proxy: socks5://8.221.139.222:8108
+  protocol: socks5
+  ip: 8.221.139.222
+  port: 8108
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: JP
+    city: Tokyo
+- proxy: socks5://8.221.141.88:1234
+  protocol: socks5
+  ip: 8.221.141.88
+  port: 1234
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: JP
+    city: Tokyo
+- proxy: socks5://8.221.141.88:9507
+  protocol: socks5
+  ip: 8.221.141.88
+  port: 9507
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: JP
+    city: Tokyo
+- proxy: http://126.209.107.12:8080
+  protocol: http
+  ip: 126.209.107.12
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: JP
+    city: Unknown
+- proxy: http://64.176.55.231:8886
+  protocol: http
+  ip: 64.176.55.231
+  port: 8886
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: JP
+    city: Osaka
+- proxy: http://158.101.89.163:3123
+  protocol: http
+  ip: 158.101.89.163
+  port: 3123
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: JP
+    city: Unknown
 - proxy: http://140.238.32.108:3128
   protocol: http
   ip: 140.238.32.108
+  port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: JP
+    city: Unknown
+- proxy: http://126.209.3.199:5050
+  protocol: http
+  ip: 126.209.3.199
+  port: 5050
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: JP
+    city: Unknown
+- proxy: http://116.80.49.152:6000
+  protocol: http
+  ip: 116.80.49.152
+  port: 6000
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: JP
+    city: Unknown
+- proxy: http://126.209.13.13:8087
+  protocol: http
+  ip: 126.209.13.13
+  port: 8087
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: JP
+    city: Unknown
+- proxy: http://116.80.49.78:6000
+  protocol: http
+  ip: 116.80.49.78
+  port: 6000
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: JP
+    city: Unknown
+- proxy: http://168.138.202.218:3128
+  protocol: http
+  ip: 168.138.202.218
   port: 3128
   https: false
   anonymity: transparent
@@ -308,6 +438,16 @@
   geolocation:
     country: JP
     city: Tokyo
+- proxy: http://126.209.110.252:8082
+  protocol: http
+  ip: 126.209.110.252
+  port: 8082
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: JP
+    city: Unknown
 - proxy: socks5://152.69.202.88:1080
   protocol: socks5
   ip: 152.69.202.88
@@ -318,10 +458,40 @@
   geolocation:
     country: JP
     city: Osaka
-- proxy: socks4://47.91.29.151:8081
-  protocol: socks4
+- proxy: socks5://202.78.167.58:9050
+  protocol: socks5
+  ip: 202.78.167.58
+  port: 9050
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: JP
+    city: Tokyo
+- proxy: http://61.118.38.234:60808
+  protocol: http
+  ip: 61.118.38.234
+  port: 60808
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: JP
+    city: Takasago
+- proxy: http://126.209.49.156:8082
+  protocol: http
+  ip: 126.209.49.156
+  port: 8082
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: JP
+    city: Wakayama
+- proxy: http://47.91.29.151:1081
+  protocol: http
   ip: 47.91.29.151
-  port: 8081
+  port: 1081
   https: false
   anonymity: transparent
   score: 1
@@ -338,90 +508,10 @@
   geolocation:
     country: JP
     city: Unknown
-- proxy: http://126.209.105.226:5050
-  protocol: http
-  ip: 126.209.105.226
-  port: 5050
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: JP
-    city: Unknown
-- proxy: http://126.209.107.11:8080
-  protocol: http
-  ip: 126.209.107.11
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: JP
-    city: Unknown
-- proxy: http://8.221.139.222:6379
-  protocol: http
-  ip: 8.221.139.222
-  port: 6379
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: JP
-    city: Tokyo
-- proxy: http://8.221.139.222:5060
-  protocol: http
-  ip: 8.221.139.222
-  port: 5060
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: JP
-    city: Tokyo
-- proxy: http://8.221.139.222:3128
-  protocol: http
-  ip: 8.221.139.222
-  port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: JP
-    city: Tokyo
 - proxy: socks5://8.221.138.111:2000
   protocol: socks5
   ip: 8.221.138.111
   port: 2000
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: JP
-    city: Tokyo
-- proxy: http://126.209.107.170:8082
-  protocol: http
-  ip: 126.209.107.170
-  port: 8082
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: JP
-    city: Unknown
-- proxy: http://126.209.13.2:8085
-  protocol: http
-  ip: 126.209.13.2
-  port: 8085
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: JP
-    city: Unknown
-- proxy: socks5://212.87.223.222:1080
-  protocol: socks5
-  ip: 212.87.223.222
-  port: 1080
   https: false
   anonymity: transparent
   score: 1
@@ -478,16 +568,6 @@
   geolocation:
     country: JP
     city: Tokyo
-- proxy: socks5://202.78.167.58:9050
-  protocol: socks5
-  ip: 202.78.167.58
-  port: 9050
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: JP
-    city: Tokyo
 - proxy: socks5://132.145.125.61:1080
   protocol: socks5
   ip: 132.145.125.61
@@ -518,50 +598,10 @@
   geolocation:
     country: JP
     city: Tokyo
-- proxy: socks5://132.226.7.23:30277
-  protocol: socks5
-  ip: 132.226.7.23
-  port: 30277
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: JP
-    city: Unknown
 - proxy: socks5://47.91.29.151:6666
   protocol: socks5
   ip: 47.91.29.151
   port: 6666
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: JP
-    city: Tokyo
-- proxy: socks5://8.221.141.88:8101
-  protocol: socks5
-  ip: 8.221.141.88
-  port: 8101
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: JP
-    city: Tokyo
-- proxy: socks5://8.221.141.88:9988
-  protocol: socks5
-  ip: 8.221.141.88
-  port: 9988
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: JP
-    city: Tokyo
-- proxy: socks5://8.221.141.88:2022
-  protocol: socks5
-  ip: 8.221.141.88
-  port: 2022
   https: false
   anonymity: transparent
   score: 1
@@ -1248,49 +1288,9 @@
   geolocation:
     country: JP
     city: Tokyo
-- proxy: http://168.138.202.218:3128
+- proxy: http://126.209.107.170:8082
   protocol: http
-  ip: 168.138.202.218
-  port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: JP
-    city: Unknown
-- proxy: http://157.101.165.36:80
-  protocol: http
-  ip: 157.101.165.36
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: JP
-    city: Unknown
-- proxy: http://126.209.17.233:8080
-  protocol: http
-  ip: 126.209.17.233
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: JP
-    city: Unknown
-- proxy: http://116.80.59.31:8443
-  protocol: http
-  ip: 116.80.59.31
-  port: 8443
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: JP
-    city: Unknown
-- proxy: http://126.209.53.120:8082
-  protocol: http
-  ip: 126.209.53.120
+  ip: 126.209.107.170
   port: 8082
   https: false
   anonymity: transparent
@@ -1298,19 +1298,19 @@
   geolocation:
     country: JP
     city: Unknown
-- proxy: http://126.209.2.2:8081
+- proxy: http://126.209.13.2:8085
   protocol: http
-  ip: 126.209.2.2
-  port: 8081
+  ip: 126.209.13.2
+  port: 8085
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: JP
     city: Unknown
-- proxy: http://116.80.49.78:6000
+- proxy: http://116.80.49.179:6000
   protocol: http
-  ip: 116.80.49.78
+  ip: 116.80.49.179
   port: 6000
   https: false
   anonymity: transparent
@@ -1318,10 +1318,20 @@
   geolocation:
     country: JP
     city: Unknown
-- proxy: http://126.209.110.244:8082
+- proxy: http://126.209.107.171:8082
   protocol: http
-  ip: 126.209.110.244
+  ip: 126.209.107.171
   port: 8082
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: JP
+    city: Unknown
+- proxy: http://126.209.75.83:5050
+  protocol: http
+  ip: 126.209.75.83
+  port: 5050
   https: false
   anonymity: transparent
   score: 1
@@ -1338,50 +1348,60 @@
   geolocation:
     country: JP
     city: Unknown
-- proxy: http://150.95.26.146:7080
+- proxy: http://43.251.117.226:45787
   protocol: http
-  ip: 150.95.26.146
-  port: 7080
+  ip: 43.251.117.226
+  port: 45787
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: JP
-    city: Unknown
-- proxy: http://126.209.105.227:5050
+    city: Tokyo
+- proxy: http://8.221.138.111:8083
   protocol: http
-  ip: 126.209.105.227
-  port: 5050
+  ip: 8.221.138.111
+  port: 8083
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: JP
-    city: Unknown
-- proxy: http://126.209.107.13:8080
+    city: Tokyo
+- proxy: http://103.142.141.71:80
   protocol: http
-  ip: 126.209.107.13
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: JP
-    city: Unknown
-- proxy: http://133.18.234.13:80
-  protocol: http
-  ip: 133.18.234.13
+  ip: 103.142.141.71
   port: 80
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: JP
-    city: Unknown
-- proxy: http://212.87.220.155:3128
+    city: Tokyo
+- proxy: http://54.92.66.126:3128
   protocol: http
-  ip: 212.87.220.155
+  ip: 54.92.66.126
   port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: JP
+    city: Tokyo
+- proxy: http://203.78.235.132:3128
+  protocol: http
+  ip: 203.78.235.132
+  port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: JP
+    city: Fukuoka
+- proxy: http://210.148.141.4:8080
+  protocol: http
+  ip: 210.148.141.4
+  port: 8080
   https: false
   anonymity: transparent
   score: 1
@@ -1398,30 +1418,40 @@
   geolocation:
     country: JP
     city: Tokyo
-- proxy: http://43.207.113.167:45850
+- proxy: http://157.101.165.228:80
   protocol: http
-  ip: 43.207.113.167
-  port: 45850
+  ip: 157.101.165.228
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: JP
+    city: Unknown
+- proxy: http://101.36.104.239:10808
+  protocol: http
+  ip: 101.36.104.239
+  port: 10808
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: JP
     city: Tokyo
-- proxy: http://210.48.237.116:8080
+- proxy: http://8.209.246.166:8888
   protocol: http
-  ip: 210.48.237.116
-  port: 8080
+  ip: 8.209.246.166
+  port: 8888
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: JP
-    city: Kasukabe
-- proxy: http://103.142.141.71:80
+    city: Tokyo
+- proxy: http://47.91.29.151:1311
   protocol: http
-  ip: 103.142.141.71
-  port: 80
+  ip: 47.91.29.151
+  port: 1311
   https: false
   anonymity: transparent
   score: 1
@@ -1448,46 +1478,6 @@
   geolocation:
     country: JP
     city: Tokyo
-- proxy: http://8.221.138.111:8083
-  protocol: http
-  ip: 8.221.138.111
-  port: 8083
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: JP
-    city: Tokyo
-- proxy: http://126.209.107.171:8082
-  protocol: http
-  ip: 126.209.107.171
-  port: 8082
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: JP
-    city: Unknown
-- proxy: http://126.209.13.13:8087
-  protocol: http
-  ip: 126.209.13.13
-  port: 8087
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: JP
-    city: Unknown
-- proxy: http://172.104.80.244:8080
-  protocol: http
-  ip: 172.104.80.244
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: JP
-    city: Tokyo
 - proxy: http://101.36.104.46:10808
   protocol: http
   ip: 101.36.104.46
@@ -1498,26 +1488,36 @@
   geolocation:
     country: JP
     city: Tokyo
-- proxy: http://40.192.70.191:17825
+- proxy: http://212.87.220.155:3128
   protocol: http
-  ip: 40.192.70.191
-  port: 17825
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: JP
-    city: Osaka
-- proxy: http://203.78.235.132:3128
-  protocol: http
-  ip: 203.78.235.132
+  ip: 212.87.220.155
   port: 3128
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: JP
-    city: Fukuoka
+    city: Tokyo
+- proxy: http://210.48.237.116:8080
+  protocol: http
+  ip: 210.48.237.116
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: JP
+    city: Kasukabe
+- proxy: http://172.104.80.244:8080
+  protocol: http
+  ip: 172.104.80.244
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: JP
+    city: Tokyo
 - proxy: http://160.16.105.145:8080
   protocol: http
   ip: 160.16.105.145
@@ -1528,66 +1528,16 @@
   geolocation:
     country: JP
     city: Tokyo
-- proxy: http://15.152.38.117:9065
+- proxy: http://133.18.234.13:80
   protocol: http
-  ip: 15.152.38.117
-  port: 9065
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: JP
-    city: Osaka
-- proxy: http://54.92.66.126:3128
-  protocol: http
-  ip: 54.92.66.126
-  port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: JP
-    city: Tokyo
-- proxy: http://43.251.117.226:45787
-  protocol: http
-  ip: 43.251.117.226
-  port: 45787
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: JP
-    city: Tokyo
-- proxy: http://8.209.246.166:8888
-  protocol: http
-  ip: 8.209.246.166
-  port: 8888
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: JP
-    city: Tokyo
-- proxy: http://126.209.110.96:8087
-  protocol: http
-  ip: 126.209.110.96
-  port: 8087
+  ip: 133.18.234.13
+  port: 80
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: JP
     city: Unknown
-- proxy: http://116.58.162.45:3128
-  protocol: http
-  ip: 116.58.162.45
-  port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: JP
-    city: Tokyo
 - proxy: http://223.135.172.52:20000
   protocol: http
   ip: 223.135.172.52
@@ -1598,36 +1548,6 @@
   geolocation:
     country: JP
     city: Osaka
-- proxy: http://101.36.104.239:10808
-  protocol: http
-  ip: 101.36.104.239
-  port: 10808
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: JP
-    city: Tokyo
-- proxy: http://210.148.141.4:8080
-  protocol: http
-  ip: 210.148.141.4
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: JP
-    city: Tokyo
-- proxy: http://126.209.16.170:5050
-  protocol: http
-  ip: 126.209.16.170
-  port: 5050
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: JP
-    city: Unknown
 - proxy: http://8.209.255.13:3129
   protocol: http
   ip: 8.209.255.13
@@ -1638,3 +1558,13 @@
   geolocation:
     country: JP
     city: Tokyo
+- proxy: http://140.238.32.108:3129
+  protocol: http
+  ip: 140.238.32.108
+  port: 3129
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: JP
+    city: Unknown
