@@ -1,3 +1,23 @@
+- proxy: https://138.118.81.189:443
+  protocol: https
+  ip: 138.118.81.189
+  port: 443
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CR
+    city: Alajuela
+- proxy: https://190.211.102.2:443
+  protocol: https
+  ip: 190.211.102.2
+  port: 443
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CR
+    city: La Fortuna
 - proxy: socks5://201.182.226.190:1080
   protocol: socks5
   ip: 201.182.226.190
@@ -8,6 +28,16 @@
   geolocation:
     country: CR
     city: Jaco
+- proxy: http://186.15.187.158:999
+  protocol: http
+  ip: 186.15.187.158
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CR
+    city: Heredia
 - proxy: http://201.204.47.66:5678
   protocol: http
   ip: 201.204.47.66
