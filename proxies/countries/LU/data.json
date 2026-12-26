@@ -1,7 +1,7 @@
 [
   {
-    "proxy": "http://107.189.11.28:7443",
-    "protocol": "http",
+    "proxy": "socks5://107.189.11.28:7443",
+    "protocol": "socks5",
     "ip": "107.189.11.28",
     "port": 7443,
     "https": false,
@@ -13,8 +13,8 @@
     }
   },
   {
-    "proxy": "socks5://107.189.11.28:7443",
-    "protocol": "socks5",
+    "proxy": "http://107.189.11.28:7443",
+    "protocol": "http",
     "ip": "107.189.11.28",
     "port": 7443,
     "https": false,
@@ -433,6 +433,19 @@
     "protocol": "socks5",
     "ip": "45.74.31.23",
     "port": 4232,
+    "https": false,
+    "anonymity": "transparent",
+    "score": 1,
+    "geolocation": {
+      "country": "LU",
+      "city": "Luxembourg"
+    }
+  },
+  {
+    "proxy": "http://104.244.78.150:5555",
+    "protocol": "http",
+    "ip": "104.244.78.150",
+    "port": 5555,
     "https": false,
     "anonymity": "transparent",
     "score": 1,
