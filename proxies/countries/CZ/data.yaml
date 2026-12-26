@@ -8,16 +8,16 @@
   geolocation:
     country: CZ
     city: Trutnov
-- proxy: socks5://176.62.237.51:1080
+- proxy: socks5://37.44.209.68:1080
   protocol: socks5
-  ip: 176.62.237.51
+  ip: 37.44.209.68
   port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: CZ
-    city: Prachatice
+    city: Libcany
 - proxy: socks5://213.29.3.173:1080
   protocol: socks5
   ip: 213.29.3.173
@@ -42,6 +42,26 @@
   protocol: https
   ip: 95.173.219.14
   port: 443
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CZ
+    city: Prague
+- proxy: https://95.173.219.14:9443
+  protocol: https
+  ip: 95.173.219.14
+  port: 9443
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CZ
+    city: Prague
+- proxy: https://95.173.219.1:9443
+  protocol: https
+  ip: 95.173.219.1
+  port: 9443
   https: true
   anonymity: transparent
   score: 1
@@ -78,16 +98,6 @@
   geolocation:
     country: CZ
     city: Unknown
-- proxy: http://95.129.101.73:80
-  protocol: http
-  ip: 95.129.101.73
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CZ
-    city: Unknown
 - proxy: http://91.139.78.174:3128
   protocol: http
   ip: 91.139.78.174
@@ -98,16 +108,16 @@
   geolocation:
     country: CZ
     city: Rokycany
-- proxy: http://188.119.98.126:9999
-  protocol: http
-  ip: 188.119.98.126
-  port: 9999
+- proxy: socks5://176.62.237.51:1080
+  protocol: socks5
+  ip: 176.62.237.51
+  port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: CZ
-    city: Unknown
+    city: Prachatice
 - proxy: socks5://176.62.233.206:1080
   protocol: socks5
   ip: 176.62.233.206
@@ -118,16 +128,6 @@
   geolocation:
     country: CZ
     city: Příbram
-- proxy: socks5://37.44.209.68:1080
-  protocol: socks5
-  ip: 37.44.209.68
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CZ
-    city: Libcany
 - proxy: socks5://89.239.8.172:1080
   protocol: socks5
   ip: 89.239.8.172
@@ -518,6 +518,36 @@
   geolocation:
     country: CZ
     city: Unknown
+- proxy: http://77.240.102.149:800
+  protocol: http
+  ip: 77.240.102.149
+  port: 800
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CZ
+    city: Prague
+- proxy: http://95.129.101.73:80
+  protocol: http
+  ip: 95.129.101.73
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CZ
+    city: Unknown
+- proxy: http://217.75.208.181:8080
+  protocol: http
+  ip: 217.75.208.181
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CZ
+    city: Louny
 - proxy: http://185.82.238.42:8888
   protocol: http
   ip: 185.82.238.42
@@ -548,16 +578,6 @@
   geolocation:
     country: CZ
     city: Český Krumlov
-- proxy: http://77.240.102.149:800
-  protocol: http
-  ip: 77.240.102.149
-  port: 800
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CZ
-    city: Prague
 - proxy: http://91.237.237.201:1080
   protocol: http
   ip: 91.237.237.201
