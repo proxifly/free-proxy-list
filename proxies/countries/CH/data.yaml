@@ -8,9 +8,39 @@
   geolocation:
     country: CH
     city: Zurich
-- proxy: https://149.88.27.46:9443
+- proxy: https://45.131.254.246:443
   protocol: https
-  ip: 149.88.27.46
+  ip: 45.131.254.246
+  port: 443
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CH
+    city: Richterswil
+- proxy: https://89.187.165.97:9443
+  protocol: https
+  ip: 89.187.165.97
+  port: 9443
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CH
+    city: Zurich
+- proxy: https://169.150.197.247:9443
+  protocol: https
+  ip: 169.150.197.247
+  port: 9443
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CH
+    city: Zurich
+- proxy: https://169.150.197.234:9443
+  protocol: https
+  ip: 169.150.197.234
   port: 9443
   https: true
   anonymity: transparent
@@ -38,26 +68,6 @@
   geolocation:
     country: CH
     city: Unknown
-- proxy: http://74.242.169.16:3128
-  protocol: http
-  ip: 74.242.169.16
-  port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CH
-    city: Zurich
-- proxy: http://34.65.99.32:3128
-  protocol: http
-  ip: 34.65.99.32
-  port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CH
-    city: Zurich
 - proxy: http://193.148.250.155:8090
   protocol: http
   ip: 193.148.250.155
@@ -258,16 +268,26 @@
   geolocation:
     country: CH
     city: La Tour-de-Peilz
-- proxy: http://213.3.34.39:443
+- proxy: http://34.65.99.32:3128
   protocol: http
-  ip: 213.3.34.39
-  port: 443
+  ip: 34.65.99.32
+  port: 3128
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: CH
-    city: Romanel-sur-Lausanne
+    city: Zurich
+- proxy: http://178.83.169.161:999
+  protocol: http
+  ip: 178.83.169.161
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CH
+    city: Vevey
 - proxy: http://185.85.111.18:80
   protocol: http
   ip: 185.85.111.18
@@ -282,16 +302,6 @@
   protocol: http
   ip: 51.103.137.65
   port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CH
-    city: Zurich
-- proxy: http://34.65.99.32:3129
-  protocol: http
-  ip: 34.65.99.32
-  port: 3129
   https: false
   anonymity: transparent
   score: 1

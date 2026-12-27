@@ -1,3 +1,13 @@
+- proxy: http://102.223.120.93:3128
+  protocol: http
+  ip: 102.223.120.93
+  port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: KM
+    city: Unknown
 - proxy: socks5://102.223.123.27:1080
   protocol: socks5
   ip: 102.223.123.27
@@ -8,16 +18,6 @@
   geolocation:
     country: KM
     city: Unknown
-- proxy: http://164.160.137.40:3128
-  protocol: http
-  ip: 164.160.137.40
-  port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: KM
-    city: Moroni
 - proxy: socks5://102.223.120.93:1080
   protocol: socks5
   ip: 102.223.120.93
@@ -48,6 +48,16 @@
   geolocation:
     country: KM
     city: Moroni
+- proxy: http://164.160.137.40:3128
+  protocol: http
+  ip: 164.160.137.40
+  port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: KM
+    city: Moroni
 - proxy: http://102.223.120.77:3128
   protocol: http
   ip: 102.223.120.77
@@ -58,13 +68,13 @@
   geolocation:
     country: KM
     city: Unknown
-- proxy: http://164.160.137.40:3129
+- proxy: http://102.223.120.93:3129
   protocol: http
-  ip: 164.160.137.40
+  ip: 102.223.120.93
   port: 3129
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: KM
-    city: Moroni
+    city: Unknown
