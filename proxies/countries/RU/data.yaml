@@ -1,26 +1,26 @@
-- proxy: socks5://94.232.62.170:1080
+- proxy: socks5://194.9.233.171:1080
   protocol: socks5
-  ip: 94.232.62.170
+  ip: 194.9.233.171
   port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: RU
-    city: Cheboksary
-- proxy: socks5://86.110.194.159:1080
+    city: Moscow
+- proxy: socks5://37.18.73.60:5566
   protocol: socks5
-  ip: 86.110.194.159
-  port: 1080
+  ip: 37.18.73.60
+  port: 5566
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: RU
     city: Unknown
-- proxy: socks5://89.188.124.8:1080
+- proxy: socks5://83.237.92.106:1080
   protocol: socks5
-  ip: 89.188.124.8
+  ip: 83.237.92.106
   port: 1080
   https: false
   anonymity: transparent
@@ -38,9 +38,29 @@
   geolocation:
     country: RU
     city: Unknown
-- proxy: socks4://89.250.148.158:1080
+- proxy: socks4://109.235.188.171:1080
   protocol: socks4
-  ip: 89.250.148.158
+  ip: 109.235.188.171
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Sochi
+- proxy: socks4://185.30.43.65:60606
+  protocol: socks4
+  ip: 185.30.43.65
+  port: 60606
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Unknown
+- proxy: socks4://77.232.155.2:1080
+  protocol: socks4
+  ip: 77.232.155.2
   port: 1080
   https: false
   anonymity: transparent
@@ -48,60 +68,70 @@
   geolocation:
     country: RU
     city: Unknown
-- proxy: socks4://93.89.191.158:14080
+- proxy: socks4://95.46.105.163:4145
   protocol: socks4
-  ip: 93.89.191.158
-  port: 14080
+  ip: 95.46.105.163
+  port: 4145
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: RU
-    city: Unknown
-- proxy: socks4://212.103.118.77:5678
+    city: Novosibirsk
+- proxy: socks4://89.151.134.157:3629
   protocol: socks4
-  ip: 212.103.118.77
-  port: 5678
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Bryansk
-- proxy: socks4://79.175.41.237:1080
-  protocol: socks4
-  ip: 79.175.41.237
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Unknown
-- proxy: socks4://85.30.215.48:60541
-  protocol: socks4
-  ip: 85.30.215.48
-  port: 60541
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Moscow
-- proxy: socks4://89.222.132.31:3629
-  protocol: socks4
-  ip: 89.222.132.31
+  ip: 89.151.134.157
   port: 3629
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: RU
-    city: Unknown
+    city: Cheboksary
+- proxy: socks4://217.14.192.183:1080
+  protocol: socks4
+  ip: 217.14.192.183
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Izhevsk
+- proxy: socks4://77.232.163.139:1080
+  protocol: socks4
+  ip: 77.232.163.139
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Sochi
+- proxy: socks4://31.148.13.96:1080
+  protocol: socks4
+  ip: 31.148.13.96
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Moscow
 - proxy: https://77.221.136.60:8443
   protocol: https
   ip: 77.221.136.60
   port: 8443
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Unknown
+- proxy: https://147.45.125.160:443
+  protocol: https
+  ip: 147.45.125.160
+  port: 443
   https: true
   anonymity: transparent
   score: 1
@@ -118,26 +148,6 @@
   geolocation:
     country: RU
     city: Moscow
-- proxy: https://91.246.116.84:443
-  protocol: https
-  ip: 91.246.116.84
-  port: 443
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Lipetsk
-- proxy: https://82.202.156.180:443
-  protocol: https
-  ip: 82.202.156.180
-  port: 443
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Yuzhno-Sakhalinsk
 - proxy: http://46.161.6.165:8080
   protocol: http
   ip: 46.161.6.165
@@ -208,6 +218,386 @@
   geolocation:
     country: RU
     city: Glazov
+- proxy: http://217.198.9.120:80
+  protocol: http
+  ip: 217.198.9.120
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Unknown
+- proxy: socks5://94.228.240.23:1080
+  protocol: socks5
+  ip: 94.228.240.23
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Moscow
+- proxy: socks5://92.43.166.54:1080
+  protocol: socks5
+  ip: 92.43.166.54
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Krasnozavodsk
+- proxy: socks5://176.119.168.162:1080
+  protocol: socks5
+  ip: 176.119.168.162
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Stroitel
+- proxy: socks4://37.193.125.68:1090
+  protocol: socks4
+  ip: 37.193.125.68
+  port: 1090
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Novosibirsk
+- proxy: socks5://37.131.222.71:28167
+  protocol: socks5
+  ip: 37.131.222.71
+  port: 28167
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Unknown
+- proxy: socks5://81.23.182.162:1080
+  protocol: socks5
+  ip: 81.23.182.162
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Tolyatti
+- proxy: socks5://86.110.194.159:1080
+  protocol: socks5
+  ip: 86.110.194.159
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Unknown
+- proxy: socks5://78.110.158.176:1080
+  protocol: socks5
+  ip: 78.110.158.176
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Unknown
+- proxy: http://85.30.219.207:80
+  protocol: http
+  ip: 85.30.219.207
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Moscow
+- proxy: socks5://94.141.178.82:1088
+  protocol: socks5
+  ip: 94.141.178.82
+  port: 1088
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Moscow
+- proxy: socks5://91.122.216.160:10888
+  protocol: socks5
+  ip: 91.122.216.160
+  port: 10888
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Severodvinsk
+- proxy: http://92.39.129.50:1256
+  protocol: http
+  ip: 92.39.129.50
+  port: 1256
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Unknown
+- proxy: http://185.167.120.183:8080
+  protocol: http
+  ip: 185.167.120.183
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Unknown
+- proxy: http://5.17.10.172:8080
+  protocol: http
+  ip: 5.17.10.172
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Korobitsyno
+- proxy: socks5://194.61.234.161:1080
+  protocol: socks5
+  ip: 194.61.234.161
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Moscow
+- proxy: http://92.51.13.112:8080
+  protocol: http
+  ip: 92.51.13.112
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Moscow
+- proxy: http://185.103.134.36:8080
+  protocol: http
+  ip: 185.103.134.36
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Unknown
+- proxy: socks5://134.19.149.8:1080
+  protocol: socks5
+  ip: 134.19.149.8
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Unknown
+- proxy: http://193.19.190.59:8095
+  protocol: http
+  ip: 193.19.190.59
+  port: 8095
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Unknown
+- proxy: http://91.224.77.229:8090
+  protocol: http
+  ip: 91.224.77.229
+  port: 8090
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Unknown
+- proxy: http://94.247.244.120:3128
+  protocol: http
+  ip: 94.247.244.120
+  port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: St Petersburg
+- proxy: http://178.212.135.132:8080
+  protocol: http
+  ip: 178.212.135.132
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Volgodonsk
+- proxy: socks4://213.248.39.166:4153
+  protocol: socks4
+  ip: 213.248.39.166
+  port: 4153
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Kraskovo
+- proxy: http://212.44.134.166:3128
+  protocol: http
+  ip: 212.44.134.166
+  port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Novlyanka
+- proxy: http://85.30.219.207:8080
+  protocol: http
+  ip: 85.30.219.207
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Moscow
+- proxy: http://92.241.108.185:8080
+  protocol: http
+  ip: 92.241.108.185
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Smolensk
+- proxy: http://85.237.39.139:8080
+  protocol: http
+  ip: 85.237.39.139
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Zasechnoye
+- proxy: http://89.151.133.216:8080
+  protocol: http
+  ip: 89.151.133.216
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Cheboksary
+- proxy: socks5://95.105.0.57:1080
+  protocol: socks5
+  ip: 95.105.0.57
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Ufa
+- proxy: socks5://83.237.213.34:1080
+  protocol: socks5
+  ip: 83.237.213.34
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Moscow
+- proxy: socks5://81.211.116.10:1080
+  protocol: socks5
+  ip: 81.211.116.10
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Unknown
+- proxy: socks4://212.46.242.185:1080
+  protocol: socks4
+  ip: 212.46.242.185
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Unknown
+- proxy: http://195.190.107.62:3389
+  protocol: http
+  ip: 195.190.107.62
+  port: 3389
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Unknown
+- proxy: socks5://83.172.43.66:1080
+  protocol: socks5
+  ip: 83.172.43.66
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Unknown
+- proxy: http://80.87.193.111:12345
+  protocol: http
+  ip: 80.87.193.111
+  port: 12345
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Unknown
+- proxy: socks5://94.232.62.170:1080
+  protocol: socks5
+  ip: 94.232.62.170
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Cheboksary
+- proxy: socks5://89.188.124.8:1080
+  protocol: socks5
+  ip: 89.188.124.8
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Unknown
 - proxy: socks5://80.248.53.90:1080
   protocol: socks5
   ip: 80.248.53.90
@@ -238,40 +628,10 @@
   geolocation:
     country: RU
     city: Morozovsk
-- proxy: http://91.103.212.92:3128
-  protocol: http
-  ip: 91.103.212.92
-  port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Moscow
 - proxy: socks5://83.237.11.138:1080
   protocol: socks5
   ip: 83.237.11.138
   port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Unknown
-- proxy: http://188.191.18.66:15212
-  protocol: http
-  ip: 188.191.18.66
-  port: 15212
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Unknown
-- proxy: http://91.224.77.229:8090
-  protocol: http
-  ip: 91.224.77.229
-  port: 8090
   https: false
   anonymity: transparent
   score: 1
@@ -288,26 +648,6 @@
   geolocation:
     country: RU
     city: Zhigulevsk
-- proxy: http://195.190.107.62:3389
-  protocol: http
-  ip: 195.190.107.62
-  port: 3389
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Unknown
-- proxy: socks4://147.45.42.90:9050
-  protocol: socks4
-  ip: 147.45.42.90
-  port: 9050
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Unknown
 - proxy: socks5://45.92.177.187:9050
   protocol: socks5
   ip: 45.92.177.187
@@ -318,60 +658,10 @@
   geolocation:
     country: RU
     city: St Petersburg
-- proxy: http://193.19.190.59:8095
-  protocol: http
-  ip: 193.19.190.59
-  port: 8095
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Unknown
 - proxy: socks5://31.41.227.175:2080
   protocol: socks5
   ip: 31.41.227.175
   port: 2080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Unknown
-- proxy: socks5://37.131.222.71:28167
-  protocol: socks5
-  ip: 37.131.222.71
-  port: 28167
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Unknown
-- proxy: http://188.127.247.152:3128
-  protocol: http
-  ip: 188.127.247.152
-  port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Moscow Oblast
-- proxy: socks5://78.110.158.176:1080
-  protocol: socks5
-  ip: 78.110.158.176
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Unknown
-- proxy: http://217.198.9.120:80
-  protocol: http
-  ip: 217.198.9.120
-  port: 80
   https: false
   anonymity: transparent
   score: 1
@@ -418,16 +708,6 @@
   geolocation:
     country: RU
     city: Proletarskiy Gorodok
-- proxy: socks5://37.18.73.60:5566
-  protocol: socks5
-  ip: 37.18.73.60
-  port: 5566
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Unknown
 - proxy: socks5://188.113.171.120:1080
   protocol: socks5
   ip: 188.113.171.120
@@ -438,16 +718,6 @@
   geolocation:
     country: RU
     city: Yuzhno-Sakhalinsk
-- proxy: socks5://91.122.216.160:10888
-  protocol: socks5
-  ip: 91.122.216.160
-  port: 10888
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Severodvinsk
 - proxy: socks5://94.41.68.94:1080
   protocol: socks5
   ip: 94.41.68.94
@@ -458,36 +728,6 @@
   geolocation:
     country: RU
     city: Ufa
-- proxy: socks5://92.43.166.54:1080
-  protocol: socks5
-  ip: 92.43.166.54
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Krasnozavodsk
-- proxy: socks5://194.61.234.161:1080
-  protocol: socks5
-  ip: 194.61.234.161
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Moscow
-- proxy: http://89.175.174.210:8080
-  protocol: http
-  ip: 89.175.174.210
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Unknown
 - proxy: socks5://95.84.178.39:1080
   protocol: socks5
   ip: 95.84.178.39
@@ -498,16 +738,6 @@
   geolocation:
     country: RU
     city: Moscow
-- proxy: http://109.252.226.30:8080
-  protocol: http
-  ip: 109.252.226.30
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Unknown
 - proxy: socks5://82.146.49.200:8080
   protocol: socks5
   ip: 82.146.49.200
@@ -518,36 +748,6 @@
   geolocation:
     country: RU
     city: Irkutsk
-- proxy: http://31.132.151.158:3128
-  protocol: http
-  ip: 31.132.151.158
-  port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Unknown
-- proxy: http://178.217.99.33:3129
-  protocol: http
-  ip: 178.217.99.33
-  port: 3129
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Unknown
-- proxy: http://62.217.179.251:5555
-  protocol: http
-  ip: 62.217.179.251
-  port: 5555
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: St Petersburg
 - proxy: socks5://93.153.222.83:1080
   protocol: socks5
   ip: 93.153.222.83
@@ -758,16 +958,6 @@
   geolocation:
     country: RU
     city: Moscow
-- proxy: socks5://94.141.178.82:1088
-  protocol: socks5
-  ip: 94.141.178.82
-  port: 1088
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Moscow
 - proxy: socks5://94.230.127.180:1080
   protocol: socks5
   ip: 94.230.127.180
@@ -828,16 +1018,6 @@
   geolocation:
     country: RU
     city: Kazan'
-- proxy: socks5://81.211.116.10:1080
-  protocol: socks5
-  ip: 81.211.116.10
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Unknown
 - proxy: socks5://82.196.69.34:1080
   protocol: socks5
   ip: 82.196.69.34
@@ -858,16 +1038,6 @@
   geolocation:
     country: RU
     city: Salekhard
-- proxy: socks5://81.23.182.162:1080
-  protocol: socks5
-  ip: 81.23.182.162
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Tolyatti
 - proxy: socks5://78.156.229.34:1080
   protocol: socks5
   ip: 78.156.229.34
@@ -898,16 +1068,6 @@
   geolocation:
     country: RU
     city: Unknown
-- proxy: socks5://95.105.0.57:1080
-  protocol: socks5
-  ip: 95.105.0.57
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Ufa
 - proxy: socks5://37.110.55.67:1080
   protocol: socks5
   ip: 37.110.55.67
@@ -998,16 +1158,6 @@
   geolocation:
     country: RU
     city: Kirov
-- proxy: socks5://176.119.168.162:1080
-  protocol: socks5
-  ip: 176.119.168.162
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Stroitel
 - proxy: socks5://81.23.187.118:1080
   protocol: socks5
   ip: 81.23.187.118
@@ -1028,16 +1178,6 @@
   geolocation:
     country: RU
     city: Noginsk
-- proxy: socks5://194.9.233.171:1080
-  protocol: socks5
-  ip: 194.9.233.171
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Moscow
 - proxy: socks5://185.9.73.44:1080
   protocol: socks5
   ip: 185.9.73.44
@@ -1178,16 +1318,6 @@
   geolocation:
     country: RU
     city: Unknown
-- proxy: socks5://83.237.213.34:1080
-  protocol: socks5
-  ip: 83.237.213.34
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Moscow
 - proxy: socks5://89.175.193.86:1080
   protocol: socks5
   ip: 89.175.193.86
@@ -1212,16 +1342,6 @@
   protocol: socks5
   ip: 213.171.26.67
   port: 8008
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Unknown
-- proxy: socks5://83.237.92.106:1080
-  protocol: socks5
-  ip: 83.237.92.106
-  port: 1080
   https: false
   anonymity: transparent
   score: 1
@@ -1548,16 +1668,6 @@
   geolocation:
     country: RU
     city: Yekaterinburg
-- proxy: socks5://83.172.43.66:1080
-  protocol: socks5
-  ip: 83.172.43.66
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Unknown
 - proxy: socks5://62.16.33.187:1080
   protocol: socks5
   ip: 62.16.33.187
@@ -1588,16 +1698,6 @@
   geolocation:
     country: RU
     city: Kaluga
-- proxy: socks5://94.228.240.23:1080
-  protocol: socks5
-  ip: 94.228.240.23
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Moscow
 - proxy: socks5://95.64.176.90:1080
   protocol: socks5
   ip: 95.64.176.90
@@ -1908,16 +2008,6 @@
   geolocation:
     country: RU
     city: Moscow
-- proxy: socks5://134.19.149.8:1080
-  protocol: socks5
-  ip: 134.19.149.8
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Unknown
 - proxy: socks5://128.75.240.11:1080
   protocol: socks5
   ip: 128.75.240.11
@@ -10498,39 +10588,59 @@
   geolocation:
     country: RU
     city: Perm
-- proxy: http://91.218.244.153:8989
+- proxy: http://82.148.13.136:80
   protocol: http
-  ip: 91.218.244.153
-  port: 8989
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Unknown
-- proxy: http://80.252.137.246:1194
-  protocol: http
-  ip: 80.252.137.246
-  port: 1194
+  ip: 82.148.13.136
+  port: 80
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: RU
     city: Moscow
-- proxy: http://92.39.129.50:1256
+- proxy: http://91.103.212.92:3128
   protocol: http
-  ip: 92.39.129.50
-  port: 1256
+  ip: 91.103.212.92
+  port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Moscow
+- proxy: http://94.247.244.106:3128
+  protocol: http
+  ip: 94.247.244.106
+  port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: St Petersburg
+- proxy: http://87.76.1.80:8080
+  protocol: http
+  ip: 87.76.1.80
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Ulyanovsk
+- proxy: http://93.177.126.101:8088
+  protocol: http
+  ip: 93.177.126.101
+  port: 8088
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: RU
     city: Unknown
-- proxy: http://185.103.134.36:8080
+- proxy: http://185.136.185.120:8080
   protocol: http
-  ip: 185.103.134.36
+  ip: 185.136.185.120
   port: 8080
   https: false
   anonymity: transparent
@@ -10538,40 +10648,10 @@
   geolocation:
     country: RU
     city: Unknown
-- proxy: http://92.241.108.185:8080
+- proxy: http://80.246.16.184:3128
   protocol: http
-  ip: 92.241.108.185
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Smolensk
-- proxy: http://85.237.39.139:8080
-  protocol: http
-  ip: 85.237.39.139
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Zasechnoye
-- proxy: http://88.204.22.105:8080
-  protocol: http
-  ip: 88.204.22.105
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Tomsk
-- proxy: http://45.10.53.62:81
-  protocol: http
-  ip: 45.10.53.62
-  port: 81
+  ip: 80.246.16.184
+  port: 3128
   https: false
   anonymity: transparent
   score: 1
@@ -10588,29 +10668,9 @@
   geolocation:
     country: RU
     city: Belgorod
-- proxy: http://213.110.227.154:2080
+- proxy: http://89.175.174.210:8080
   protocol: http
-  ip: 213.110.227.154
-  port: 2080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Krasnoyarsk
-- proxy: http://188.226.89.87:8080
-  protocol: http
-  ip: 188.226.89.87
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Yekaterinburg
-- proxy: http://91.204.107.38:8080
-  protocol: http
-  ip: 91.204.107.38
+  ip: 89.175.174.210
   port: 8080
   https: false
   anonymity: transparent
@@ -10628,26 +10688,26 @@
   geolocation:
     country: RU
     city: Leninogorsk
-- proxy: http://109.237.1.74:8080
+- proxy: http://88.204.22.105:8080
   protocol: http
-  ip: 109.237.1.74
+  ip: 88.204.22.105
   port: 8080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: RU
-    city: Kaliningrad
-- proxy: http://94.73.239.124:55443
+    city: Tomsk
+- proxy: http://185.103.134.4:8080
   protocol: http
-  ip: 94.73.239.124
-  port: 55443
+  ip: 185.103.134.4
+  port: 8080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: RU
-    city: Krasnoyarsk
+    city: Unknown
 - proxy: http://93.91.112.247:41258
   protocol: http
   ip: 93.91.112.247
@@ -10658,350 +10718,20 @@
   geolocation:
     country: RU
     city: Tver
-- proxy: http://89.237.33.129:37647
+- proxy: http://188.191.18.66:15212
   protocol: http
-  ip: 89.237.33.129
-  port: 37647
+  ip: 188.191.18.66
+  port: 15212
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: RU
-    city: Orsk
-- proxy: http://85.175.232.22:7999
+    city: Unknown
+- proxy: http://45.86.86.179:3128
   protocol: http
-  ip: 85.175.232.22
-  port: 7999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Krasnodar
-- proxy: http://5.128.175.30:8080
-  protocol: http
-  ip: 5.128.175.30
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Novosibirsk
-- proxy: http://89.237.33.126:37647
-  protocol: http
-  ip: 89.237.33.126
-  port: 37647
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Orsk
-- proxy: http://79.111.13.155:50625
-  protocol: http
-  ip: 79.111.13.155
-  port: 50625
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Moscow
-- proxy: http://92.51.13.112:8080
-  protocol: http
-  ip: 92.51.13.112
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Moscow
-- proxy: http://78.24.221.106:3128
-  protocol: http
-  ip: 78.24.221.106
+  ip: 45.86.86.179
   port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Unknown
-- proxy: http://185.144.60.130:8095
-  protocol: http
-  ip: 185.144.60.130
-  port: 8095
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Unknown
-- proxy: http://91.197.77.118:443
-  protocol: http
-  ip: 91.197.77.118
-  port: 443
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Unknown
-- proxy: http://89.237.32.177:37647
-  protocol: http
-  ip: 89.237.32.177
-  port: 37647
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Orsk
-- proxy: http://185.167.120.182:8080
-  protocol: http
-  ip: 185.167.120.182
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Unknown
-- proxy: http://80.246.16.24:3128
-  protocol: http
-  ip: 80.246.16.24
-  port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Unknown
-- proxy: http://45.8.88.156:8095
-  protocol: http
-  ip: 45.8.88.156
-  port: 8095
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Orenburg
-- proxy: http://83.237.11.138:1080
-  protocol: http
-  ip: 83.237.11.138
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Unknown
-- proxy: http://92.39.69.134:11200
-  protocol: http
-  ip: 92.39.69.134
-  port: 11200
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Kirov
-- proxy: http://37.110.55.67:1080
-  protocol: http
-  ip: 37.110.55.67
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Moscow
-- proxy: http://83.69.80.63:8443
-  protocol: http
-  ip: 83.69.80.63
-  port: 8443
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Proletarskiy Gorodok
-- proxy: http://94.103.88.236:1080
-  protocol: http
-  ip: 94.103.88.236
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Moscow
-- proxy: http://5.129.194.48:1080
-  protocol: http
-  ip: 5.129.194.48
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Surgut
-- proxy: http://188.134.95.74:1080
-  protocol: http
-  ip: 188.134.95.74
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: St Petersburg
-- proxy: http://37.193.218.66:1080
-  protocol: http
-  ip: 37.193.218.66
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Novosibirsk
-- proxy: http://31.128.156.78:1080
-  protocol: http
-  ip: 31.128.156.78
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Volzhsky
-- proxy: http://62.148.143.229:1080
-  protocol: http
-  ip: 62.148.143.229
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Kaluga
-- proxy: http://95.31.5.29:54651
-  protocol: http
-  ip: 95.31.5.29
-  port: 54651
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Moscow
-- proxy: http://80.248.53.90:1080
-  protocol: http
-  ip: 80.248.53.90
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Unknown
-- proxy: http://92.255.205.129:8080
-  protocol: http
-  ip: 92.255.205.129
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Kazan'
-- proxy: http://77.233.5.68:55443
-  protocol: http
-  ip: 77.233.5.68
-  port: 55443
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Krasnodar
-- proxy: http://194.1.250.56:8080
-  protocol: http
-  ip: 194.1.250.56
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Unknown
-- proxy: http://77.73.68.24:8080
-  protocol: http
-  ip: 77.73.68.24
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: St Petersburg
-- proxy: http://78.29.50.65:1080
-  protocol: http
-  ip: 78.29.50.65
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Chelyabinsk
-- proxy: http://212.220.113.31:1080
-  protocol: http
-  ip: 212.220.113.31
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Yekaterinburg
-- proxy: http://178.49.14.57:3128
-  protocol: http
-  ip: 178.49.14.57
-  port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Novosibirsk
-- proxy: http://5.129.236.27:1080
-  protocol: http
-  ip: 5.129.236.27
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Surgut
-- proxy: http://81.200.158.126:10808
-  protocol: http
-  ip: 81.200.158.126
-  port: 10808
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Unknown
-- proxy: http://82.116.62.3:1080
-  protocol: http
-  ip: 82.116.62.3
-  port: 1080
   https: false
   anonymity: transparent
   score: 1
@@ -11018,59 +10748,159 @@
   geolocation:
     country: RU
     city: Unknown
-- proxy: http://89.111.174.147:1080
+- proxy: http://83.242.252.202:1080
   protocol: http
-  ip: 89.111.174.147
+  ip: 83.242.252.202
   port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: RU
-    city: Moscow
-- proxy: http://91.244.115.221:48080
+    city: Tolyatti
+- proxy: http://77.233.5.68:55443
   protocol: http
-  ip: 91.244.115.221
-  port: 48080
+  ip: 77.233.5.68
+  port: 55443
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Krasnodar
+- proxy: http://89.250.148.158:1080
+  protocol: http
+  ip: 89.250.148.158
+  port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: RU
     city: Unknown
-- proxy: http://178.205.98.80:1080
+- proxy: http://185.9.73.44:1080
   protocol: http
-  ip: 178.205.98.80
+  ip: 185.9.73.44
   port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Serpukhov
+- proxy: http://178.217.99.33:3129
+  protocol: http
+  ip: 178.217.99.33
+  port: 3129
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Unknown
+- proxy: http://94.19.45.97:1080
+  protocol: http
+  ip: 94.19.45.97
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: St Petersburg
+- proxy: http://185.247.80.10:8090
+  protocol: http
+  ip: 185.247.80.10
+  port: 8090
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Unknown
+- proxy: http://81.176.229.165:7890
+  protocol: http
+  ip: 81.176.229.165
+  port: 7890
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Unknown
+- proxy: http://79.111.13.155:50625
+  protocol: http
+  ip: 79.111.13.155
+  port: 50625
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Moscow
+- proxy: http://178.176.118.74:1080
+  protocol: http
+  ip: 178.176.118.74
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Yekaterinburg
+- proxy: http://37.194.229.37:1080
+  protocol: http
+  ip: 37.194.229.37
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Novosibirsk
+- proxy: http://92.255.205.129:8080
+  protocol: http
+  ip: 92.255.205.129
+  port: 8080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: RU
     city: Kazan'
-- proxy: http://82.148.19.201:3128
+- proxy: http://46.8.19.27:8443
   protocol: http
-  ip: 82.148.19.201
-  port: 3128
+  ip: 46.8.19.27
+  port: 8443
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: RU
     city: Moscow
-- proxy: http://88.87.95.143:5948
+- proxy: http://82.149.217.54:1080
   protocol: http
-  ip: 88.87.95.143
-  port: 5948
+  ip: 82.149.217.54
+  port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: RU
-    city: Volgograd
-- proxy: http://147.45.72.17:3128
+    city: Moscow
+- proxy: http://149.126.101.162:8080
   protocol: http
-  ip: 147.45.72.17
+  ip: 149.126.101.162
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Unknown
+- proxy: http://94.250.250.154:3128
+  protocol: http
+  ip: 94.250.250.154
   port: 3128
   https: false
   anonymity: transparent
@@ -11078,9 +10908,69 @@
   geolocation:
     country: RU
     city: Unknown
-- proxy: http://193.178.159.145:1080
+- proxy: http://89.109.252.139:8081
   protocol: http
-  ip: 193.178.159.145
+  ip: 89.109.252.139
+  port: 8081
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Unknown
+- proxy: http://95.31.5.29:54651
+  protocol: http
+  ip: 95.31.5.29
+  port: 54651
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Moscow
+- proxy: http://95.66.138.21:8880
+  protocol: http
+  ip: 95.66.138.21
+  port: 8880
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Vladimir
+- proxy: http://95.64.183.46:1080
+  protocol: http
+  ip: 95.64.183.46
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Moscow
+- proxy: http://80.82.55.71:80
+  protocol: http
+  ip: 80.82.55.71
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Voronezh
+- proxy: http://178.234.14.86:1080
+  protocol: http
+  ip: 178.234.14.86
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Lipetsk
+- proxy: http://79.175.41.237:1080
+  protocol: http
+  ip: 79.175.41.237
   port: 1080
   https: false
   anonymity: transparent
@@ -11098,179 +10988,29 @@
   geolocation:
     country: RU
     city: Ivanteyevka
-- proxy: http://95.31.181.126:1080
+- proxy: http://91.243.98.96:2080
   protocol: http
-  ip: 95.31.181.126
-  port: 1080
+  ip: 91.243.98.96
+  port: 2080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: RU
-    city: Moscow
-- proxy: http://91.234.183.79:1080
+    city: Morozovsk
+- proxy: http://31.28.4.192:80
   protocol: http
-  ip: 91.234.183.79
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Voskresensk
-- proxy: http://95.84.245.248:1080
-  protocol: http
-  ip: 95.84.245.248
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Moscow
-- proxy: http://46.8.19.27:8443
-  protocol: http
-  ip: 46.8.19.27
-  port: 8443
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Moscow
-- proxy: http://62.113.113.114:1080
-  protocol: http
-  ip: 62.113.113.114
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Moscow
-- proxy: http://95.31.48.4:1080
-  protocol: http
-  ip: 95.31.48.4
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Krasnodar
-- proxy: http://84.204.40.154:8080
-  protocol: http
-  ip: 84.204.40.154
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Unknown
-- proxy: http://109.191.209.70:1080
-  protocol: http
-  ip: 109.191.209.70
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Chelyabinsk
-- proxy: http://31.220.183.217:53281
-  protocol: http
-  ip: 31.220.183.217
-  port: 53281
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Novokuznetsk
-- proxy: http://89.109.252.139:8081
-  protocol: http
-  ip: 89.109.252.139
-  port: 8081
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Unknown
-- proxy: http://89.250.148.158:1080
-  protocol: http
-  ip: 89.250.148.158
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Unknown
-- proxy: http://185.39.17.75:8080
-  protocol: http
-  ip: 185.39.17.75
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Unknown
-- proxy: http://5.129.221.28:8080
-  protocol: http
-  ip: 5.129.221.28
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Surgut
-- proxy: http://89.188.124.8:1080
-  protocol: http
-  ip: 89.188.124.8
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Unknown
-- proxy: http://178.206.231.147:1080
-  protocol: http
-  ip: 178.206.231.147
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Naberezhnyye Chelny
-- proxy: http://94.247.241.70:51006
-  protocol: http
-  ip: 94.247.241.70
-  port: 51006
+  ip: 31.28.4.192
+  port: 80
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: RU
     city: St Petersburg
-- proxy: http://45.86.86.179:3128
+- proxy: http://95.64.176.90:1080
   protocol: http
-  ip: 45.86.86.179
-  port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Unknown
-- proxy: http://188.32.80.88:1080
-  protocol: http
-  ip: 188.32.80.88
+  ip: 95.64.176.90
   port: 1080
   https: false
   anonymity: transparent
@@ -11278,206 +11018,16 @@
   geolocation:
     country: RU
     city: Moscow
-- proxy: http://178.44.99.38:8080
+- proxy: http://91.244.115.221:48080
   protocol: http
-  ip: 178.44.99.38
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Kirov
-- proxy: http://91.185.49.22:1080
-  protocol: http
-  ip: 91.185.49.22
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Irkutsk
-- proxy: http://87.103.133.63:1080
-  protocol: http
-  ip: 87.103.133.63
-  port: 1080
+  ip: 91.244.115.221
+  port: 48080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: RU
     city: Unknown
-- proxy: http://194.190.80.85:1080
-  protocol: http
-  ip: 194.190.80.85
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Kemerovo
-- proxy: http://93.89.191.158:14080
-  protocol: http
-  ip: 93.89.191.158
-  port: 14080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Unknown
-- proxy: http://94.250.250.154:3128
-  protocol: http
-  ip: 94.250.250.154
-  port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Unknown
-- proxy: http://149.126.101.162:8080
-  protocol: http
-  ip: 149.126.101.162
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Unknown
-- proxy: http://83.219.248.46:20420
-  protocol: http
-  ip: 83.219.248.46
-  port: 20420
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Moscow
-- proxy: http://77.221.158.175:3128
-  protocol: http
-  ip: 77.221.158.175
-  port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Unknown
-- proxy: http://193.233.86.198:8080
-  protocol: http
-  ip: 193.233.86.198
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Unknown
-- proxy: http://217.113.119.222:1080
-  protocol: http
-  ip: 217.113.119.222
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Zhigulevsk
-- proxy: http://83.237.82.146:1080
-  protocol: http
-  ip: 83.237.82.146
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Unknown
-- proxy: http://176.100.121.173:1080
-  protocol: http
-  ip: 176.100.121.173
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Astrakhan
-- proxy: http://83.237.214.70:1080
-  protocol: http
-  ip: 83.237.214.70
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Moscow
-- proxy: http://91.144.155.157:1080
-  protocol: http
-  ip: 91.144.155.157
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Naberezhnyye Chelny
-- proxy: http://90.150.21.88:1080
-  protocol: http
-  ip: 90.150.21.88
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Salekhard
-- proxy: http://213.79.5.192:1080
-  protocol: http
-  ip: 213.79.5.192
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Unknown
-- proxy: http://178.207.8.20:3128
-  protocol: http
-  ip: 178.207.8.20
-  port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Leninogorsk
-- proxy: http://188.75.3.66:1080
-  protocol: http
-  ip: 188.75.3.66
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Unknown
-- proxy: http://188.113.171.120:1080
-  protocol: http
-  ip: 188.113.171.120
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Yuzhno-Sakhalinsk
 - proxy: http://80.82.40.129:1080
   protocol: http
   ip: 80.82.40.129
@@ -11488,29 +11038,9 @@
   geolocation:
     country: RU
     city: Voronezh
-- proxy: http://90.188.20.181:1080
+- proxy: http://109.124.73.231:1080
   protocol: http
-  ip: 90.188.20.181
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: Barnaul
-- proxy: http://84.52.125.113:8082
-  protocol: http
-  ip: 84.52.125.113
-  port: 8082
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: RU
-    city: St Petersburg
-- proxy: http://79.134.4.192:1080
-  protocol: http
-  ip: 79.134.4.192
+  ip: 109.124.73.231
   port: 1080
   https: false
   anonymity: transparent
@@ -11518,10 +11048,10 @@
   geolocation:
     country: RU
     city: Unknown
-- proxy: http://91.218.244.153:8080
+- proxy: http://109.68.189.22:54643
   protocol: http
-  ip: 91.218.244.153
-  port: 8080
+  ip: 109.68.189.22
+  port: 54643
   https: false
   anonymity: transparent
   score: 1
@@ -11538,6 +11068,176 @@
   geolocation:
     country: RU
     city: Moscow
+- proxy: http://84.52.125.113:8082
+  protocol: http
+  ip: 84.52.125.113
+  port: 8082
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: St Petersburg
+- proxy: http://188.75.3.66:1080
+  protocol: http
+  ip: 188.75.3.66
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Unknown
+- proxy: http://84.204.40.154:8080
+  protocol: http
+  ip: 84.204.40.154
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Unknown
+- proxy: http://31.220.183.217:53281
+  protocol: http
+  ip: 31.220.183.217
+  port: 53281
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Novokuznetsk
+- proxy: http://178.207.8.20:3128
+  protocol: http
+  ip: 178.207.8.20
+  port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Leninogorsk
+- proxy: http://93.100.51.94:1080
+  protocol: http
+  ip: 93.100.51.94
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: St Petersburg
+- proxy: http://185.39.17.75:8080
+  protocol: http
+  ip: 185.39.17.75
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Unknown
+- proxy: http://178.44.99.38:8080
+  protocol: http
+  ip: 178.44.99.38
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Kirov
+- proxy: http://145.255.12.232:1080
+  protocol: http
+  ip: 145.255.12.232
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Ufa
+- proxy: http://178.49.14.57:3128
+  protocol: http
+  ip: 178.49.14.57
+  port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Novosibirsk
+- proxy: http://88.87.95.143:5948
+  protocol: http
+  ip: 88.87.95.143
+  port: 5948
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Volgograd
+- proxy: http://194.1.250.56:8080
+  protocol: http
+  ip: 194.1.250.56
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Unknown
+- proxy: http://31.132.151.158:3128
+  protocol: http
+  ip: 31.132.151.158
+  port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Unknown
+- proxy: http://147.45.42.90:9050
+  protocol: http
+  ip: 147.45.42.90
+  port: 9050
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Unknown
+- proxy: http://91.234.183.79:1080
+  protocol: http
+  ip: 91.234.183.79
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Voskresensk
+- proxy: http://94.73.239.124:55443
+  protocol: http
+  ip: 94.73.239.124
+  port: 55443
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Krasnoyarsk
+- proxy: http://91.218.244.153:8080
+  protocol: http
+  ip: 91.218.244.153
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: RU
+    city: Unknown
 - proxy: http://212.44.134.166:3129
   protocol: http
   ip: 212.44.134.166
@@ -11548,23 +11248,23 @@
   geolocation:
     country: RU
     city: Novlyanka
-- proxy: http://82.148.13.136:80
+- proxy: http://91.218.244.153:8989
   protocol: http
-  ip: 82.148.13.136
-  port: 80
+  ip: 91.218.244.153
+  port: 8989
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: RU
-    city: Moscow
-- proxy: http://5.129.219.69:3129
+    city: Unknown
+- proxy: http://91.122.216.160:8080
   protocol: http
-  ip: 5.129.219.69
-  port: 3129
+  ip: 91.122.216.160
+  port: 8080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: RU
-    city: Surgut
+    city: Severodvinsk
