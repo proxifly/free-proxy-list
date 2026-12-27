@@ -8,6 +8,16 @@
   geolocation:
     country: KZ
     city: Aktau
+- proxy: socks5://95.56.242.36:1080
+  protocol: socks5
+  ip: 95.56.242.36
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: KZ
+    city: Almaty
 - proxy: http://31.43.179.235:80
   protocol: http
   ip: 31.43.179.235
@@ -78,16 +88,6 @@
   geolocation:
     country: KZ
     city: Astana
-- proxy: socks5://95.56.242.36:1080
-  protocol: socks5
-  ip: 95.56.242.36
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: KZ
-    city: Almaty
 - proxy: socks5://46.235.83.76:1080
   protocol: socks5
   ip: 46.235.83.76
@@ -248,36 +248,6 @@
   geolocation:
     country: KZ
     city: Almaty
-- proxy: http://91.185.20.162:8080
-  protocol: http
-  ip: 91.185.20.162
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: KZ
-    city: Astana
-- proxy: http://93.185.68.82:8080
-  protocol: http
-  ip: 93.185.68.82
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: KZ
-    city: Atyrau
-- proxy: http://82.115.62.140:81
-  protocol: http
-  ip: 82.115.62.140
-  port: 81
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: KZ
-    city: Unknown
 - proxy: http://91.229.151.118:8080
   protocol: http
   ip: 91.229.151.118
@@ -288,10 +258,30 @@
   geolocation:
     country: KZ
     city: Shymkent
+- proxy: http://85.198.91.145:1081
+  protocol: http
+  ip: 85.198.91.145
+  port: 1081
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: KZ
+    city: Almaty
 - proxy: http://87.255.200.108:60080
   protocol: http
   ip: 87.255.200.108
   port: 60080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: KZ
+    city: Almaty
+- proxy: http://88.204.134.234:1080
+  protocol: http
+  ip: 88.204.134.234
+  port: 1080
   https: false
   anonymity: transparent
   score: 1
