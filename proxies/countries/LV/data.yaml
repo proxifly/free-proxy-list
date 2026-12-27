@@ -1,7 +1,7 @@
-- proxy: socks5://213.21.248.8:1080
+- proxy: socks5://195.13.182.211:8080
   protocol: socks5
-  ip: 213.21.248.8
-  port: 1080
+  ip: 195.13.182.211
+  port: 8080
   https: false
   anonymity: transparent
   score: 1
@@ -18,29 +18,9 @@
   geolocation:
     country: LV
     city: Unknown
-- proxy: https://88.135.143.159:443
-  protocol: https
-  ip: 88.135.143.159
-  port: 443
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: LV
-    city: Riga
 - proxy: https://89.111.28.74:443
   protocol: https
   ip: 89.111.28.74
-  port: 443
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: LV
-    city: Unknown
-- proxy: https://37.203.35.6:443
-  protocol: https
-  ip: 37.203.35.6
   port: 443
   https: true
   anonymity: transparent
@@ -58,6 +38,26 @@
   geolocation:
     country: LV
     city: Unknown
+- proxy: socks5://195.13.182.212:8080
+  protocol: socks5
+  ip: 195.13.182.212
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: LV
+    city: Riga
+- proxy: socks5://213.21.248.8:1080
+  protocol: socks5
+  ip: 213.21.248.8
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: LV
+    city: Riga
 - proxy: socks5://195.13.182.210:443
   protocol: socks5
   ip: 195.13.182.210
@@ -71,36 +71,6 @@
 - proxy: socks5://195.13.182.210:8080
   protocol: socks5
   ip: 195.13.182.210
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: LV
-    city: Riga
-- proxy: http://195.13.182.211:20612
-  protocol: http
-  ip: 195.13.182.211
-  port: 20612
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: LV
-    city: Riga
-- proxy: socks5://195.13.182.212:8080
-  protocol: socks5
-  ip: 195.13.182.212
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: LV
-    city: Riga
-- proxy: socks5://195.13.182.211:8080
-  protocol: socks5
-  ip: 195.13.182.211
   port: 8080
   https: false
   anonymity: transparent
@@ -208,10 +178,20 @@
   geolocation:
     country: LV
     city: Unknown
-- proxy: http://212.3.206.215:10800
+- proxy: http://195.13.182.210:20612
   protocol: http
-  ip: 212.3.206.215
-  port: 10800
+  ip: 195.13.182.210
+  port: 20612
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: LV
+    city: Riga
+- proxy: http://195.13.182.211:20612
+  protocol: http
+  ip: 195.13.182.211
+  port: 20612
   https: false
   anonymity: transparent
   score: 1
