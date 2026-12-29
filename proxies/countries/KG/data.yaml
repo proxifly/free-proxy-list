@@ -1,23 +1,13 @@
-- proxy: socks5://80.72.180.122:1080
+- proxy: socks5://212.112.115.242:1080
   protocol: socks5
-  ip: 80.72.180.122
+  ip: 212.112.115.242
   port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: KG
-    city: Unknown
-- proxy: socks5://92.62.65.136:1080
-  protocol: socks5
-  ip: 92.62.65.136
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: KG
-    city: Unknown
+    city: Bishkek
 - proxy: socks5://212.112.115.211:1080
   protocol: socks5
   ip: 212.112.115.211
@@ -31,16 +21,6 @@
 - proxy: socks5://212.112.113.67:1080
   protocol: socks5
   ip: 212.112.113.67
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: KG
-    city: Bishkek
-- proxy: socks5://212.112.113.99:1080
-  protocol: socks5
-  ip: 212.112.113.99
   port: 1080
   https: false
   anonymity: transparent
@@ -68,6 +48,46 @@
   geolocation:
     country: KG
     city: Bishkek
+- proxy: socks4://212.112.101.200:1080
+  protocol: socks4
+  ip: 212.112.101.200
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: KG
+    city: Bishkek
+- proxy: socks5://80.72.180.122:1080
+  protocol: socks5
+  ip: 80.72.180.122
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: KG
+    city: Unknown
+- proxy: socks5://92.62.65.136:1080
+  protocol: socks5
+  ip: 92.62.65.136
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: KG
+    city: Unknown
+- proxy: socks5://212.112.113.99:1080
+  protocol: socks5
+  ip: 212.112.113.99
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: KG
+    city: Bishkek
 - proxy: socks5://80.72.176.101:1080
   protocol: socks5
   ip: 80.72.176.101
@@ -78,26 +98,6 @@
   geolocation:
     country: KG
     city: Unknown
-- proxy: socks4://212.112.106.210:1080
-  protocol: socks4
-  ip: 212.112.106.210
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: KG
-    city: Bishkek
-- proxy: socks5://212.112.115.242:1080
-  protocol: socks5
-  ip: 212.112.115.242
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: KG
-    city: Bishkek
 - proxy: socks5://85.113.21.118:1080
   protocol: socks5
   ip: 85.113.21.118
@@ -188,9 +188,49 @@
   geolocation:
     country: KG
     city: Bishkek
+- proxy: http://212.112.106.79:3128
+  protocol: http
+  ip: 212.112.106.79
+  port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: KG
+    city: Bishkek
+- proxy: http://77.235.31.24:8080
+  protocol: http
+  ip: 77.235.31.24
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: KG
+    city: Unknown
+- proxy: http://212.112.101.200:1080
+  protocol: http
+  ip: 212.112.101.200
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: KG
+    city: Bishkek
 - proxy: http://212.112.98.72:1080
   protocol: http
   ip: 212.112.98.72
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: KG
+    city: Bishkek
+- proxy: http://212.112.115.211:1080
+  protocol: http
+  ip: 212.112.115.211
   port: 1080
   https: false
   anonymity: transparent

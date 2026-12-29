@@ -1,3 +1,13 @@
+- proxy: socks5://200.114.67.26:1080
+  protocol: socks5
+  ip: 200.114.67.26
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CL
+    city: Salamanca
 - proxy: socks5://200.114.67.57:1080
   protocol: socks5
   ip: 200.114.67.57
@@ -8,26 +18,6 @@
   geolocation:
     country: CL
     city: Salamanca
-- proxy: socks5://200.114.66.176:1080
-  protocol: socks5
-  ip: 200.114.66.176
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CL
-    city: Los Vilos
-- proxy: socks5://164.77.99.83:1080
-  protocol: socks5
-  ip: 164.77.99.83
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CL
-    city: Santiago
 - proxy: socks4://190.13.147.241:5678
   protocol: socks4
   ip: 190.13.147.241
@@ -68,11 +58,21 @@
   geolocation:
     country: CL
     city: Santiago
-- proxy: https://129.151.121.143:443
-  protocol: https
-  ip: 129.151.121.143
-  port: 443
-  https: true
+- proxy: socks4://179.57.254.39:4145
+  protocol: socks4
+  ip: 179.57.254.39
+  port: 4145
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CL
+    city: Puyehue
+- proxy: http://200.111.104.59:3128
+  protocol: http
+  ip: 200.111.104.59
+  port: 3128
+  https: false
   anonymity: transparent
   score: 1
   geolocation:
@@ -88,19 +88,29 @@
   geolocation:
     country: CL
     city: Santiago
-- proxy: http://200.112.238.109:999
+- proxy: http://164.77.99.83:808
   protocol: http
-  ip: 200.112.238.109
-  port: 999
+  ip: 164.77.99.83
+  port: 808
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: CL
-    city: Penaflor
-- proxy: http://45.225.207.165:999
+    city: Santiago
+- proxy: http://165.1.125.46:3128
   protocol: http
-  ip: 45.225.207.165
+  ip: 165.1.125.46
+  port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CL
+    city: Curauma
+- proxy: http://45.225.207.248:999
+  protocol: http
+  ip: 45.225.207.248
   port: 999
   https: false
   anonymity: transparent
@@ -108,9 +118,19 @@
   geolocation:
     country: CL
     city: Las Cabras
-- proxy: http://45.225.207.164:999
+- proxy: http://190.102.247.122:999
   protocol: http
-  ip: 45.225.207.164
+  ip: 190.102.247.122
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CL
+    city: Laja
+- proxy: http://45.225.206.248:999
+  protocol: http
+  ip: 45.225.206.248
   port: 999
   https: false
   anonymity: transparent
@@ -118,9 +138,19 @@
   geolocation:
     country: CL
     city: Las Cabras
-- proxy: http://179.1.182.26:999
+- proxy: http://45.225.207.162:999
   protocol: http
-  ip: 179.1.182.26
+  ip: 45.225.207.162
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CL
+    city: Las Cabras
+- proxy: http://45.232.211.130:999
+  protocol: http
+  ip: 45.232.211.130
   port: 999
   https: false
   anonymity: transparent
@@ -128,26 +158,106 @@
   geolocation:
     country: CL
     city: Santiago
-- proxy: http://45.230.38.193:999
+- proxy: http://38.7.195.41:999
   protocol: http
-  ip: 45.230.38.193
+  ip: 38.7.195.41
   port: 999
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: CL
-    city: Maria Pinto
-- proxy: socks5://200.114.67.26:1080
+    city: Santiago
+- proxy: http://186.67.94.10:999
+  protocol: http
+  ip: 186.67.94.10
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CL
+    city: Villa Alemana
+- proxy: http://179.1.182.22:999
+  protocol: http
+  ip: 179.1.182.22
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CL
+    city: Santiago
+- proxy: http://204.199.139.75:999
+  protocol: http
+  ip: 204.199.139.75
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CL
+    city: Maria Elena
+- proxy: http://45.162.132.7:999
+  protocol: http
+  ip: 45.162.132.7
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CL
+    city: Puente Alto
+- proxy: http://38.7.195.83:999
+  protocol: http
+  ip: 38.7.195.83
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CL
+    city: Santiago
+- proxy: http://45.225.204.13:999
+  protocol: http
+  ip: 45.225.204.13
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CL
+    city: Las Cabras
+- proxy: http://160.19.203.241:999
+  protocol: http
+  ip: 160.19.203.241
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CL
+    city: Santiago
+- proxy: socks5://200.114.66.176:1080
   protocol: socks5
-  ip: 200.114.67.26
+  ip: 200.114.66.176
   port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: CL
-    city: Salamanca
+    city: Los Vilos
+- proxy: socks5://164.77.99.83:1080
+  protocol: socks5
+  ip: 164.77.99.83
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CL
+    city: Santiago
 - proxy: socks5://200.114.67.56:1080
   protocol: socks5
   ip: 200.114.67.56
@@ -188,19 +298,9 @@
   geolocation:
     country: CL
     city: Santiago
-- proxy: http://204.199.139.75:999
+- proxy: http://45.225.204.8:999
   protocol: http
-  ip: 204.199.139.75
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CL
-    city: Maria Elena
-- proxy: http://45.225.206.248:999
-  protocol: http
-  ip: 45.225.206.248
+  ip: 45.225.204.8
   port: 999
   https: false
   anonymity: transparent
@@ -208,96 +308,6 @@
   geolocation:
     country: CL
     city: Las Cabras
-- proxy: http://179.1.182.28:999
-  protocol: http
-  ip: 179.1.182.28
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CL
-    city: Santiago
-- proxy: http://179.1.182.27:999
-  protocol: http
-  ip: 179.1.182.27
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CL
-    city: Santiago
-- proxy: http://38.7.195.110:999
-  protocol: http
-  ip: 38.7.195.110
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CL
-    city: Santiago
-- proxy: http://45.225.207.162:999
-  protocol: http
-  ip: 45.225.207.162
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CL
-    city: Las Cabras
-- proxy: http://45.160.74.1:999
-  protocol: http
-  ip: 45.160.74.1
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CL
-    city: Santiago
-- proxy: http://45.225.204.53:999
-  protocol: http
-  ip: 45.225.204.53
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CL
-    city: Las Cabras
-- proxy: http://45.160.14.33:999
-  protocol: http
-  ip: 45.160.14.33
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CL
-    city: Santiago
-- proxy: http://38.7.206.193:999
-  protocol: http
-  ip: 38.7.206.193
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CL
-    city: Santiago
-- proxy: http://45.180.26.1:999
-  protocol: http
-  ip: 45.180.26.1
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CL
-    city: Unknown
 - proxy: http://200.54.148.220:999
   protocol: http
   ip: 200.54.148.220
@@ -308,79 +318,9 @@
   geolocation:
     country: CL
     city: Santiago
-- proxy: http://38.7.195.85:999
+- proxy: http://45.162.132.1:999
   protocol: http
-  ip: 38.7.195.85
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CL
-    city: Santiago
-- proxy: http://190.96.1.172:999
-  protocol: http
-  ip: 190.96.1.172
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CL
-    city: Santiago
-- proxy: http://38.7.206.186:999
-  protocol: http
-  ip: 38.7.206.186
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CL
-    city: Santiago
-- proxy: http://179.57.172.172:999
-  protocol: http
-  ip: 179.57.172.172
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CL
-    city: Curicó
-- proxy: http://45.181.123.177:999
-  protocol: http
-  ip: 45.181.123.177
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CL
-    city: San Vicente de Tagua Tagua
-- proxy: http://181.78.233.10:443
-  protocol: http
-  ip: 181.78.233.10
-  port: 443
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CL
-    city: Unknown
-- proxy: http://45.161.191.17:999
-  protocol: http
-  ip: 45.161.191.17
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CL
-    city: Pudahuel
-- proxy: http://45.162.132.157:999
-  protocol: http
-  ip: 45.162.132.157
+  ip: 45.162.132.1
   port: 999
   https: false
   anonymity: transparent
@@ -388,19 +328,9 @@
   geolocation:
     country: CL
     city: Puente Alto
-- proxy: http://190.211.250.132:999
+- proxy: http://38.7.206.193:999
   protocol: http
-  ip: 190.211.250.132
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CL
-    city: Osorno
-- proxy: http://45.162.135.201:999
-  protocol: http
-  ip: 45.162.135.201
+  ip: 38.7.206.193
   port: 999
   https: false
   anonymity: transparent
@@ -408,9 +338,19 @@
   geolocation:
     country: CL
     city: Santiago
-- proxy: http://38.9.213.86:999
+- proxy: http://181.74.82.91:999
   protocol: http
-  ip: 38.9.213.86
+  ip: 181.74.82.91
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CL
+    city: Limache
+- proxy: http://45.160.14.33:999
+  protocol: http
+  ip: 45.160.14.33
   port: 999
   https: false
   anonymity: transparent
@@ -418,19 +358,129 @@
   geolocation:
     country: CL
     city: Santiago
-- proxy: http://204.199.139.76:999
+- proxy: http://181.78.216.92:999
   protocol: http
-  ip: 204.199.139.76
+  ip: 181.78.216.92
   port: 999
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: CL
-    city: Maria Elena
-- proxy: http://201.238.248.134:443
+    city: Unknown
+- proxy: http://45.186.151.186:999
   protocol: http
-  ip: 201.238.248.134
+  ip: 45.186.151.186
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CL
+    city: Santiago
+- proxy: http://190.93.229.1:18080
+  protocol: http
+  ip: 190.93.229.1
+  port: 18080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CL
+    city: Santiago
+- proxy: http://190.121.4.157:999
+  protocol: http
+  ip: 190.121.4.157
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CL
+    city: Valdivia
+- proxy: http://45.225.204.11:999
+  protocol: http
+  ip: 45.225.204.11
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CL
+    city: Las Cabras
+- proxy: http://45.225.205.240:999
+  protocol: http
+  ip: 45.225.205.240
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CL
+    city: Santiago
+- proxy: http://45.181.122.195:999
+  protocol: http
+  ip: 45.181.122.195
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CL
+    city: Santiago
+- proxy: http://200.111.104.59:3129
+  protocol: http
+  ip: 200.111.104.59
+  port: 3129
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CL
+    city: Santiago
+- proxy: http://45.166.72.11:999
+  protocol: http
+  ip: 45.166.72.11
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CL
+    city: Unknown
+- proxy: http://38.7.195.40:999
+  protocol: http
+  ip: 38.7.195.40
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CL
+    city: Santiago
+- proxy: http://132.255.239.34:999
+  protocol: http
+  ip: 132.255.239.34
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CL
+    city: Unknown
+- proxy: http://45.162.132.129:999
+  protocol: http
+  ip: 45.162.132.129
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CL
+    city: Puente Alto
+- proxy: http://181.78.233.10:443
+  protocol: http
+  ip: 181.78.233.10
   port: 443
   https: false
   anonymity: transparent
@@ -448,9 +498,49 @@
   geolocation:
     country: CL
     city: Melipilla
-- proxy: http://38.7.195.136:999
+- proxy: http://164.77.99.83:1080
   protocol: http
-  ip: 38.7.195.136
+  ip: 164.77.99.83
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CL
+    city: Santiago
+- proxy: http://201.238.248.134:443
+  protocol: http
+  ip: 201.238.248.134
+  port: 443
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CL
+    city: Unknown
+- proxy: http://45.225.207.164:999
+  protocol: http
+  ip: 45.225.207.164
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CL
+    city: Las Cabras
+- proxy: http://190.93.226.179:1080
+  protocol: http
+  ip: 190.93.226.179
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CL
+    city: Santiago
+- proxy: http://45.160.74.35:999
+  protocol: http
+  ip: 45.160.74.35
   port: 999
   https: false
   anonymity: transparent
@@ -458,6 +548,36 @@
   geolocation:
     country: CL
     city: Santiago
+- proxy: http://38.9.213.86:999
+  protocol: http
+  ip: 38.9.213.86
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CL
+    city: Santiago
+- proxy: http://179.1.182.26:999
+  protocol: http
+  ip: 179.1.182.26
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CL
+    city: Santiago
+- proxy: http://190.211.250.130:999
+  protocol: http
+  ip: 190.211.250.130
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CL
+    city: Osorno
 - proxy: http://146.83.118.9:80
   protocol: http
   ip: 146.83.118.9
@@ -468,26 +588,106 @@
   geolocation:
     country: CL
     city: Antofagasta
-- proxy: http://190.54.100.74:8080
+- proxy: http://190.13.147.241:5678
   protocol: http
-  ip: 190.54.100.74
-  port: 8080
+  ip: 190.13.147.241
+  port: 5678
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CL
+    city: San Pedro de la Paz
+- proxy: http://152.230.215.123:80
+  protocol: http
+  ip: 152.230.215.123
+  port: 80
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: CL
     city: Santiago
-- proxy: http://190.211.249.227:999
+- proxy: http://179.61.110.253:999
   protocol: http
-  ip: 190.211.249.227
+  ip: 179.61.110.253
   port: 999
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: CL
-    city: Osorno
+    city: Molina
+- proxy: http://190.93.226.244:1080
+  protocol: http
+  ip: 190.93.226.244
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CL
+    city: Santiago
+- proxy: http://45.178.133.60:999
+  protocol: http
+  ip: 45.178.133.60
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CL
+    city: Renca
+- proxy: http://179.1.182.27:999
+  protocol: http
+  ip: 179.1.182.27
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CL
+    city: Santiago
+- proxy: http://179.61.111.209:999
+  protocol: http
+  ip: 179.61.111.209
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CL
+    city: Molina
+- proxy: http://179.61.101.9:999
+  protocol: http
+  ip: 179.61.101.9
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CL
+    city: Molina
+- proxy: http://190.96.1.172:999
+  protocol: http
+  ip: 190.96.1.172
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CL
+    city: Santiago
+- proxy: http://204.199.139.72:999
+  protocol: http
+  ip: 204.199.139.72
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CL
+    city: Maria Elena
 - proxy: http://45.181.122.74:999
   protocol: http
   ip: 45.181.122.74
@@ -498,10 +698,20 @@
   geolocation:
     country: CL
     city: Santiago
-- proxy: http://45.166.144.2:999
+- proxy: http://45.162.135.201:999
   protocol: http
-  ip: 45.166.144.2
+  ip: 45.162.135.201
   port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CL
+    city: Santiago
+- proxy: http://190.93.226.210:1080
+  protocol: http
+  ip: 190.93.226.210
+  port: 1080
   https: false
   anonymity: transparent
   score: 1
@@ -518,9 +728,9 @@
   geolocation:
     country: CL
     city: Santiago
-- proxy: http://152.230.229.69:999
+- proxy: http://170.233.193.129:999
   protocol: http
-  ip: 152.230.229.69
+  ip: 170.233.193.129
   port: 999
   https: false
   anonymity: transparent
@@ -528,59 +738,29 @@
   geolocation:
     country: CL
     city: Santiago
-- proxy: http://164.77.99.83:1080
-  protocol: http
-  ip: 164.77.99.83
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CL
-    city: Santiago
-- proxy: http://190.54.100.74:5678
+- proxy: http://190.54.100.74:8080
   protocol: http
   ip: 190.54.100.74
-  port: 5678
+  port: 8080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: CL
     city: Santiago
-- proxy: http://190.13.147.241:5678
+- proxy: http://186.148.47.254:999
   protocol: http
-  ip: 190.13.147.241
-  port: 5678
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CL
-    city: San Pedro de la Paz
-- proxy: http://45.178.133.60:999
-  protocol: http
-  ip: 45.178.133.60
+  ip: 186.148.47.254
   port: 999
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: CL
-    city: Renca
-- proxy: http://45.225.207.183:999
+    city: Rancagua
+- proxy: http://45.166.144.2:999
   protocol: http
-  ip: 45.225.207.183
-  port: 999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CL
-    city: Las Cabras
-- proxy: http://179.1.182.22:999
-  protocol: http
-  ip: 179.1.182.22
+  ip: 45.166.144.2
   port: 999
   https: false
   anonymity: transparent
@@ -588,13 +768,43 @@
   geolocation:
     country: CL
     city: Santiago
-- proxy: http://45.225.204.8:999
+- proxy: http://167.249.29.218:999
   protocol: http
-  ip: 45.225.204.8
+  ip: 167.249.29.218
   port: 999
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: CL
-    city: Las Cabras
+    city: Santiago
+- proxy: http://200.112.238.109:999
+  protocol: http
+  ip: 200.112.238.109
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CL
+    city: Penaflor
+- proxy: http://45.160.74.1:999
+  protocol: http
+  ip: 45.160.74.1
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CL
+    city: Santiago
+- proxy: http://179.61.98.35:999
+  protocol: http
+  ip: 179.61.98.35
+  port: 999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CL
+    city: Molina
