@@ -8,10 +8,30 @@
   geolocation:
     country: IL
     city: Ramat Gan
-- proxy: https://51.16.4.39:32931
+- proxy: https://51.17.99.135:44351
+  protocol: https
+  ip: 51.17.99.135
+  port: 44351
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: IL
+    city: Tel Aviv
+- proxy: https://51.17.99.135:28087
+  protocol: https
+  ip: 51.17.99.135
+  port: 28087
+  https: true
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: IL
+    city: Tel Aviv
+- proxy: https://51.16.4.39:39923
   protocol: https
   ip: 51.16.4.39
-  port: 32931
+  port: 39923
   https: true
   anonymity: transparent
   score: 1
@@ -138,56 +158,6 @@
   geolocation:
     country: IL
     city: Jerusalem
-- proxy: http://147.236.181.86:50009
-  protocol: http
-  ip: 147.236.181.86
-  port: 50009
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: IL
-    city: '''Ezer'
-- proxy: http://83.229.73.113:13554
-  protocol: http
-  ip: 83.229.73.113
-  port: 13554
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: IL
-    city: Haifa
-- proxy: http://51.17.99.135:13010
-  protocol: http
-  ip: 51.17.99.135
-  port: 13010
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: IL
-    city: Tel Aviv
-- proxy: http://51.16.4.39:12480
-  protocol: http
-  ip: 51.16.4.39
-  port: 12480
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: IL
-    city: Tel Aviv
-- proxy: http://51.17.99.116:9812
-  protocol: http
-  ip: 51.17.99.116
-  port: 9812
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: IL
-    city: Tel Aviv
 - proxy: http://77.91.74.77:80
   protocol: http
   ip: 77.91.74.77
@@ -198,3 +168,13 @@
   geolocation:
     country: IL
     city: Unknown
+- proxy: http://199.203.152.99:8111
+  protocol: http
+  ip: 199.203.152.99
+  port: 8111
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: IL
+    city: Ness Ziona
