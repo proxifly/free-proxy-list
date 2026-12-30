@@ -8,36 +8,6 @@
   geolocation:
     country: AE
     city: Unknown
-- proxy: socks5://47.91.120.190:9999
-  protocol: socks5
-  ip: 47.91.120.190
-  port: 9999
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: AE
-    city: Dubai
-- proxy: socks4://47.91.120.190:55443
-  protocol: socks4
-  ip: 47.91.120.190
-  port: 55443
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: AE
-    city: Dubai
-- proxy: socks4://47.91.120.190:1234
-  protocol: socks4
-  ip: 47.91.120.190
-  port: 1234
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: AE
-    city: Dubai
 - proxy: socks5://91.73.223.206:1080
   protocol: socks5
   ip: 91.73.223.206
@@ -48,20 +18,50 @@
   geolocation:
     country: AE
     city: Dubai
-- proxy: socks5://47.91.110.148:8888
-  protocol: socks5
+- proxy: socks4://47.91.110.148:8123
+  protocol: socks4
   ip: 47.91.110.148
-  port: 8888
+  port: 8123
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: AE
     city: Dubai
-- proxy: socks5://47.91.110.148:1080
+- proxy: socks4://47.91.110.148:1266
+  protocol: socks4
+  ip: 47.91.110.148
+  port: 1266
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: AE
+    city: Dubai
+- proxy: http://47.91.120.190:2021
+  protocol: http
+  ip: 47.91.120.190
+  port: 2021
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: AE
+    city: Dubai
+- proxy: socks5://47.91.120.190:9999
+  protocol: socks5
+  ip: 47.91.120.190
+  port: 9999
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: AE
+    city: Dubai
+- proxy: socks5://47.91.110.148:8888
   protocol: socks5
   ip: 47.91.110.148
-  port: 1080
+  port: 8888
   https: false
   anonymity: transparent
   score: 1
@@ -92,16 +92,6 @@
   protocol: socks5
   ip: 47.91.115.179
   port: 31433
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: AE
-    city: Dubai
-- proxy: socks5://47.91.110.148:8123
-  protocol: socks5
-  ip: 47.91.110.148
-  port: 8123
   https: false
   anonymity: transparent
   score: 1
@@ -302,6 +292,26 @@
   protocol: socks5
   ip: 82.146.17.37
   port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: AE
+    city: Dubai
+- proxy: http://47.91.121.127:8443
+  protocol: http
+  ip: 47.91.121.127
+  port: 8443
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: AE
+    city: Dubai
+- proxy: http://47.91.121.127:10000
+  protocol: http
+  ip: 47.91.121.127
+  port: 10000
   https: false
   anonymity: transparent
   score: 1

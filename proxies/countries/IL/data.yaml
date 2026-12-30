@@ -8,10 +8,10 @@
   geolocation:
     country: IL
     city: Ramat Gan
-- proxy: https://51.16.4.39:5362
+- proxy: https://51.17.99.116:54746
   protocol: https
-  ip: 51.16.4.39
-  port: 5362
+  ip: 51.17.99.116
+  port: 54746
   https: true
   anonymity: transparent
   score: 1
@@ -138,6 +138,16 @@
   geolocation:
     country: IL
     city: Jerusalem
+- proxy: http://2.54.100.184:8080
+  protocol: http
+  ip: 2.54.100.184
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: IL
+    city: Unknown
 - proxy: http://147.236.181.86:50009
   protocol: http
   ip: 147.236.181.86
@@ -148,36 +158,6 @@
   geolocation:
     country: IL
     city: '''Ezer'
-- proxy: http://199.203.152.99:8111
-  protocol: http
-  ip: 199.203.152.99
-  port: 8111
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: IL
-    city: Ness Ziona
-- proxy: http://51.17.99.116:443
-  protocol: http
-  ip: 51.17.99.116
-  port: 443
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: IL
-    city: Tel Aviv
-- proxy: http://51.16.4.39:12153
-  protocol: http
-  ip: 51.16.4.39
-  port: 12153
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: IL
-    city: Tel Aviv
 - proxy: http://77.91.74.77:80
   protocol: http
   ip: 77.91.74.77
