@@ -1,13 +1,13 @@
-- proxy: https://5.22.212.106:443
+- proxy: https://35.228.73.198:443
   protocol: https
-  ip: 5.22.212.106
+  ip: 35.228.73.198
   port: 443
   https: true
   anonymity: transparent
   score: 1
   geolocation:
     country: FI
-    city: Unknown
+    city: Lappeenranta
 - proxy: http://65.108.103.19:80
   protocol: http
   ip: 65.108.103.19
@@ -928,30 +928,10 @@
   geolocation:
     country: FI
     city: Helsinki
-- proxy: http://65.108.159.129:4145
+- proxy: http://65.108.159.129:8081
   protocol: http
   ip: 65.108.159.129
-  port: 4145
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: FI
-    city: Helsinki
-- proxy: http://65.108.159.129:8080
-  protocol: http
-  ip: 65.108.159.129
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: FI
-    city: Helsinki
-- proxy: http://65.108.159.129:5153
-  protocol: http
-  ip: 65.108.159.129
-  port: 5153
+  port: 8081
   https: false
   anonymity: transparent
   score: 1
@@ -982,6 +962,16 @@
   protocol: http
   ip: 65.21.201.149
   port: 8081
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: FI
+    city: Helsinki
+- proxy: http://65.108.159.129:4145
+  protocol: http
+  ip: 65.108.159.129
+  port: 4145
   https: false
   anonymity: transparent
   score: 1
@@ -1042,6 +1032,16 @@
   protocol: http
   ip: 65.21.123.13
   port: 8443
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: FI
+    city: Helsinki
+- proxy: http://65.108.159.129:5153
+  protocol: http
+  ip: 65.108.159.129
+  port: 5153
   https: false
   anonymity: transparent
   score: 1
