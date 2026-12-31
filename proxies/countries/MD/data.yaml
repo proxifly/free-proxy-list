@@ -8,6 +8,16 @@
   geolocation:
     country: MD
     city: Chisinau
+- proxy: socks5://109.185.124.55:1080
+  protocol: socks5
+  ip: 109.185.124.55
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: MD
+    city: Glodeni
 - proxy: socks5://5.181.158.54:1080
   protocol: socks5
   ip: 5.181.158.54
@@ -18,9 +28,9 @@
   geolocation:
     country: MD
     city: Chisinau
-- proxy: socks5://185.70.189.2:1080
-  protocol: socks5
-  ip: 185.70.189.2
+- proxy: socks4://46.55.3.113:1080
+  protocol: socks4
+  ip: 46.55.3.113
   port: 1080
   https: false
   anonymity: transparent
@@ -38,16 +48,16 @@
   geolocation:
     country: MD
     city: Soroca
-- proxy: socks5://109.185.124.55:1080
+- proxy: socks5://185.70.189.2:1080
   protocol: socks5
-  ip: 109.185.124.55
+  ip: 185.70.189.2
   port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: MD
-    city: Glodeni
+    city: Chisinau
 - proxy: socks5://109.107.166.207:30385
   protocol: socks5
   ip: 109.107.166.207
@@ -128,3 +138,13 @@
   geolocation:
     country: MD
     city: Tighina
+- proxy: http://5.181.158.54:1080
+  protocol: http
+  ip: 5.181.158.54
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: MD
+    city: Chisinau
