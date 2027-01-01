@@ -1,13 +1,3 @@
-- proxy: socks5://85.117.248.36:1080
-  protocol: socks5
-  ip: 85.117.248.36
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ES
-    city: Unknown
 - proxy: socks5://91.126.220.227:1080
   protocol: socks5
   ip: 91.126.220.227
@@ -18,6 +8,16 @@
   geolocation:
     country: ES
     city: Pontejos
+- proxy: socks5://217.216.34.245:1081
+  protocol: socks5
+  ip: 217.216.34.245
+  port: 1081
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ES
+    city: Jerez de la Frontera
 - proxy: socks4://83.56.15.57:5678
   protocol: socks4
   ip: 83.56.15.57
@@ -28,19 +28,9 @@
   geolocation:
     country: ES
     city: Madrid
-- proxy: socks4://84.236.185.247:61710
+- proxy: socks4://185.130.219.12:4153
   protocol: socks4
-  ip: 84.236.185.247
-  port: 61710
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ES
-    city: Solsona
-- proxy: socks4://185.130.219.10:4153
-  protocol: socks4
-  ip: 185.130.219.10
+  ip: 185.130.219.12
   port: 4153
   https: false
   anonymity: transparent
@@ -68,29 +58,19 @@
   geolocation:
     country: ES
     city: l'Alfas del Pi
-- proxy: https://213.96.140.33:443
+- proxy: https://80.24.34.107:8090
   protocol: https
-  ip: 213.96.140.33
-  port: 443
+  ip: 80.24.34.107
+  port: 8090
   https: true
   anonymity: transparent
   score: 1
   geolocation:
     country: ES
-    city: Molins de Rei
+    city: Palma
 - proxy: https://185.121.13.55:443
   protocol: https
   ip: 185.121.13.55
-  port: 443
-  https: true
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ES
-    city: Unknown
-- proxy: https://94.23.84.132:443
-  protocol: https
-  ip: 94.23.84.132
   port: 443
   https: true
   anonymity: transparent
@@ -113,7 +93,7 @@
   ip: 185.238.228.120
   port: 80
   https: false
-  anonymity: elite
+  anonymity: transparent
   score: 1
   geolocation:
     country: ES
@@ -188,26 +168,16 @@
   geolocation:
     country: ES
     city: Unknown
-- proxy: socks5://31.24.44.115:9050
-  protocol: socks5
-  ip: 31.24.44.115
-  port: 9050
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ES
-    city: Unknown
-- proxy: http://90.161.220.67:3128
+- proxy: http://194.224.186.253:8000
   protocol: http
-  ip: 90.161.220.67
-  port: 3128
+  ip: 194.224.186.253
+  port: 8000
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: ES
-    city: Camas
+    city: Zaragoza
 - proxy: socks5://217.216.34.245:1082
   protocol: socks5
   ip: 217.216.34.245
@@ -218,9 +188,29 @@
   geolocation:
     country: ES
     city: Jerez de la Frontera
-- proxy: socks4://212.34.138.245:1080
-  protocol: socks4
-  ip: 212.34.138.245
+- proxy: http://185.202.165.1:53281
+  protocol: http
+  ip: 185.202.165.1
+  port: 53281
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ES
+    city: Monda
+- proxy: http://194.224.186.252:8000
+  protocol: http
+  ip: 194.224.186.252
+  port: 8000
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ES
+    city: Zaragoza
+- proxy: socks5://85.117.248.36:1080
+  protocol: socks5
+  ip: 85.117.248.36
   port: 1080
   https: false
   anonymity: transparent
@@ -228,16 +218,16 @@
   geolocation:
     country: ES
     city: Unknown
-- proxy: socks5://217.216.34.245:1081
+- proxy: socks5://31.24.44.115:9050
   protocol: socks5
-  ip: 217.216.34.245
-  port: 1081
+  ip: 31.24.44.115
+  port: 9050
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: ES
-    city: Jerez de la Frontera
+    city: Unknown
 - proxy: socks5://85.86.236.141:1080
   protocol: socks5
   ip: 85.86.236.141
@@ -608,16 +598,6 @@
   geolocation:
     country: ES
     city: Unknown
-- proxy: http://194.224.186.253:8000
-  protocol: http
-  ip: 194.224.186.253
-  port: 8000
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ES
-    city: Zaragoza
 - proxy: http://90.161.186.147:3128
   protocol: http
   ip: 90.161.186.147
@@ -628,60 +608,10 @@
   geolocation:
     country: ES
     city: Pineda de Mar
-- proxy: http://194.224.186.252:8000
-  protocol: http
-  ip: 194.224.186.252
-  port: 8000
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ES
-    city: Zaragoza
-- proxy: http://79.116.43.39:80
-  protocol: http
-  ip: 79.116.43.39
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ES
-    city: Unknown
-- proxy: http://83.56.15.57:5678
-  protocol: http
-  ip: 83.56.15.57
-  port: 5678
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ES
-    city: Madrid
-- proxy: http://45.136.34.161:12350
-  protocol: http
-  ip: 45.136.34.161
-  port: 12350
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ES
-    city: Albatera
-- proxy: http://185.202.165.1:53281
-  protocol: http
-  ip: 185.202.165.1
-  port: 53281
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: ES
-    city: Monda
-- proxy: http://95.182.100.203:3128
+- proxy: http://95.182.100.203:8081
   protocol: http
   ip: 95.182.100.203
-  port: 3128
+  port: 8081
   https: false
   anonymity: transparent
   score: 1
@@ -698,16 +628,106 @@
   geolocation:
     country: ES
     city: Santona
-- proxy: http://90.174.128.42:3128
+- proxy: http://90.161.220.67:3128
   protocol: http
-  ip: 90.174.128.42
+  ip: 90.161.220.67
   port: 3128
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: ES
+    city: Camas
+- proxy: http://45.136.34.161:12350
+  protocol: http
+  ip: 45.136.34.161
+  port: 12350
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ES
+    city: Albatera
+- proxy: http://85.117.248.36:1080
+  protocol: http
+  ip: 85.117.248.36
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ES
+    city: Unknown
+- proxy: http://31.24.44.115:9050
+  protocol: http
+  ip: 31.24.44.115
+  port: 9050
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ES
+    city: Unknown
+- proxy: http://217.216.88.22:9084
+  protocol: http
+  ip: 217.216.88.22
+  port: 9084
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ES
+    city: Granada
+- proxy: http://83.56.15.57:5678
+  protocol: http
+  ip: 83.56.15.57
+  port: 5678
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ES
     city: Madrid
+- proxy: http://79.116.43.39:80
+  protocol: http
+  ip: 79.116.43.39
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ES
+    city: Unknown
+- proxy: http://193.38.224.169:8081
+  protocol: http
+  ip: 193.38.224.169
+  port: 8081
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ES
+    city: Madrid
+- proxy: http://194.31.107.138:3128
+  protocol: http
+  ip: 194.31.107.138
+  port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ES
+    city: Unknown
+- proxy: http://185.130.219.11:4153
+  protocol: http
+  ip: 185.130.219.11
+  port: 4153
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ES
+    city: Javea
 - proxy: http://37.10.74.41:8080
   protocol: http
   ip: 37.10.74.41
@@ -718,3 +738,13 @@
   geolocation:
     country: ES
     city: Unknown
+- proxy: http://84.236.185.247:61710
+  protocol: http
+  ip: 84.236.185.247
+  port: 61710
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: ES
+    city: Solsona
