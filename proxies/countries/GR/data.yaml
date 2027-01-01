@@ -1,3 +1,13 @@
+- proxy: socks4://62.103.186.66:4153
+  protocol: socks4
+  ip: 62.103.186.66
+  port: 4153
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: GR
+    city: Athens
 - proxy: https://84.205.229.213:443
   protocol: https
   ip: 84.205.229.213
@@ -48,26 +58,6 @@
   geolocation:
     country: GR
     city: Unknown
-- proxy: http://84.205.229.213:80
-  protocol: http
-  ip: 84.205.229.213
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: GR
-    city: Athens
-- proxy: http://62.103.186.66:4153
-  protocol: http
-  ip: 62.103.186.66
-  port: 4153
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: GR
-    city: Athens
 - proxy: http://94.68.245.147:8080
   protocol: http
   ip: 94.68.245.147
