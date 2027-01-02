@@ -8,8 +8,8 @@
   geolocation:
     country: CH
     city: Zurich
-- proxy: socks4://79.132.141.42:8080
-  protocol: socks4
+- proxy: socks5://79.132.141.42:8080
+  protocol: socks5
   ip: 79.132.141.42
   port: 8080
   https: false
@@ -38,26 +38,16 @@
   geolocation:
     country: CH
     city: Unknown
-- proxy: http://34.65.99.32:3128
-  protocol: http
-  ip: 34.65.99.32
-  port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CH
-    city: Zurich
-- proxy: socks4://179.43.187.120:1080
+- proxy: socks4://79.132.141.42:8080
   protocol: socks4
-  ip: 179.43.187.120
-  port: 1080
+  ip: 79.132.141.42
+  port: 8080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: CH
-    city: Zurich
+    city: Hünenberg
 - proxy: socks5://179.43.187.120:8080
   protocol: socks5
   ip: 179.43.187.120
@@ -68,9 +58,29 @@
   geolocation:
     country: CH
     city: Zurich
-- proxy: http://178.83.168.2:999
+- proxy: http://179.43.187.120:1080
   protocol: http
-  ip: 178.83.168.2
+  ip: 179.43.187.120
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CH
+    city: Zurich
+- proxy: http://74.242.169.16:3128
+  protocol: http
+  ip: 74.242.169.16
+  port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CH
+    city: Zurich
+- proxy: http://178.83.169.162:999
+  protocol: http
+  ip: 178.83.169.162
   port: 999
   https: false
   anonymity: transparent
@@ -78,16 +88,16 @@
   geolocation:
     country: CH
     city: Vevey
-- proxy: socks5://79.132.141.42:8080
-  protocol: socks5
-  ip: 79.132.141.42
+- proxy: http://62.220.129.81:8080
+  protocol: http
+  ip: 62.220.129.81
   port: 8080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: CH
-    city: Hünenberg
+    city: La Tour-de-Peilz
 - proxy: socks5://91.92.155.207:1080
   protocol: socks5
   ip: 91.92.155.207
@@ -258,9 +268,9 @@
   geolocation:
     country: CH
     city: Geneva
-- proxy: http://178.83.169.165:999
+- proxy: http://178.83.169.160:999
   protocol: http
-  ip: 178.83.169.165
+  ip: 178.83.169.160
   port: 999
   https: false
   anonymity: transparent
@@ -268,9 +278,9 @@
   geolocation:
     country: CH
     city: Vevey
-- proxy: http://178.83.169.161:999
+- proxy: http://178.83.168.2:999
   protocol: http
-  ip: 178.83.169.161
+  ip: 178.83.168.2
   port: 999
   https: false
   anonymity: transparent
@@ -278,66 +288,6 @@
   geolocation:
     country: CH
     city: Vevey
-- proxy: http://62.220.129.81:8080
-  protocol: http
-  ip: 62.220.129.81
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CH
-    city: La Tour-de-Peilz
-- proxy: http://74.242.169.16:3128
-  protocol: http
-  ip: 74.242.169.16
-  port: 3128
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CH
-    city: Zurich
-- proxy: http://79.132.141.42:8080
-  protocol: http
-  ip: 79.132.141.42
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CH
-    city: Hünenberg
-- proxy: http://194.182.163.117:1080
-  protocol: http
-  ip: 194.182.163.117
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CH
-    city: Geneva
-- proxy: http://147.161.246.38:12149
-  protocol: http
-  ip: 147.161.246.38
-  port: 12149
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CH
-    city: Zurich
-- proxy: http://51.103.137.65:80
-  protocol: http
-  ip: 51.103.137.65
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: CH
-    city: Zurich
 - proxy: http://185.85.111.18:80
   protocol: http
   ip: 185.85.111.18
@@ -348,13 +298,23 @@
   geolocation:
     country: CH
     city: Unknown
-- proxy: http://217.162.8.134:80
+- proxy: http://45.90.57.25:1080
   protocol: http
-  ip: 217.162.8.134
+  ip: 45.90.57.25
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: CH
+    city: Geneva
+- proxy: http://51.103.137.65:80
+  protocol: http
+  ip: 51.103.137.65
   port: 80
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: CH
-    city: Baden
+    city: Zurich

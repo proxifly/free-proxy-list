@@ -8,9 +8,9 @@
   geolocation:
     country: TR
     city: Selcuklu
-- proxy: socks5://188.132.222.246:1080
+- proxy: socks5://188.132.150.241:1080
   protocol: socks5
-  ip: 188.132.222.246
+  ip: 188.132.150.241
   port: 1080
   https: false
   anonymity: transparent
@@ -28,9 +28,29 @@
   geolocation:
     country: TR
     city: Unknown
-- proxy: socks5://195.87.216.123:1080
+- proxy: socks5://95.3.92.2:1080
   protocol: socks5
-  ip: 195.87.216.123
+  ip: 95.3.92.2
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TR
+    city: Unknown
+- proxy: socks4://88.247.31.164:4153
+  protocol: socks4
+  ip: 88.247.31.164
+  port: 4153
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TR
+    city: Cankaya
+- proxy: socks4://88.245.138.87:1080
+  protocol: socks4
+  ip: 88.245.138.87
   port: 1080
   https: false
   anonymity: transparent
@@ -38,11 +58,21 @@
   geolocation:
     country: TR
     city: Istanbul
-- proxy: http://91.216.104.108:3128
-  protocol: http
-  ip: 91.216.104.108
-  port: 3128
+- proxy: socks4://85.105.194.113:4153
+  protocol: socks4
+  ip: 85.105.194.113
+  port: 4153
   https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TR
+    city: Izmir
+- proxy: https://149.50.208.33:9443
+  protocol: https
+  ip: 149.50.208.33
+  port: 9443
+  https: true
   anonymity: transparent
   score: 1
   geolocation:
@@ -58,56 +88,6 @@
   geolocation:
     country: TR
     city: Kilis
-- proxy: http://88.248.250.76:8080
-  protocol: http
-  ip: 88.248.250.76
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TR
-    city: Atakum
-- proxy: http://176.235.143.190:18080
-  protocol: http
-  ip: 176.235.143.190
-  port: 18080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TR
-    city: Unknown
-- proxy: http://212.175.50.71:8085
-  protocol: http
-  ip: 212.175.50.71
-  port: 8085
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TR
-    city: Istanbul
-- proxy: http://176.88.65.164:8080
-  protocol: http
-  ip: 176.88.65.164
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TR
-    city: Unknown
-- proxy: http://188.132.150.249:8080
-  protocol: http
-  ip: 188.132.150.249
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TR
-    city: Unknown
 - proxy: http://195.62.50.254:8080
   protocol: http
   ip: 195.62.50.254
@@ -118,36 +98,96 @@
   geolocation:
     country: TR
     city: Unknown
-- proxy: socks5://38.242.158.117:9050
-  protocol: socks5
-  ip: 38.242.158.117
-  port: 9050
+- proxy: http://188.132.249.103:8080
+  protocol: http
+  ip: 188.132.249.103
+  port: 8080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: TR
-    city: Diyarbakır
-- proxy: socks4://176.236.37.132:1080
-  protocol: socks4
-  ip: 176.236.37.132
+    city: Izmir
+- proxy: http://178.250.88.50:8080
+  protocol: http
+  ip: 178.250.88.50
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TR
+    city: Istanbul
+- proxy: socks5://188.132.150.233:1080
+  protocol: socks5
+  ip: 188.132.150.233
   port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: TR
-    city: Kilis
-- proxy: socks5://38.242.156.163:9050
+    city: Unknown
+- proxy: socks5://188.132.222.246:1080
   protocol: socks5
-  ip: 38.242.156.163
-  port: 9050
+  ip: 188.132.222.246
+  port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: TR
-    city: Diyarbakır
+    city: Unknown
+- proxy: http://95.3.92.2:8080
+  protocol: http
+  ip: 95.3.92.2
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TR
+    city: Unknown
+- proxy: http://88.248.250.76:8080
+  protocol: http
+  ip: 88.248.250.76
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TR
+    city: Atakum
+- proxy: http://195.87.182.10:9090
+  protocol: http
+  ip: 195.87.182.10
+  port: 9090
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TR
+    city: Istanbul
+- proxy: http://195.62.50.236:8080
+  protocol: http
+  ip: 195.62.50.236
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TR
+    city: Unknown
+- proxy: http://212.175.50.80:8085
+  protocol: http
+  ip: 212.175.50.80
+  port: 8085
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TR
+    city: Istanbul
 - proxy: http://212.252.73.83:8080
   protocol: http
   ip: 212.252.73.83
@@ -158,8 +198,18 @@
   geolocation:
     country: TR
     city: Unknown
-- proxy: socks4://38.242.158.117:9050
-  protocol: socks4
+- proxy: socks5://195.87.216.123:1080
+  protocol: socks5
+  ip: 195.87.216.123
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TR
+    city: Istanbul
+- proxy: socks5://38.242.158.117:9050
+  protocol: socks5
   ip: 38.242.158.117
   port: 9050
   https: false
@@ -168,46 +218,16 @@
   geolocation:
     country: TR
     city: Diyarbakır
-- proxy: http://188.132.150.149:8080
-  protocol: http
-  ip: 188.132.150.149
-  port: 8080
+- proxy: socks5://38.242.156.163:9050
+  protocol: socks5
+  ip: 38.242.156.163
+  port: 9050
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: TR
-    city: Unknown
-- proxy: http://176.88.6.212:8080
-  protocol: http
-  ip: 176.88.6.212
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TR
-    city: Ankara
-- proxy: http://188.125.173.146:80
-  protocol: http
-  ip: 188.125.173.146
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TR
-    city: Antalya
-- proxy: http://212.175.50.76:8085
-  protocol: http
-  ip: 212.175.50.76
-  port: 8085
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TR
-    city: Istanbul
+    city: Diyarbakır
 - proxy: socks5://212.252.73.120:1080
   protocol: socks5
   ip: 212.252.73.120
@@ -238,26 +258,6 @@
   geolocation:
     country: TR
     city: Adana
-- proxy: socks5://95.3.92.2:1080
-  protocol: socks5
-  ip: 95.3.92.2
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TR
-    city: Unknown
-- proxy: socks5://188.132.150.241:1080
-  protocol: socks5
-  ip: 188.132.150.241
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TR
-    city: Unknown
 - proxy: socks5://85.153.171.121:1080
   protocol: socks5
   ip: 85.153.171.121
@@ -318,16 +318,6 @@
   geolocation:
     country: TR
     city: Istanbul
-- proxy: socks5://188.132.150.233:1080
-  protocol: socks5
-  ip: 188.132.150.233
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TR
-    city: Unknown
 - proxy: socks5://188.132.249.166:1080
   protocol: socks5
   ip: 188.132.249.166
@@ -718,19 +708,9 @@
   geolocation:
     country: TR
     city: Istanbul
-- proxy: http://212.252.73.18:8080
+- proxy: http://212.175.50.85:8085
   protocol: http
-  ip: 212.252.73.18
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TR
-    city: Unknown
-- proxy: http://212.175.50.80:8085
-  protocol: http
-  ip: 212.175.50.80
+  ip: 212.175.50.85
   port: 8085
   https: false
   anonymity: transparent
@@ -738,26 +718,106 @@
   geolocation:
     country: TR
     city: Istanbul
-- proxy: http://31.145.149.75:9090
+- proxy: http://149.86.132.164:8085
   protocol: http
-  ip: 31.145.149.75
-  port: 9090
+  ip: 149.86.132.164
+  port: 8085
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TR
+    city: Konya
+- proxy: http://204.157.150.14:999
+  protocol: http
+  ip: 204.157.150.14
+  port: 999
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: TR
     city: Unknown
-- proxy: http://176.88.191.237:8080
+- proxy: http://212.252.71.20:8080
   protocol: http
-  ip: 176.88.191.237
+  ip: 212.252.71.20
   port: 8080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: TR
-    city: Gaziantep
+    city: Gerede
+- proxy: http://188.125.173.146:80
+  protocol: http
+  ip: 188.125.173.146
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TR
+    city: Antalya
+- proxy: http://46.221.37.159:8080
+  protocol: http
+  ip: 46.221.37.159
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TR
+    city: Unknown
+- proxy: http://212.174.242.114:8080
+  protocol: http
+  ip: 212.174.242.114
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TR
+    city: Buca
+- proxy: http://195.175.29.38:9090
+  protocol: http
+  ip: 195.175.29.38
+  port: 9090
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TR
+    city: Sehitkamil
+- proxy: http://195.62.50.201:8080
+  protocol: http
+  ip: 195.62.50.201
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TR
+    city: Unknown
+- proxy: http://188.132.150.149:8080
+  protocol: http
+  ip: 188.132.150.149
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TR
+    city: Unknown
+- proxy: http://212.175.50.71:8085
+  protocol: http
+  ip: 212.175.50.71
+  port: 8085
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TR
+    city: Istanbul
 - proxy: http://149.86.151.202:8085
   protocol: http
   ip: 149.86.151.202
@@ -778,46 +838,6 @@
   geolocation:
     country: TR
     city: Konya
-- proxy: http://149.50.228.113:8080
-  protocol: http
-  ip: 149.50.228.113
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TR
-    city: Mersin
-- proxy: http://188.132.249.103:8080
-  protocol: http
-  ip: 188.132.249.103
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TR
-    city: Izmir
-- proxy: http://176.88.65.178:8080
-  protocol: http
-  ip: 176.88.65.178
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TR
-    city: Unknown
-- proxy: http://46.221.37.159:8080
-  protocol: http
-  ip: 46.221.37.159
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TR
-    city: Unknown
 - proxy: http://212.125.21.189:1453
   protocol: http
   ip: 212.125.21.189
@@ -828,119 +848,19 @@
   geolocation:
     country: TR
     city: Istanbul
-- proxy: http://195.62.50.209:8080
+- proxy: http://149.50.228.94:3128
   protocol: http
-  ip: 195.62.50.209
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TR
-    city: Unknown
-- proxy: http://212.252.71.20:8080
-  protocol: http
-  ip: 212.252.71.20
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TR
-    city: Gerede
-- proxy: http://78.187.157.235:8080
-  protocol: http
-  ip: 78.187.157.235
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TR
-    city: Adana
-- proxy: http://212.252.73.13:8080
-  protocol: http
-  ip: 212.252.73.13
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TR
-    city: Unknown
-- proxy: http://194.124.36.14:8080
-  protocol: http
-  ip: 194.124.36.14
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TR
-    city: Antalya
-- proxy: http://194.124.36.4:8080
-  protocol: http
-  ip: 194.124.36.4
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TR
-    city: Antalya
-- proxy: http://188.132.150.241:1080
-  protocol: http
-  ip: 188.132.150.241
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TR
-    city: Unknown
-- proxy: http://85.153.171.121:1080
-  protocol: http
-  ip: 85.153.171.121
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TR
-    city: Unknown
-- proxy: http://176.88.65.178:80
-  protocol: http
-  ip: 176.88.65.178
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TR
-    city: Unknown
-- proxy: http://195.62.50.208:8080
-  protocol: http
-  ip: 195.62.50.208
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TR
-    city: Unknown
-- proxy: http://85.117.239.113:3128
-  protocol: http
-  ip: 85.117.239.113
+  ip: 149.50.228.94
   port: 3128
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: TR
-    city: Unknown
-- proxy: http://185.200.38.201:8080
+    city: Mersin
+- proxy: http://188.132.150.249:8080
   protocol: http
-  ip: 185.200.38.201
+  ip: 188.132.150.249
   port: 8080
   https: false
   anonymity: transparent
@@ -948,19 +868,59 @@
   geolocation:
     country: TR
     city: Unknown
-- proxy: http://176.88.55.195:8080
+- proxy: http://188.132.222.158:8080
   protocol: http
-  ip: 176.88.55.195
+  ip: 188.132.222.158
   port: 8080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: TR
-    city: Istanbul
-- proxy: http://194.124.37.20:8080
+    city: Unknown
+- proxy: http://176.88.65.164:8080
   protocol: http
-  ip: 194.124.37.20
+  ip: 176.88.65.164
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TR
+    city: Unknown
+- proxy: http://188.132.150.147:8080
+  protocol: http
+  ip: 188.132.150.147
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TR
+    city: Unknown
+- proxy: http://188.132.249.99:8080
+  protocol: http
+  ip: 188.132.249.99
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TR
+    city: Izmir
+- proxy: http://195.62.50.162:8080
+  protocol: http
+  ip: 195.62.50.162
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TR
+    city: Unknown
+- proxy: http://194.124.36.162:8080
+  protocol: http
+  ip: 194.124.36.162
   port: 8080
   https: false
   anonymity: transparent
@@ -968,59 +928,29 @@
   geolocation:
     country: TR
     city: Antalya
-- proxy: http://188.132.249.148:2026
+- proxy: http://188.132.249.98:8080
   protocol: http
-  ip: 188.132.249.148
-  port: 2026
+  ip: 188.132.249.98
+  port: 8080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: TR
     city: Izmir
-- proxy: http://193.255.128.67:80
+- proxy: http://46.221.37.159:80
   protocol: http
-  ip: 193.255.128.67
+  ip: 46.221.37.159
   port: 80
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: TR
-    city: Mersin
-- proxy: http://95.183.140.94:80
+    city: Unknown
+- proxy: http://212.252.73.30:8080
   protocol: http
-  ip: 95.183.140.94
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TR
-    city: Bayburt
-- proxy: http://95.0.84.26:80
-  protocol: http
-  ip: 95.0.84.26
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TR
-    city: Gebze
-- proxy: http://81.161.236.152:8080
-  protocol: http
-  ip: 81.161.236.152
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TR
-    city: Istanbul
-- proxy: http://188.132.222.142:8080
-  protocol: http
-  ip: 188.132.222.142
+  ip: 212.252.73.30
   port: 8080
   https: false
   anonymity: transparent
@@ -1028,76 +958,6 @@
   geolocation:
     country: TR
     city: Unknown
-- proxy: http://88.255.65.119:8080
-  protocol: http
-  ip: 88.255.65.119
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TR
-    city: Istanbul
-- proxy: http://193.255.128.15:80
-  protocol: http
-  ip: 193.255.128.15
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TR
-    city: Mersin
-- proxy: http://95.183.140.89:80
-  protocol: http
-  ip: 95.183.140.89
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TR
-    city: Bayburt
-- proxy: http://188.132.222.246:1080
-  protocol: http
-  ip: 188.132.222.246
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TR
-    city: Unknown
-- proxy: http://78.188.81.57:8080
-  protocol: http
-  ip: 78.188.81.57
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TR
-    city: Istanbul
-- proxy: http://185.200.38.142:8080
-  protocol: http
-  ip: 185.200.38.142
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TR
-    city: Unknown
-- proxy: http://78.189.32.215:8080
-  protocol: http
-  ip: 78.189.32.215
-  port: 8080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TR
-    city: Köseköy
 - proxy: http://185.73.202.85:80
   protocol: http
   ip: 185.73.202.85
@@ -1108,39 +968,49 @@
   geolocation:
     country: TR
     city: Unknown
-- proxy: http://193.255.128.245:80
+- proxy: http://176.235.143.190:18080
   protocol: http
-  ip: 193.255.128.245
-  port: 80
+  ip: 176.235.143.190
+  port: 18080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: TR
-    city: Mersin
-- proxy: http://178.250.88.50:8080
+    city: Unknown
+- proxy: http://195.62.50.209:8080
   protocol: http
-  ip: 178.250.88.50
+  ip: 195.62.50.209
   port: 8080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: TR
-    city: Istanbul
-- proxy: http://176.236.124.252:10001
+    city: Unknown
+- proxy: http://176.236.37.132:1080
   protocol: http
-  ip: 176.236.124.252
-  port: 10001
+  ip: 176.236.37.132
+  port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: TR
-    city: Magnesia ad Sipylum
-- proxy: http://193.255.128.253:80
+    city: Kilis
+- proxy: http://88.247.171.120:1080
   protocol: http
-  ip: 193.255.128.253
+  ip: 88.247.171.120
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TR
+    city: Bayrakli
+- proxy: http://193.255.128.230:80
+  protocol: http
+  ip: 193.255.128.230
   port: 80
   https: false
   anonymity: transparent
@@ -1148,9 +1018,9 @@
   geolocation:
     country: TR
     city: Mersin
-- proxy: http://193.255.128.125:80
+- proxy: http://193.255.128.240:80
   protocol: http
-  ip: 193.255.128.125
+  ip: 193.255.128.240
   port: 80
   https: false
   anonymity: transparent
@@ -1168,6 +1038,286 @@
   geolocation:
     country: TR
     city: Kilis
+- proxy: http://85.117.239.113:3128
+  protocol: http
+  ip: 85.117.239.113
+  port: 3128
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TR
+    city: Unknown
+- proxy: http://81.161.236.152:8080
+  protocol: http
+  ip: 81.161.236.152
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TR
+    city: Istanbul
+- proxy: http://193.255.128.101:80
+  protocol: http
+  ip: 193.255.128.101
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TR
+    city: Mersin
+- proxy: http://38.10.71.218:1080
+  protocol: http
+  ip: 38.10.71.218
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TR
+    city: Selcuklu
+- proxy: http://176.88.65.178:8080
+  protocol: http
+  ip: 176.88.65.178
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TR
+    city: Unknown
+- proxy: http://88.247.31.164:4153
+  protocol: http
+  ip: 88.247.31.164
+  port: 4153
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TR
+    city: Cankaya
+- proxy: http://212.252.73.18:8080
+  protocol: http
+  ip: 212.252.73.18
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TR
+    city: Unknown
+- proxy: http://193.255.128.126:80
+  protocol: http
+  ip: 193.255.128.126
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TR
+    city: Mersin
+- proxy: http://193.255.128.238:80
+  protocol: http
+  ip: 193.255.128.238
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TR
+    city: Mersin
+- proxy: http://78.188.81.57:8080
+  protocol: http
+  ip: 78.188.81.57
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TR
+    city: Istanbul
+- proxy: http://95.183.140.94:80
+  protocol: http
+  ip: 95.183.140.94
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TR
+    city: Bayburt
+- proxy: http://194.124.37.20:8080
+  protocol: http
+  ip: 194.124.37.20
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TR
+    city: Antalya
+- proxy: http://176.236.124.252:10001
+  protocol: http
+  ip: 176.236.124.252
+  port: 10001
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TR
+    city: Magnesia ad Sipylum
+- proxy: http://185.200.38.201:8080
+  protocol: http
+  ip: 185.200.38.201
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TR
+    city: Unknown
+- proxy: http://188.132.228.74:1080
+  protocol: http
+  ip: 188.132.228.74
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TR
+    city: Istanbul
+- proxy: http://88.255.65.119:8080
+  protocol: http
+  ip: 88.255.65.119
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TR
+    city: Istanbul
+- proxy: http://195.62.50.208:8080
+  protocol: http
+  ip: 195.62.50.208
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TR
+    city: Unknown
+- proxy: http://188.132.222.142:8080
+  protocol: http
+  ip: 188.132.222.142
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TR
+    city: Unknown
+- proxy: http://195.87.216.123:1080
+  protocol: http
+  ip: 195.87.216.123
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TR
+    city: Istanbul
+- proxy: http://92.42.37.152:587
+  protocol: http
+  ip: 92.42.37.152
+  port: 587
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TR
+    city: Unknown
+- proxy: http://176.88.55.195:8080
+  protocol: http
+  ip: 176.88.55.195
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TR
+    city: Istanbul
+- proxy: http://193.255.128.86:80
+  protocol: http
+  ip: 193.255.128.86
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TR
+    city: Mersin
+- proxy: http://78.189.32.215:8080
+  protocol: http
+  ip: 78.189.32.215
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TR
+    city: Köseköy
+- proxy: http://95.0.84.26:80
+  protocol: http
+  ip: 95.0.84.26
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TR
+    city: Gebze
+- proxy: http://185.200.38.142:8080
+  protocol: http
+  ip: 185.200.38.142
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TR
+    city: Unknown
+- proxy: http://95.3.92.2:1080
+  protocol: http
+  ip: 95.3.92.2
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TR
+    city: Unknown
+- proxy: http://95.183.140.89:80
+  protocol: http
+  ip: 95.183.140.89
+  port: 80
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TR
+    city: Bayburt
+- proxy: http://149.50.228.91:8080
+  protocol: http
+  ip: 149.50.228.91
+  port: 8080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: TR
+    city: Mersin
 - proxy: http://188.132.222.141:8080
   protocol: http
   ip: 188.132.222.141
@@ -1178,83 +1328,23 @@
   geolocation:
     country: TR
     city: Unknown
-- proxy: http://31.145.83.2:1080
+- proxy: http://149.50.228.113:8080
   protocol: http
-  ip: 31.145.83.2
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TR
-    city: Köseköy
-- proxy: http://195.175.29.38:9090
-  protocol: http
-  ip: 195.175.29.38
-  port: 9090
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TR
-    city: Sehitkamil
-- proxy: http://212.174.242.114:8080
-  protocol: http
-  ip: 212.174.242.114
+  ip: 149.50.228.113
   port: 8080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: TR
-    city: Buca
-- proxy: http://195.62.50.201:8080
+    city: Mersin
+- proxy: http://176.88.6.212:8080
   protocol: http
-  ip: 195.62.50.201
+  ip: 176.88.6.212
   port: 8080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: TR
-    city: Unknown
-- proxy: http://212.175.50.85:8085
-  protocol: http
-  ip: 212.175.50.85
-  port: 8085
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TR
-    city: Istanbul
-- proxy: http://195.87.182.10:9090
-  protocol: http
-  ip: 195.87.182.10
-  port: 9090
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TR
-    city: Istanbul
-- proxy: http://149.86.132.164:8085
-  protocol: http
-  ip: 149.86.132.164
-  port: 8085
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TR
-    city: Konya
-- proxy: http://82.138.122.43:80
-  protocol: http
-  ip: 82.138.122.43
-  port: 80
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: TR
-    city: Istanbul
+    city: Ankara
