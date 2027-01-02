@@ -1,26 +1,16 @@
-- proxy: socks5://79.125.160.238:1080
+- proxy: socks5://62.162.215.250:1080
   protocol: socks5
-  ip: 79.125.160.238
+  ip: 62.162.215.250
   port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: MK
-    city: Skopje
+    city: Unknown
 - proxy: socks5://62.162.71.220:1080
   protocol: socks5
   ip: 62.162.71.220
-  port: 1080
-  https: false
-  anonymity: transparent
-  score: 1
-  geolocation:
-    country: MK
-    city: Strumica
-- proxy: socks5://62.162.197.140:1080
-  protocol: socks5
-  ip: 62.162.197.140
   port: 1080
   https: false
   anonymity: transparent
@@ -38,16 +28,26 @@
   geolocation:
     country: MK
     city: Unknown
-- proxy: socks5://62.162.215.250:1080
+- proxy: socks5://79.125.160.238:1080
   protocol: socks5
-  ip: 62.162.215.250
+  ip: 79.125.160.238
   port: 1080
   https: false
   anonymity: transparent
   score: 1
   geolocation:
     country: MK
-    city: Unknown
+    city: Skopje
+- proxy: socks5://62.162.197.140:1080
+  protocol: socks5
+  ip: 62.162.197.140
+  port: 1080
+  https: false
+  anonymity: transparent
+  score: 1
+  geolocation:
+    country: MK
+    city: Strumica
 - proxy: socks5://62.162.199.120:1080
   protocol: socks5
   ip: 62.162.199.120
@@ -68,10 +68,10 @@
   geolocation:
     country: MK
     city: Strumica
-- proxy: http://62.162.215.250:1080
+- proxy: http://185.226.0.97:8081
   protocol: http
-  ip: 62.162.215.250
-  port: 1080
+  ip: 185.226.0.97
+  port: 8081
   https: false
   anonymity: transparent
   score: 1
@@ -88,9 +88,9 @@
   geolocation:
     country: MK
     city: Unknown
-- proxy: http://62.162.71.220:1080
+- proxy: http://62.162.197.140:1080
   protocol: http
-  ip: 62.162.71.220
+  ip: 62.162.197.140
   port: 1080
   https: false
   anonymity: transparent
